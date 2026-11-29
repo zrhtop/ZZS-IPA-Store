@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "9",
+          "date": "2026-11-29",
+          "localizedDescription": "七巧板 0.1.7 (9) 翻页修复测试版，作者 zrhtop。\r\n\r\n修复选择关卡时误用备用图片尺寸，导致部分可翻页内容被判断为已到底的问题。现在按当前实际列表位图尺寸计算横向/纵向翻页范围；没有通过延长等待或跳过关卡掩盖问题。\r\n\r\n本地实际通过：\r\n- 保持原用例连续完成269–273五关、逐关保存并进入274；两次真正翻页动画正常。\r\n- 新增6项尺寸读取及边界回归。\r\n- 拖着拼块切后台→前台仍暂停→手动恢复→新拖动→正常退出。\r\n- 正常退出后沿同一存档目录创建全新会话，重新选择旧玩家并开始，原存档保持。\r\n\r\n包含0.1.6启动音频修复及此前的玩家菜单、退出、可移动悬浮辅助、无限提示/一键过关和后台暂停修改。原音乐、图片、规则及关卡不改。\r\n\r\niPhoneOS arm64 Release实际编译通过，最低iOS17.0。IPA未预签名，请按原方式自行签名安装。本地离线/受控音频回归和设备编译不代表本版真机AV、UIKit或所有关卡已验收，不能保证绝无bug。保留之前实机失败事实。\r\n\r\nBundle ID：dev.zrhtop.Tangram2000\r\n实际 IPA：278666395 字节\r\nSHA256：bab1b0e4894bafbb03ec3fac314839391a37d9d669ae4f6c92220716d687f448\r\n\r\n同一App更新，作者/图标/全部历史版本保留。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.7-b9/Tangram2000-0.1.7-b9-unsigned.ipa",
+          "size": 278666395,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "8",
           "date": "2026-11-29",
