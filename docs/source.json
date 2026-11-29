@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.5",
+          "buildVersion": "7",
+          "date": "2026-11-29",
+          "localizedDescription": "七巧板 0.1.5 (7) 真机测试版，作者 zrhtop。\r\n\r\n本次更新：\r\n- 修复玩家选择页取消、修改、删除等操作报错。\r\n- 修复反复选关、双向翻页、连续快速点击，以及完成关卡后确认继续的相关状态恢复。\r\n- 修复播放列表反复切歌、翻页、拖动，以及播放后立即操作列表导致的错误。\r\n- 辅助悬浮按钮可自由拖动并保存位置。\r\n- 切到后台自动暂停游戏和音频；回到前台游戏仍保持暂停。\r\n\r\n本地已通过 33 次播放列表组合操作（6 次拖动、5 次播放）、六条玩家操作流程、快速选关和连续两关结算回归。保留原素材、音乐和规则。\r\n\r\n最低 iOS 17.0。IPA 未预签名，请按原方式自行签名安装。音频实际设备行为、悬浮触控与本版真机体验仍需反馈；不代表全部关卡或全部 Native 行为已验收。\r\n\r\nBundle ID：dev.zrhtop.Tangram2000\r\n保留原 App 条目及全部历史版本。\r\n\r\n实际 IPA：278644554 字节\r\nSHA256：8472d0d3857ff082ea0811ebfa3890e447e2bc3ef11db9d397250af50d970918",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.5-b7/Tangram2000-0.1.5-b7-unsigned.ipa",
+          "size": 278644554,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.4",
           "buildVersion": "6",
           "date": "2026-11-29",
