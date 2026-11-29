@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.3",
+          "buildVersion": "5",
+          "date": "2026-11-29",
+          "localizedDescription": "七巧板 0.1.3 (5) 真机测试候选，作者 zrhtop。\r\n\r\n本地操作回归已通过：设置分页、保存重开、播放控制；原第269关通关后继续进入270；确认退出完整正常收尾。修复相关启动、交互与资源释放接线，保留原画面、拼块规则和原音乐。\r\n\r\niPhoneOS arm64 设备目标编译通过，最低 iOS 17。此 IPA 未预签名，请使用既有方式自行重签安装。尚未经本版真机验收，不代表所有关卡和输入边界均已通过。\r\n\r\nBundle ID：dev.zrhtop.Tangram2000\r\n实际 IPA：278097195 字节\r\nSHA256：777af151cdffdf7383f85ea085a74bb882399a717ec178c223c6c5b1a64c4e07\r\n\r\n保留旧版本和原 App 条目。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.3-b5/Tangram2000-0.1.3-b5-unsigned.ipa",
+          "size": 278097195,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "4",
           "date": "2026-11-28",
