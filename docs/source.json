@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.8",
+          "buildVersion": "10",
+          "date": "2026-11-29",
+          "localizedDescription": "七巧板 0.1.8 (10) · 真机测试修复版\r\n\r\n署名：zrhtop。沿用同一独立 App，覆盖更新并保留原有存档。\r\n\r\n本次修复：\r\n- 切歌预览、确定保存后反复重新打开播放列表的窗口激活链。\r\n- 播放列表及选关空白区域轻触、轻拖时的错误；缓存不可变背景解码，不修改原动画tick/游戏速度。\r\n- 后台返回后的音乐游标衔接；首次进入音的前台补播放时机。\r\n- 原“玩家”不改字收起键盘/点勾报错；无法用现有原字形显示或超宽的名字改为提交前提示并保留旧值，不再因此卡死。\r\n- 载入画面在原游戏画面中间显示。\r\n\r\n音乐语义：原版保存的是歌单及勾选/随机开关，不是最后试听曲号。iOS采用原始20曲稳定顺序；南泥湾仍勾选、随机关闭且其它条件为默认时，保存后首曲为南泥湾。不清除已有存档或强改用户勾选/开关。\r\n\r\n本机 iPhoneOS arm64 Release 已编译；相关本地 Source/离线回归通过。未在 Mac 播放或运行模拟器，不宣称 UIKit/AV/真机已验收、零bug或硬件波形/时序逐样本一致。此 IPA 未预签名，需使用既有方式自行签名安装。最低 iOS 17.0，横屏。\r\n\r\nIPA SHA256: b3545218ec7dda59181351472bd2875809b91e9f74f454c006f4c64df024f330",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.8-b10/Tangram2000-0.1.8-b10-unsigned.ipa",
+          "size": 278764899,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.7",
           "buildVersion": "9",
           "date": "2026-11-29",
