@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.6",
+          "buildVersion": "8",
+          "date": "2026-11-29",
+          "localizedDescription": "七巧板 0.1.6 (8) 启动音频修复测试版，作者 zrhtop。\r\n\r\n本次针对 0.1.5 进入玩家页前的 invalidPlayerTime 报错：\r\n- 恢复音频初始化顺序，区分排程尚未开始与真实播放进度。\r\n- 按实际播放器时钟采样率精确换算原 WAV 源帧，避免把合法时钟差异误判为故障。\r\n- 不把缺失时间伪造为 0，不修改原音乐成品、关卡、图片或规则。\r\n\r\n本地定向回归 62 项通过，含启动时钟边界进入真实玩家页、暂停音乐跨后台恢复、新建/修改空名与重名、帮助重复打开、游戏中取消退出后继续拖块及正常确认退出。保留可移动辅助按钮、无限提示、一键过关、后台自动暂停及原版操作。\r\n\r\niPhoneOS arm64 设备目标实际编译通过。最低 iOS 17.0。IPA 未预签名，请按原方式自行签名安装。\r\n特别说明：0.1.5 的手机失败记录保留；上述本地受控音频与设备编译不等于本版 AV 真机验证，本版仍待重签后确认，不能保证绝无 bug 或宣称全关卡已验收。\r\n\r\nBundle ID：dev.zrhtop.Tangram2000\r\n实际 IPA：278656885 字节\r\nSHA256：f385486c57d219f86c1a23ac26812bfcc6c00d0ca849ba07503b9bed7e4cdd68\r\n\r\n同一 App 更新，作者/图标/历史版本保留。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.6-b8/Tangram2000-0.1.6-b8-unsigned.ipa",
+          "size": 278656885,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.5",
           "buildVersion": "7",
           "date": "2026-11-29",
