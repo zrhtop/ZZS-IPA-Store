@@ -314,6 +314,15 @@
       },
       "versions": [
         {
+          "version": "1.0.27",
+          "buildVersion": "106",
+          "date": "2026-11-29",
+          "localizedDescription": "WrapPin 1.0.27 (build 106)",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
+          "size": 7254821,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.26",
           "buildVersion": "96",
           "date": "2026-11-24",
@@ -1009,6 +1018,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "2.4.7",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+          "size": 30376353,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Updated to v2.4.7.",
+          "buildVersion": "20407"
+        },
         {
           "version": "2.4.6",
           "date": "2026-11-23",
@@ -3268,20 +3286,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "12.46",
-          "date": "2026-11-26",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.+.NFB.v7.3.1.ipa",
-          "size": 322425556,
-          "localizedDescription": "• X updated to v12.46",
-          "buildVersion": "28",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "12.45.1",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.45.1.+.NFB.v7.3.1.ipa",
-          "size": 317414110,
-          "localizedDescription": "• X updated to v12.45.1",
+          "version": "12.46.1",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.1.+.NFB.v7.3.1.ipa",
+          "size": 322433591,
+          "localizedDescription": "• X updated to v12.46.1",
           "buildVersion": "1",
           "minOSVersion": "15.0"
         }
@@ -3671,12 +3680,12 @@
       "category": "other",
       "versions": [
         {
-          "version": "9.0.0",
-          "date": "2026-11-16",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.0.0.+.NexaSC-b5.ipa",
-          "size": 164248079,
-          "localizedDescription": "• SoundCloud updated to v9.0.0",
-          "buildVersion": "1262675",
+          "version": "9.1.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.1.0.+.NexaSC-b5.ipa",
+          "size": 166748130,
+          "localizedDescription": "• SoundCloud updated to v9.1.0",
+          "buildVersion": "1262896",
           "minOSVersion": "18.5"
         },
         {
@@ -4397,6 +4406,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "33",
+          "date": "2026-11-29",
+          "localizedDescription": "Erosion-CN 1.0.8 (build 33)",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+          "size": 7081576,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "32",
           "date": "2026-11-25",
@@ -4447,6 +4465,15 @@
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.31",
+          "buildVersion": "116",
+          "date": "2026-11-29",
+          "localizedDescription": "WQ Files 0.9.31 (build 116)",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+          "size": 2291693,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.20",
           "buildVersion": "114",
@@ -4818,6 +4845,15 @@
       },
       "versions": [
         {
+          "version": "2.1.9",
+          "buildVersion": "188",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size": 27614211,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• BuildBox updated to v2.1.9"
+        },
+        {
           "version": "2.1.8",
           "buildVersion": "174",
           "date": "2026-11-16",
@@ -4845,13 +4881,13 @@
       },
       "versions": [
         {
-          "version": "1.0.5",
-          "buildVersion": "4",
-          "date": "2026-11-02",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Layers.v1.0.5.ipa",
-          "size": 889664,
+          "version": "1.0.7",
+          "buildVersion": "6",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
+          "size": 4141702,
           "minOSVersion": "17.0",
-          "localizedDescription": "Effect presets (Soft/Medium/Strong pills for Depth shadow and 3D border); tighter 3D frame and smaller shadows."
+          "localizedDescription": "Layers 1.0.7 (build 6)"
         }
       ]
     },
@@ -4938,6 +4974,15 @@
         }
       },
       "versions": [
+        {
+          "version": "1.5.28",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
+          "size": 41232889,
+          "minOSVersion": "12.0",
+          "localizedDescription": "AniCh 1.5.28 (build 1)"
+        },
         {
           "version": "1.5.27",
           "buildVersion": "1",
@@ -5608,6 +5653,15 @@
       },
       "versions": [
         {
+          "version": "1.0.11",
+          "buildVersion": "81",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.11/OpenScreenSharing.ipa",
+          "size": 11813792,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Updated to v1.0.11."
+        },
+        {
           "version": "1.0.10",
           "buildVersion": "79",
           "date": "2026-11-24",
@@ -5653,6 +5707,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "283",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
+          "size": 4456275,
+          "minOSVersion": "14.0",
+          "localizedDescription": "OpenParsec nightly build 283."
+        },
         {
           "version": "2.0.0",
           "buildVersion": "273",
@@ -5823,6 +5886,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "98",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 48265258,
+          "minOSVersion": "16.4",
+          "localizedDescription": "Swipt nightly build 98."
+        },
         {
           "version": "0.1.0",
           "buildVersion": "95",
@@ -10328,6 +10400,14 @@
       },
       "versions": [
         {
+          "version": "2.0.7",
+          "buildVersion": "22",
+          "date": "2026-11-29",
+          "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
+          "size": 79978062,
+          "minOSVersion": "10.0"
+        },
+        {
           "version": "2.0.6",
           "buildVersion": "21",
           "date": "2026-07-23",
@@ -12230,6 +12310,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "6",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
+          "size": 1022757,
+          "minOSVersion": "26.0",
+          "localizedDescription": "WQManager 0.6.0 (build 6)"
+        },
         {
           "version": "0.5",
           "buildVersion": "1",
