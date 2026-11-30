@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.9",
+          "buildVersion": "11",
+          "date": "2026-11-30",
+          "localizedDescription": "真机反馈修复测试版（未签名，请自行签名安装；保留现有存档）。\r\n修复名字编辑中间草稿与取消、自然连续换曲后的棋盘交互、声音预览停止态、反复选关再入；完善冷启动时序和正常退出音效14完成回调后的清理。\r\n按原版播放逻辑：首次没有配置时使用原始20首顺序、从南泥湾开始；已有配置保留保存顺序和勾选，顺序播放跳过未勾选，随机按原算法。撤回旧“每次确定/启动必回南泥湾”的错误说明，不强制重置用户配置，也不冒任意高亮曲目具有独立记忆。\r\n已完成26个完整类114项同轮离线回归、真实iPhoneOS arm64 Release构建和Windows/Mac完整IPA校验；不等于真实UIKit/AV听音、手机、全关卡或零bug验收。\r\n名字字形仍有限于原“玩家”及已覆盖的95可打印ASCII，任意中文/混合输入未全面支持，不用近似字体冒充。\r\nIPA SHA256: 7e760e67a4a1280e0f6a1628113b2c93afe079e1ba9ba7cac5b63233add4f313",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.9-b11/Tangram2000-0.1.9-b11-unsigned.ipa",
+          "size": 278825358,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.8",
           "buildVersion": "10",
           "date": "2026-11-29",
