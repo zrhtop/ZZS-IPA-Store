@@ -12445,7 +12445,7 @@
       "bundleIdentifier": "app.twoyi",
       "developerName": "weishu",
       "subtitle": "Android on iPhone and iPad",
-      "localizedDescription": "Twoyi runs a complete, independent Android 13 system on your iPhone or iPad, with its own home screen, apps and data. The Android system code is translated ahead of time into native ARM64 code when the app is built, so it needs no jailbreak and no JIT, and it starts in under 2 seconds (about 1.7 seconds measured on iPad mini with A17 Pro).\n\nGraphics are rendered by the device GPU with ProMotion support. KernelSU works inside the Android system only, and Android's /sdcard is a shared folder in the iOS Files app. Twoyi is free, with no account, no ads and no third-party analytics. Requires iOS or iPadOS 15 or later.",
+      "localizedDescription": "Twoyi runs a complete, independent Android 13 system on your iPhone or iPad, with its own home screen, apps and data. The Android system code is translated ahead of time into native ARM64 code when the app is built, so it needs no jailbreak and no JIT, and it starts in under 2 seconds (about 1.7 seconds measured on iPad mini with A17 Pro).\n\nGraphics are rendered by the device GPU with ProMotion support. KernelSU works inside the Android system only, and Android's /sdcard is a shared folder in the iOS Files app. Twoyi has no account system, no ads and no third-party analytics. Version 1.2.6 is the last free version and stays available in the version list. Requires iOS or iPadOS 15 or later.",
       "iconURL": "https://twoyi.app/assets/logo.png",
       "category": "utilities",
       "appPermissions": {
@@ -12459,10 +12459,19 @@
       },
       "versions": [
         {
+          "version": "1.3.0",
+          "buildVersion": "954",
+          "date": "2026-12-01",
+          "localizedDescription": "Twoyi 1.3.0 for iOS: runs a complete Android 13 system on iPhone and iPad, pre-translated to native ARM64 code, so no jailbreak and no JIT are needed. Supports KernelSU inside Android and a shared folder with the Files app.",
+          "downloadURL": "https://dl.twoyi.ai/twoyi_1.3.0_954.ipa",
+          "size": 587841461,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.2.6",
           "buildVersion": "940",
           "date": "2026-11-25",
-          "localizedDescription": "Twoyi 1.2.6 for iOS: runs a complete Android 13 system on iPhone and iPad, pre-translated to native ARM64 code, so no jailbreak and no JIT are needed. Supports KernelSU inside Android and a shared folder with the Files app.",
+          "localizedDescription": "（最后一个免费版）Twoyi 1.2.6 for iOS: runs a complete Android 13 system on iPhone and iPad, pre-translated to native ARM64 code, so no jailbreak and no JIT are needed. Supports KernelSU inside Android and a shared folder with the Files app.",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.2.6_940.ipa",
           "size": 612990792,
           "minOSVersion": "15.0"
