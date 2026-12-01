@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.11",
+          "buildVersion": "13",
+          "date": "2026-12-01",
+          "localizedDescription": "七巧板 0.1.11（13）未签名测试版，请自行签名安装并保留现有存档。本版请重点验收中文玩家名的新增、改名和显示，未进关与游玩中自然切曲，原曲序及原有勾选，点击叉号收尾和完整退出音效，以及同关刷新纪录后保存。中文玩家名可使用 iPhone 系统字体，不替换原菜单字体。已通过 arm64 iPhoneOS 构建及 440 个 App 文件逐项核验；真机未验收，不代表已解决全部问题。IPA SHA256: bcd057eb01557c6c4a2979f2b1ade1917ed4ae7394f1dac3cc5ba9a3a36edbbc",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.11-b13/Tangram2000-0.1.11-b13-unsigned.ipa",
+          "size": 279298486,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.10",
           "buildVersion": "12",
           "date": "2026-11-30",
