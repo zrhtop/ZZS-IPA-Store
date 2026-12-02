@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.17",
+          "buildVersion": "24",
+          "date": "2026-12-02",
+          "localizedDescription": "七巧板 0.1.17（24）未签名真机测试版，适用 iOS 17 或更新版本。此版只修自然切歌截尾：当前曲目的最后音符和余音播完后才自动切歌，手动切歌、试听、棋子拖动及列表滑动保持原样。请自行签名安装并保留存档，真机听完《蓝色多瑙河》确认尾音完整。定向离线回归和 iPhoneOS 构建已通过，真机听感尚未验收。IPA SHA256: 90a391a4473beb1455b686c007887ac56572d4c05eca975555090552e7475262",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.17-b24/Tangram2000-0.1.17-b24-unsigned.ipa",
+          "size": 279611113,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.16",
           "buildVersion": "23",
           "date": "2026-12-02",
