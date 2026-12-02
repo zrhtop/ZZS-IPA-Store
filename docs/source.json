@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "22",
+          "date": "2026-12-02",
+          "localizedDescription": "七巧板 0.1.15（22）未签名真机测试版，适用 iOS 17 或更新版本。请自行签名安装并保留存档。请重点验证：声音设置试听加载时的触屏、曲目列表及右侧滚动条、快速双点确定；通关与破纪录弹窗确认后能否继续操作；棋子从画面左右两侧越界松手。已通过这批定向离线回归和 iPhoneOS 构建，真机尚未验收。IPA SHA256: a057f56dfec875da10483aaaba96b6606adf0cec2a9082ff1cc3714f5c3e8704",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.15-b22/Tangram2000-0.1.15-b22-unsigned.ipa",
+          "size": 279608452,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.14",
           "buildVersion": "21",
           "date": "2026-12-02",
