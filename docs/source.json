@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.16",
+          "buildVersion": "23",
+          "date": "2026-12-02",
+          "localizedDescription": "七巧板 0.1.16（23）未签名真机测试版，适用 iOS 17 或更新版本。请自行签名安装并保留存档。请重点验证：棋子按住拖出边界、拖回后松手；试听时歌曲列表滑过进度条；触控取消后重新选关、再拖动第一块棋子。棋盘重置不再依赖上一次触控的坐标。定向离线回归和 iPhoneOS 构建已通过，真机尚未验收。IPA SHA256: 0c41d10fa259de6d4c5202c1be903a6796f72e618ad88e06db7f73e5d0c7c9da",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.16-b23/Tangram2000-0.1.16-b23-unsigned.ipa",
+          "size": 279609889,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.15",
           "buildVersion": "22",
           "date": "2026-12-02",
