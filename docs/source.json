@@ -7,6 +7,30 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "梦游先生",
+      "bundleIdentifier": "top.zrh.snoozleberg",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "梦游先生（Good Night, Mr. Snoozleberg）全 9 集 iOS 适配，未签名 IPA，侧载安装。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b3/icon-1024.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "3",
+          "date": "2026-12-02",
+          "localizedDescription": "梦游先生（Good Night, Mr. Snoozleberg）全 9 集 iOS 适配，未签名 IPA，侧载安装。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b3/Snoozleberg-1.0-b3.ipa",
+          "size": 18751417,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "七巧板",
       "bundleIdentifier": "dev.zrhtop.Tangram2000",
       "developerName": "zrhtop",
