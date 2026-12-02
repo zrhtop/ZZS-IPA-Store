@@ -44,6 +44,15 @@
       },
       "versions": [
         {
+          "version": "0.1.19",
+          "buildVersion": "26",
+          "date": "2026-12-02",
+          "localizedDescription": "七巧板 0.1.19（26）未签名真机测试版，适用 iOS 17 或更新版本。关闭随机播放时，修改歌曲勾选并按确定，会立即从新歌单第一首开始。请真机复测：取消前两首→播第 3 首；重新勾选→播第 1 首；再次取消→播第 3 首。随机播放和自然切歌规则保持不变。定向回归和 iPhoneOS 构建已通过，本版尚未经真机验收。请自行签名安装并保留现有存档。IPA SHA256: 9e5a0344c0654df327a52063cce0e340688fffda3f72a5649406a875eff5a644",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.19-b26/Tangram2000-0.1.19-b26-unsigned.ipa",
+          "size": 279615692,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.18",
           "buildVersion": "25",
           "date": "2026-12-02",
