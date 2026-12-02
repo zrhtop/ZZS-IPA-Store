@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.14",
+          "buildVersion": "21",
+          "date": "2026-12-02",
+          "localizedDescription": "七巧板 0.1.14（21）未签名真机测试版，请自行签名安装并保留现有存档。请重点验收：自然切歌期间持续拖住棋子，以及载入结束后的首次触控；声音设置列表快速滑动后能否正常抬手、退出；选关、玩家和设置窗口经历后台自然切歌后能否继续操作。已通过 12 项 Mac 离线回归和 arm64 iPhoneOS 构建，真机尚未验收。IPA SHA256: b3bb49a34a6f09d475dc221b29b6101a98624ebdb2b3bc44377b802211f884fb",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.14-b21/Tangram2000-0.1.14-b21-unsigned.ipa",
+          "size": 279596581,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.13",
           "buildVersion": "15",
           "date": "2026-12-01",
