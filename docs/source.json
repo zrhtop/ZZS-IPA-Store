@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "17",
+          "date": "2026-12-02",
+          "localizedDescription": "GitHub Release",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.15-b17/Tangram2000-0.1.15-b17-unsigned.ipa",
+          "size": 279711353,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.14",
           "buildVersion": "16",
           "date": "2026-12-02",
