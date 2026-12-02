@@ -9,11 +9,11 @@
     {
       "name": "梦游先生",
       "bundleIdentifier": "top.zrh.snoozleberg",
-      "developerName": "ZZS",
-      "subtitle": "在 ZZS IPA Store 发布",
-      "localizedDescription": "梦游先生（Good Night, Mr. Snoozleberg）全 9 集 iOS 适配，未签名 IPA，侧载安装。",
+      "developerName": "Sarbakan（原作） · ZRH（iOS 适配）",
+      "subtitle": "原版 9 集全收录 · 离线内置",
+      "localizedDescription": "《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集：原版 SWF 离线内置，打开选集即玩，游玩中随时返回重选。可拖动的悬浮小按钮打开作弊面板，第 5、6、9 集可开无限生命，其余各集原版即为无限重试。iOS 15+、横屏。未签名，需自行签名安装。",
       "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b3/icon-1024.png",
-      "category": "utilities",
+      "category": "games",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
@@ -23,7 +23,7 @@
           "version": "1.0",
           "buildVersion": "3",
           "date": "2026-12-02",
-          "localizedDescription": "梦游先生（Good Night, Mr. Snoozleberg）全 9 集 iOS 适配，未签名 IPA，侧载安装。",
+          "localizedDescription": "梦游先生 1.0 (build 3)\r\n首发版：全 9 集离线内置，选集页随时返回重选；作弊面板含无限生命开关（第 5、6、9 集）。已通过模拟器实测第 1、9 集真实游戏标题画面与作弊面板。未签名，需自行签名安装。IPA SHA256: 75a59f0f5bfbc2a62db75902b418ac54ee77c70a6c591a25a1c7026086623497",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b3/Snoozleberg-1.0-b3.ipa",
           "size": 18751417,
           "minOSVersion": "15.0"
