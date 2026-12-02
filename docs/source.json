@@ -44,6 +44,15 @@
       },
       "versions": [
         {
+          "version": "0.1.18",
+          "buildVersion": "25",
+          "date": "2026-12-02",
+          "localizedDescription": "七巧板 0.1.18（25）未签名真机测试版，适用 iOS 17 或更新版本。此版修复拖动拼块至按钮区域松手时的捕获报错、试听时触摸设置空白处后的列表操作，以及修改勾选后按确定立即按新歌单换曲（无论当前曲目是否仍被勾选）。请自行签名、保留现有存档，分别验证上述场景。定向离线回归和 iPhoneOS 构建已通过，本版尚未经真机验收。IPA SHA256: 6feb2e42c71f90d0a979ba2bf2c2e8253007a73c11731008484abbb52318db38",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.18-b25/Tangram2000-0.1.18-b25-unsigned.ipa",
+          "size": 279616112,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.17",
           "buildVersion": "24",
           "date": "2026-12-02",
