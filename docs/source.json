@@ -125,6 +125,15 @@
       },
       "versions": [
         {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-03",
+          "localizedDescription": "《俄罗斯宝石2000》0.1.3（4）测试版。支持 iOS 17 或更新版本；IPA 未签名，需自行签名安装。\r\n\r\n恢复原版冷启动开场：先显示红宝石「俄罗斯宝石 2000／北京创想天地 出品」，再显示蓝色「ChaosSoft／合作开发」。两张图按原版顺序各停留略超过 3 秒，不加动画；进入主菜单后才开始播放菜单音乐。\r\n\r\n本版不改现有双 iPhone 联机，未加入 Windows 原版互通。Windows 回归 187/187，iPhoneOS Release 构建通过；启动画面和音乐起播时机仍待真机验收。\r\n\r\nIPA SHA-256: 741c45583a931d378afa00b2811779c85b3546992dc87e54e6930ab00ce71dba",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.3-b4/Columns2000-0.1.3-b4-unsigned.ipa",
+          "size": 21709478,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "3",
           "date": "2026-12-03",
