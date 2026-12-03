@@ -23,7 +23,7 @@
           "version": "1.0",
           "buildVersion": "5",
           "date": "2026-12-03",
-          "localizedDescription": "梦游先生 1.0 (build 5)\n- 修复全 9 集原有无限生命的计数、失败与重试分支。\n- 游戏内开关即时生效，不再换载 SWF 或重建播放器。\n- 默认关闭，关闭后按当前计数恢复原规则；保留原游戏内容、死亡动画、图标与离线运行时。\n- 75 项有效受控回归、9 项临界计数用例，以及九集共 180 次开关测试通过。\n验证边界：浏览器/真实 Ruffle 运行时和 arm64 设备构建；未进行 iPhone/iPad 真机实测或逐关自然通关。原生宿主已重建；原游戏内部 UI 与素材保留。\nIPA 为 ad-hoc 封装，需通过 AltStore Classic 等既有侧载工具重新签名安装。\nIPA SHA-256: 8765d4deb263cbdfd2132e1d2a612914d0af63b8e41fc17238ce85bc0537310e",
+          "localizedDescription": "梦游先生 1.0 (build 5)\n- 修复全 9 集原有无限生命的计数、失败与重试分支。\n- 游戏内开关即时生效，不再换载 SWF 或重建播放器。\n- 默认关闭，关闭后按当前计数恢复原规则；保留原游戏内容、死亡动画、图标与离线运行时。\n- 75 项有效受控回归、9 项临界计数用例，以及九集共 180 次开关测试通过。\n验证边界：浏览器/真实 Ruffle 运行时和 arm64 设备构建；未进行 iPhone/iPad 真机实测或逐关自然通关。原生宿主已重建；原游戏内部 UI 与素材保留。\nIPA 为 ad-hoc 封装，需通过 AltStore Classic 等既有侧载工具重新签名安装。\nIPA SHA-256: 8765d4deb263cbdfd2132e1d2a612914d0af63b8e41fc17238ce85bc0537310e\n\n发布提交：b99668a97a433349f4d3f0531576ce7816a56049",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b5/Snoozleberg-1.0-b5.ipa",
           "size": 20060652,
           "minOSVersion": "15.0"
