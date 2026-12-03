@@ -23,7 +23,7 @@
           "version": "1.0",
           "buildVersion": "6",
           "date": "2026-12-03",
-          "localizedDescription": "梦游先生 1.0 (build 6)\n- 修复 b5 原生外壳遗漏 UIScene 配置的 iOS 27 启动兼容缺陷。\n- 新增 SceneDelegate 和显式应用窗口场景，使用标准 Xcode arm64 设备构建。\n- 游戏、作弊和离线运行时与 b5 逐字节相同；局内无限生命开关逻辑未改动。\n- 已通过设备构建、包/签名检查及实际 IPA 的 iOS 27 启动配置预检。\n验证边界：尚未在用户的 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 环境实测，不宣称已真机验证不闪退；需在 LiveContainer 更新导入并重新签名。\n原图标、作者署名和历史版本保留。IPA 为 ad-hoc 封装，须由侧载工具重签。\nIPA SHA-256: 3c1b3c8458d42cee64156128420396632ab0b488cc1f6678fb147499a2e6ed4c",
+          "localizedDescription": "梦游先生 1.0 (build 6)\n- 修复 b5 原生外壳遗漏 UIScene 配置的 iOS 27 启动兼容缺陷。\n- 新增 SceneDelegate 和显式应用窗口场景，使用标准 Xcode arm64 设备构建。\n- 游戏、作弊和离线运行时与 b5 逐字节相同；局内无限生命开关逻辑未改动。\n- 已通过设备构建、包/签名检查及实际 IPA 的 iOS 27 启动配置预检。\n验证边界：尚未在用户的 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 环境实测，不宣称已真机验证不闪退；需在 LiveContainer 更新导入并重新签名。\n原图标、作者署名和历史版本保留。IPA 为 ad-hoc 封装，须由侧载工具重签。\nIPA SHA-256: 3c1b3c8458d42cee64156128420396632ab0b488cc1f6678fb147499a2e6ed4c\n\n发布提交：2c0908e0c3a831c25952d4c6902f498566ebc09d",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b6/Snoozleberg-1.0-b6.ipa",
           "size": 20063119,
           "minOSVersion": "15.0"
@@ -77,132 +77,6 @@
           "localizedDescription": "七巧板 1.0 正式版（包内 1.0.0，构建 27）。适用 iOS 17 或更新版本。桌面应用名称现为「七巧板」，移除了「试玩」字样；玩法、关卡、资源及存档格式未改。此 IPA 未签名，请自行签名安装并保留现有存档。新版尚待真机确认。\n\nIPA SHA-256: 9401cbaa8ee066548e47c2bcf5c16a6805b281f8851a99fbca1959c14a63c77a",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v1.0.0-b27/Tangram2000-1.0.0-b27-unsigned.ipa",
           "size": 279615689,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.19",
-          "buildVersion": "26",
-          "date": "2026-12-02",
-          "localizedDescription": "七巧板 0.1.19（26）正式版，适用 iOS 17 或更新版本。本次沿用用户确认真机测试正常的同一份 IPA，没有更换安装包。关闭随机播放时，修改歌曲勾选并按确定，会立即从新歌单的第一首播放。随机播放和自然切歌规则不变。此 IPA 未签名，请自行签名安装并保留现有存档。IPA SHA256: 9e5a0344c0654df327a52063cce0e340688fffda3f72a5649406a875eff5a644",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.19-b26/Tangram2000-0.1.19-b26-unsigned.ipa",
-          "size": 279615692,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.18",
-          "buildVersion": "25",
-          "date": "2026-12-02",
-          "localizedDescription": "七巧板 0.1.18（25）未签名真机测试版，适用 iOS 17 或更新版本。此版修复拖动拼块至按钮区域松手时的捕获报错、试听时触摸设置空白处后的列表操作，以及修改勾选后按确定立即按新歌单换曲（无论当前曲目是否仍被勾选）。请自行签名、保留现有存档，分别验证上述场景。定向离线回归和 iPhoneOS 构建已通过，本版尚未经真机验收。IPA SHA256: 6feb2e42c71f90d0a979ba2bf2c2e8253007a73c11731008484abbb52318db38",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.18-b25/Tangram2000-0.1.18-b25-unsigned.ipa",
-          "size": 279616112,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.17",
-          "buildVersion": "24",
-          "date": "2026-12-02",
-          "localizedDescription": "七巧板 0.1.17（24）未签名真机测试版，适用 iOS 17 或更新版本。此版只修自然切歌截尾：当前曲目的最后音符和余音播完后才自动切歌，手动切歌、试听、棋子拖动及列表滑动保持原样。请自行签名安装并保留存档，真机听完《蓝色多瑙河》确认尾音完整。定向离线回归和 iPhoneOS 构建已通过，真机听感尚未验收。IPA SHA256: 90a391a4473beb1455b686c007887ac56572d4c05eca975555090552e7475262",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.17-b24/Tangram2000-0.1.17-b24-unsigned.ipa",
-          "size": 279611113,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.16",
-          "buildVersion": "23",
-          "date": "2026-12-02",
-          "localizedDescription": "七巧板 0.1.16（23）未签名真机测试版，适用 iOS 17 或更新版本。请自行签名安装并保留存档。请重点验证：棋子按住拖出边界、拖回后松手；试听时歌曲列表滑过进度条；触控取消后重新选关、再拖动第一块棋子。棋盘重置不再依赖上一次触控的坐标。定向离线回归和 iPhoneOS 构建已通过，真机尚未验收。IPA SHA256: 0c41d10fa259de6d4c5202c1be903a6796f72e618ad88e06db7f73e5d0c7c9da",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.16-b23/Tangram2000-0.1.16-b23-unsigned.ipa",
-          "size": 279609889,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.15",
-          "buildVersion": "22",
-          "date": "2026-12-02",
-          "localizedDescription": "七巧板 0.1.15（22）未签名真机测试版，适用 iOS 17 或更新版本。请自行签名安装并保留存档。请重点验证：声音设置试听加载时的触屏、曲目列表及右侧滚动条、快速双点确定；通关与破纪录弹窗确认后能否继续操作；棋子从画面左右两侧越界松手。已通过这批定向离线回归和 iPhoneOS 构建，真机尚未验收。IPA SHA256: a057f56dfec875da10483aaaba96b6606adf0cec2a9082ff1cc3714f5c3e8704",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.15-b22/Tangram2000-0.1.15-b22-unsigned.ipa",
-          "size": 279608452,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.14",
-          "buildVersion": "21",
-          "date": "2026-12-02",
-          "localizedDescription": "七巧板 0.1.14（21）未签名真机测试版，请自行签名安装并保留现有存档。请重点验收：自然切歌期间持续拖住棋子，以及载入结束后的首次触控；声音设置列表快速滑动后能否正常抬手、退出；选关、玩家和设置窗口经历后台自然切歌后能否继续操作。已通过 12 项 Mac 离线回归和 arm64 iPhoneOS 构建，真机尚未验收。IPA SHA256: b3bb49a34a6f09d475dc221b29b6101a98624ebdb2b3bc44377b802211f884fb",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.14-b21/Tangram2000-0.1.14-b21-unsigned.ipa",
-          "size": 279596581,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.13",
-          "buildVersion": "15",
-          "date": "2026-12-01",
-          "localizedDescription": "七巧板 0.1.13（15）未签名真机测试版，请自行签名安装并保留现有存档。请重点验收：闲置和游玩中自然切歌时「载入中」是否在游戏画面正中央、消失后能否继续触控；未选曲警告能否确认关闭并恢复试听；破纪录第二个弹窗确认后能继续且纪录保存；选关左右翻页与完成后取消返回。已通过六项受控回归和 arm64 iPhoneOS 构建，真机尚未验收。IPA SHA256: 011c20152f3603152a7a670fed222285fed4ae09335eee5c27b076d5414d6095",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.13-b15/Tangram2000-0.1.13-b15-unsigned.ipa",
-          "size": 279577595,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.12",
-          "buildVersion": "14",
-          "date": "2026-12-01",
-          "localizedDescription": "七巧板 0.1.12（14）未签名测试版，请自行签名安装并保留现有存档。本版请重点复测：主菜单和游玩中自然切歌后触屏是否仍正常，设置预览中的警告提示是否正常显示，以及同关破纪录后能否关闭弹窗、重开游戏后能否保留纪录。已通过 arm64 iPhoneOS 构建与 441 个 App 文件逐项核验，真机尚未验收。IPA SHA256: dffb1fa5211f26b8e261811efe0019a41d7174e203f0c5942a1b2d82d16f3c61",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.12-b14/Tangram2000-0.1.12-b14-unsigned.ipa",
-          "size": 279562770,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.11",
-          "buildVersion": "13",
-          "date": "2026-12-01",
-          "localizedDescription": "七巧板 0.1.11（13）未签名测试版，请自行签名安装并保留现有存档。本版请重点验收中文玩家名的新增、改名和显示，未进关与游玩中自然切曲，原曲序及原有勾选，点击叉号收尾和完整退出音效，以及同关刷新纪录后保存。中文玩家名可使用 iPhone 系统字体，不替换原菜单字体。已通过 arm64 iPhoneOS 构建及 440 个 App 文件逐项核验；真机未验收，不代表已解决全部问题。IPA SHA256: bcd057eb01557c6c4a2979f2b1ade1917ed4ae7394f1dac3cc5ba9a3a36edbbc",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.11-b13/Tangram2000-0.1.11-b13-unsigned.ipa",
-          "size": 279298486,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.10",
-          "buildVersion": "12",
-          "date": "2026-11-30",
-          "localizedDescription": "启动黑屏修复候选测试版，未签名，请自行签名安装并保留现有存档。补齐冷启动时实际应用、场景、窗口就绪通知后的再次检查，保持原五个前台条件、单次启动与退出取消边界；不以固定延时或强制前台代替真实状态。本候选完整27项离线回归、真实iPhoneOS arm64 Release构建及Windows/Mac整包439文件校验通过；尚无真实UIKit、AV或手机运行证据，0.1.9打开黑屏的反馈保留，不承诺已消除全部问题。原素材、音频、曲序、存档和规则未改；名字任意中文仍未全面覆盖。IPA SHA256: 290439f8e12eb24aa48990f89ff7c33cdfcc61d2a0e4c3968ce40cffc1769186",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.10-b12/Tangram2000-0.1.10-b12-unsigned.ipa",
-          "size": 278829165,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.9",
-          "buildVersion": "11",
-          "date": "2026-11-30",
-          "localizedDescription": "真机反馈修复测试版（未签名，请自行签名安装；保留现有存档）。\r\n修复名字编辑中间草稿与取消、自然连续换曲后的棋盘交互、声音预览停止态、反复选关再入；完善冷启动时序和正常退出音效14完成回调后的清理。\r\n按原版播放逻辑：首次没有配置时使用原始20首顺序、从南泥湾开始；已有配置保留保存顺序和勾选，顺序播放跳过未勾选，随机按原算法。撤回旧“每次确定/启动必回南泥湾”的错误说明，不强制重置用户配置，也不冒任意高亮曲目具有独立记忆。\r\n已完成26个完整类114项同轮离线回归、真实iPhoneOS arm64 Release构建和Windows/Mac完整IPA校验；不等于真实UIKit/AV听音、手机、全关卡或零bug验收。\r\n名字字形仍有限于原“玩家”及已覆盖的95可打印ASCII，任意中文/混合输入未全面支持，不用近似字体冒充。\r\nIPA SHA256: 7e760e67a4a1280e0f6a1628113b2c93afe079e1ba9ba7cac5b63233add4f313",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.9-b11/Tangram2000-0.1.9-b11-unsigned.ipa",
-          "size": 278825358,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "10",
-          "date": "2026-11-29",
-          "localizedDescription": "七巧板 0.1.8 (10) · 真机测试修复版\r\n\r\n署名：zrhtop。沿用同一独立 App，覆盖更新并保留原有存档。\r\n\r\n本次修复：\r\n- 切歌预览、确定保存后反复重新打开播放列表的窗口激活链。\r\n- 播放列表及选关空白区域轻触、轻拖时的错误；缓存不可变背景解码，不修改原动画tick/游戏速度。\r\n- 后台返回后的音乐游标衔接；首次进入音的前台补播放时机。\r\n- 原“玩家”不改字收起键盘/点勾报错；无法用现有原字形显示或超宽的名字改为提交前提示并保留旧值，不再因此卡死。\r\n- 载入画面在原游戏画面中间显示。\r\n\r\n音乐语义：原版保存的是歌单及勾选/随机开关，不是最后试听曲号。iOS采用原始20曲稳定顺序；南泥湾仍勾选、随机关闭且其它条件为默认时，保存后首曲为南泥湾。不清除已有存档或强改用户勾选/开关。\r\n\r\n本机 iPhoneOS arm64 Release 已编译；相关本地 Source/离线回归通过。未在 Mac 播放或运行模拟器，不宣称 UIKit/AV/真机已验收、零bug或硬件波形/时序逐样本一致。此 IPA 未预签名，需使用既有方式自行签名安装。最低 iOS 17.0，横屏。\r\n\r\nIPA SHA256: b3545218ec7dda59181351472bd2875809b91e9f74f454c006f4c64df024f330",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.8-b10/Tangram2000-0.1.8-b10-unsigned.ipa",
-          "size": 278764899,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.7",
-          "buildVersion": "9",
-          "date": "2026-11-29",
-          "localizedDescription": "七巧板 0.1.7 (9) 翻页修复测试版，作者 zrhtop。\r\n\r\n修复选择关卡时误用备用图片尺寸，导致部分可翻页内容被判断为已到底的问题。现在按当前实际列表位图尺寸计算横向/纵向翻页范围；没有通过延长等待或跳过关卡掩盖问题。\r\n\r\n本地实际通过：\r\n- 保持原用例连续完成269–273五关、逐关保存并进入274；两次真正翻页动画正常。\r\n- 新增6项尺寸读取及边界回归。\r\n- 拖着拼块切后台→前台仍暂停→手动恢复→新拖动→正常退出。\r\n- 正常退出后沿同一存档目录创建全新会话，重新选择旧玩家并开始，原存档保持。\r\n\r\n包含0.1.6启动音频修复及此前的玩家菜单、退出、可移动悬浮辅助、无限提示/一键过关和后台暂停修改。原音乐、图片、规则及关卡不改。\r\n\r\niPhoneOS arm64 Release实际编译通过，最低iOS17.0。IPA未预签名，请按原方式自行签名安装。本地离线/受控音频回归和设备编译不代表本版真机AV、UIKit或所有关卡已验收，不能保证绝无bug。保留之前实机失败事实。\r\n\r\nBundle ID：dev.zrhtop.Tangram2000\r\n实际 IPA：278666395 字节\r\nSHA256：bab1b0e4894bafbb03ec3fac314839391a37d9d669ae4f6c92220716d687f448\r\n\r\n同一App更新，作者/图标/全部历史版本保留。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.7-b9/Tangram2000-0.1.7-b9-unsigned.ipa",
-          "size": 278666395,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.6",
-          "buildVersion": "8",
-          "date": "2026-11-29",
-          "localizedDescription": "七巧板 0.1.6 (8) 启动音频修复测试版，作者 zrhtop。\r\n\r\n本次针对 0.1.5 进入玩家页前的 invalidPlayerTime 报错：\r\n- 恢复音频初始化顺序，区分排程尚未开始与真实播放进度。\r\n- 按实际播放器时钟采样率精确换算原 WAV 源帧，避免把合法时钟差异误判为故障。\r\n- 不把缺失时间伪造为 0，不修改原音乐成品、关卡、图片或规则。\r\n\r\n本地定向回归 62 项通过，含启动时钟边界进入真实玩家页、暂停音乐跨后台恢复、新建/修改空名与重名、帮助重复打开、游戏中取消退出后继续拖块及正常确认退出。保留可移动辅助按钮、无限提示、一键过关、后台自动暂停及原版操作。\r\n\r\niPhoneOS arm64 设备目标实际编译通过。最低 iOS 17.0。IPA 未预签名，请按原方式自行签名安装。\r\n特别说明：0.1.5 的手机失败记录保留；上述本地受控音频与设备编译不等于本版 AV 真机验证，本版仍待重签后确认，不能保证绝无 bug 或宣称全关卡已验收。\r\n\r\nBundle ID：dev.zrhtop.Tangram2000\r\n实际 IPA：278656885 字节\r\nSHA256：f385486c57d219f86c1a23ac26812bfcc6c00d0ca849ba07503b9bed7e4cdd68\r\n\r\n同一 App 更新，作者/图标/历史版本保留。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v0.1.6-b8/Tangram2000-0.1.6-b8-unsigned.ipa",
-          "size": 278656885,
           "minOSVersion": "17.0"
         }
       ]
