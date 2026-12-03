@@ -9,6 +9,7 @@ on:
       - codex/snoozleberg-b6-scene-launch
       - codex/snoozleberg-b7-debit-landscape
       - codex/snoozleberg-b8-quit-menu
+      - codex/snoozleberg-b9-persistent-saves
     paths:
       - games/snoozleberg/**
       - .github/workflows/publish-snoozleberg.yml

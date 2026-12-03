@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish only the hash-locked Snoozleberg b8 IPA through the existing store path."""
+"""Publish only the hash-locked Snoozleberg b9 IPA through the existing store path."""
 import argparse
 import copy
 import hashlib
@@ -14,21 +14,23 @@ ROOT = Path(__file__).resolve().parents[2]
 GAME = Path(__file__).resolve().parent
 REPO = 'zrhtop/ZZS-IPA-Store'
 BUNDLE = 'top.zrh.snoozleberg'
-EXPECTED = {'version': '1.0', 'buildVersion': '8', 'size': 20069027,
-            'sha256': '63c32443b48e11ac08e936a102f5458eb4486bf9e2798dc23d74ec2b03751bed',
+EXPECTED = {'version': '1.0', 'buildVersion': '9', 'size': 20090916,
+            'sha256': '1314f9730de19a68fe44d32836f3a41ccaafb6dc19dfa0229b378e2e3a2d9182',
             'bundleIdentifier': BUNDLE, 'minOSVersion': '15.0'}
-TAG = 'top.zrh.snoozleberg-v1.0-b8'
-IPA = GAME / 'delivery/Snoozleberg-1.0-b8.ipa'
+TAG = 'top.zrh.snoozleberg-v1.0-b9'
+IPA = GAME / 'delivery/Snoozleberg-1.0-b9.ipa'
 URL = f'https://github.com/{REPO}/releases/download/{TAG}/{IPA.name}'
-DESCRIPTION = ('《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集原版内容离线内置，'
-               '保留即时无限生命和横屏；b8 修复 Quit game 黑屏，退出返回选集菜单并可重新进入游戏。'
-               'iPhone/iPad、iOS 15+。需侧载工具重签安装，尚未完成 LiveContainer 真机验证。')
-NOTES = ('梦游先生 1.0 (build 8)\n'
-         '- 修复 Quit game 跳转旧网站缺失菜单而导致黑屏的问题，退出返回九集选集菜单。\n'
-         '- 原生拦截旧菜单导航，并补齐离线返回页和 .htm MIME 支持。\n'
-         '- 保留 b7 的九集游戏、作弊桥、Ruffle 与横屏配置，游戏文件逐字节未变。\n'
-         '验证：浏览器真实点击第一集 Quit、返回选集、重新进入第一关、即时作弊开关及四个返回入口共 8 项通过；设备构建、签名及包审计通过。\n'
-         '限制：未在 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 真机验证，其他集 Quit 按钮未逐集手点。\n'
+DESCRIPTION = ('《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集原版内容离线内置。'
+               'b9 增加九集独立本地存档、关卡检查点自动保存和手动存取，返回选集点击已存集数继续。'
+               '读取后从该关开头继续，不是关内即时快照；保留即时无限生命、横屏及 Quit 返回菜单。'
+               'iPhone/iPad、iOS 15+，需侧载重签；尚未完成 LiveContainer 真机验证。')
+NOTES = ('梦游先生 1.0 (build 9)\n'
+         '- 修复第 1–8 集原作 Save/Load 接口，并为第 9 集补齐保存、读取入口；每集独立存档。\n'
+         '- 当前关卡检查点自动保存到原生 Application Support 文件，原子写入并确认读取，不依赖网页端口或内存；返回选集点击已存集数继续。\n'
+         '- 悬浮面板可手动保存/读取，读取从该关开头继续，不保存关内机关瞬间状态和作弊开关；删除应用/LiveContainer 容器会删除存档。\n'
+         '- 原作 FSCommand 保存回调延后执行，避免重入失败；增加写入错误提示、备份恢复和输入校验。保留 b8 Quit 菜单修复、横屏与游戏 SWF。\n'
+         '验证：44 个检查点自动存取与恢复场景动画、8 集原作保存/读取按钮、九集不同进度隔离、桌面浏览器 SIGKILL 后跨端口重开、同份 Swift 存档核心跨进程/损坏/失败用例通过；第一集 27 项扣命/开关回归、设备构建与包/签名检查通过。\n'
+         '限制：检查点测试为受控入口，不代表九集全程通关；原生文件核心在 macOS 测试，WK 传输与 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 实际冷启动仍待真机确认。\n'
          f'IPA SHA-256: {EXPECTED["sha256"]}')
 
 def command(*args):
@@ -42,7 +44,7 @@ def command(*args):
 def verify():
     spec = importlib.util.spec_from_file_location('snoozleberg_audit', GAME / 'audit_ipa.py')
     audit = importlib.util.module_from_spec(spec); spec.loader.exec_module(audit)
-    actual = audit.audit(IPA, BUNDLE, '1.0', '8')
+    actual = audit.audit(IPA, BUNDLE, '1.0', '9')
     for key, value in EXPECTED.items():
         if actual.get(key) != value: raise RuntimeError(f'IPA {key} mismatch')
     launch_spec = importlib.util.spec_from_file_location('snoozleberg_launch', GAME / 'validate_launch.py')
@@ -109,7 +111,7 @@ def publish(actual):
         with tempfile.NamedTemporaryFile(mode='w', suffix='.txt', encoding='utf-8') as body:
             body.write(NOTES+'\n\n发布提交：'+commit+'\n'); body.flush()
             command('gh','release','create',TAG,str(IPA),'--repo',REPO,'--target',commit,
-                    '--title','梦游先生 1.0 (build 8)','--notes-file',body.name,'--draft')
+                    '--title','梦游先生 1.0 (build 9)','--notes-file',body.name,'--draft')
     else:
         names = {a['name'] for a in rel.get('assets',[])}
         if names - {IPA.name}: raise RuntimeError('Unexpected release assets; nothing replaced')
@@ -139,7 +141,7 @@ def publish(actual):
     staged = command('git','diff','--cached','--name-only')
     if staged:
         if staged != 'docs/source.json': raise RuntimeError('Unexpected staged paths')
-        command('git','commit','-m','Publish Snoozleberg 1.0 (8) quit menu recovery [skip ci]')
+        command('git','commit','-m','Publish Snoozleberg 1.0 (9) persistent per-episode checkpoints [skip ci]')
         command('git','push','origin','HEAD:main')
     # Built-in GITHUB_TOKEN does not recursively trigger Pages on its own commit.
     command('gh','workflow','run','publish.yml','--repo',REPO,'--ref','main')

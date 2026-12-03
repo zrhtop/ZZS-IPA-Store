@@ -1,9 +1,25 @@
 {
-  "specificScope": "episode 1 natural Quit -> selection -> reenter level 1; 4 legacy offline menu routes",
-  "browserChecks": 8,
-  "allPassed": true,
-  "gameAndCheatBytesUnchangedFromB7": true,
+  "specificScope": "nine independent level checkpoints (8*5+4); original Save/Load buttons; native file persistence core and browser forced-restart",
+  "checkpoints": 44,
+  "autoSaveAndReadCases": 231,
+  "originalButtonCases": 41,
+  "nativeStoreTests": 8,
+  "cheatDebitCases": 27,
+  "crossPortBrowserSIGKILLRecovery": true,
+  "mixedProgressAcrossNineSlots": [
+    2,
+    3,
+    4,
+    5,
+    1,
+    2,
+    3,
+    4,
+    2
+  ],
+  "gameSWFsUnchangedFromB8": true,
   "realDeviceRun": false,
   "liveContainerRun": false,
-  "simulatorRun": false
+  "simulatorRun": false,
+  "nativeCoreRuntimePlatform": "macOS, same SaveStore.swift source; iOS WK reply transport compiled but not device tested"
 }
