@@ -125,6 +125,15 @@
       },
       "versions": [
         {
+          "version": "0.1.6",
+          "buildVersion": "7",
+          "date": "2026-12-03",
+          "localizedDescription": "联机统一使用 Windows 原版 TCP/IP：iPhone 和 Windows 都可以开房。同一局域网内，加入方只需输入房主的 IPv4 地址，无需连接码。联机棋盘和按键沿用单人布局。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。双 iPhone、Windows 原版作房主、iPhone 作房主的完整对局及两端结算仍待真机验证。\n\nIPA SHA-256: 9cec7fd5e6d3b62ea7b48d2af5593f9a569645770d06c66b15ac69cf6d85b46a",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.6-b7/Columns2000-0.1.6-b7-unsigned.ipa",
+          "size": 25519961,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.5",
           "buildVersion": "6",
           "date": "2026-12-03",
