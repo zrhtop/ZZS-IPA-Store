@@ -1,0 +1,79 @@
+{
+  "bundleIdentifier": "top.zrh.snoozleberg",
+  "name": "梦游先生",
+  "version": "1.0",
+  "buildVersion": "5",
+  "minOSVersion": "15.0",
+  "size": 20060652,
+  "sha256": "8765d4deb263cbdfd2132e1d2a612914d0af63b8e41fc17238ce85bc0537310e",
+  "arm64": true,
+  "machoPlatform": "iOS device",
+  "appPermissions": {
+    "privacy": {},
+    "entitlements": []
+  },
+  "bundleCodeSignaturePresent": true,
+  "signatureAssessment": "not-verified; entitlement file inventory is not signature extraction",
+  "verifiedWebFiles": {
+    "bridge.swf": {
+      "size": 981,
+      "sha256": "a2da3b19966c591b5f6ee36dae244a14138d9ea7aade905967333b876bb3d9b1"
+    },
+    "games/ep1.swf": {
+      "size": 654658,
+      "sha256": "cb27febbb8075daa7dcf1a3f3924dc03a0be2ce9b4fa551f8abdc4bc8c7aeba3"
+    },
+    "games/ep2.swf": {
+      "size": 801847,
+      "sha256": "86bb040891b6194451cdfb128479f9be7cc929f090fffe142bfc3978d7815f59"
+    },
+    "games/ep3.swf": {
+      "size": 910922,
+      "sha256": "8a961ee70bdf3fcc9cf25ecb1df6e4d25ee6a45c6ad14e43e9e9fd18a52f2805"
+    },
+    "games/ep4.swf": {
+      "size": 969212,
+      "sha256": "06af96e6fb6ce728bbfcad7f68aad93733df6a38ebdf9dbd31b40803bb0000a2"
+    },
+    "games/ep5.swf": {
+      "size": 965119,
+      "sha256": "ad5e6153951e36f4436e45cf6c8ecf691f0b35b542780cc0af622f57da457211"
+    },
+    "games/ep6.swf": {
+      "size": 1121701,
+      "sha256": "b5caf97db7e21b269d042e450a943bab3702c4e98a49f1265555507c76edcb0d"
+    },
+    "games/ep7.swf": {
+      "size": 1059728,
+      "sha256": "40de082aec2acdceeaadc5cb36be22704e9ce1c6d3cbeac4be8726e63c664293"
+    },
+    "games/ep8.swf": {
+      "size": 1242421,
+      "sha256": "caab0eb17cf7e2ef4cb7e8a061f5a8cdbc64fa37795cd5b3984b5d2fe4a977ba"
+    },
+    "games/ep9.swf": {
+      "size": 727498,
+      "sha256": "50a3126804d3ab42ef0c352d803a9dc836a1857f4770a3547ad65331699d4e86"
+    },
+    "host.js": {
+      "size": 3508,
+      "sha256": "8cf6df59342dff6fb5a7e605a2ef797fc7bcbca8c8b80791b89294878518aedf"
+    },
+    "index.html": {
+      "size": 3016,
+      "sha256": "6fc07adc6f2fcc06a3546d00b915b1164ce274e2b289d9b3c512b2e2b171106a"
+    },
+    "ruffle/ruffle.js": {
+      "size": 683062,
+      "sha256": "3abfdeee9373e3ad654973d31cbb255d75dfdcbf44124d5d9882f026d99bc8b7"
+    },
+    "ruffle/ruffle_web-wasm_mvp_bg.UMWKJ7EM.wasm": {
+      "size": 14513591,
+      "sha256": "070f9859d2ebe421388cc437ccf950fe98c344850ba91faf340730a00e14df44"
+    },
+    "ruffle/ruffle_web_bg.QDRSAAAZ.wasm": {
+      "size": 14638326,
+      "sha256": "ab23c8d226603425f4f4b620aa035c64df46dba9e8149e7e33ef54e0a25547cb"
+    }
+  }
+}
