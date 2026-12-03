@@ -11,7 +11,7 @@
       "bundleIdentifier": "top.zrh.snoozleberg",
       "developerName": "Sarbakan（原作） · ZRH（iOS 适配）",
       "subtitle": "原版 9 集全收录 · 离线内置",
-      "localizedDescription": "《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集原版内容离线内置，可拖动悬浮按钮打开作弊面板，局内切换无需重载。b7 修复第一集实际扣命入口，保留原跌落与重试；原生配置仅允许横屏。iPhone/iPad、iOS 15+。未做 LiveContainer 真机实测，需侧载工具重签安装。",
+      "localizedDescription": "《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集原版内容离线内置，保留即时无限生命和横屏；b8 修复 Quit game 黑屏，退出返回选集菜单并可重新进入游戏。iPhone/iPad、iOS 15+。需侧载工具重签安装，尚未完成 LiveContainer 真机验证。",
       "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b4/icon-1024.png",
       "category": "games",
       "appPermissions": {
@@ -19,6 +19,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "8",
+          "date": "2026-12-03",
+          "localizedDescription": "梦游先生 1.0 (build 8)\n- 修复 Quit game 跳转旧网站缺失菜单而导致黑屏的问题，退出返回九集选集菜单。\n- 原生拦截旧菜单导航，并补齐离线返回页和 .htm MIME 支持。\n- 保留 b7 的九集游戏、作弊桥、Ruffle 与横屏配置，游戏文件逐字节未变。\n验证：浏览器真实点击第一集 Quit、返回选集、重新进入第一关、即时作弊开关及四个返回入口共 8 项通过；设备构建、签名及包审计通过。\n限制：未在 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 真机验证，其他集 Quit 按钮未逐集手点。\nIPA SHA-256: 63c32443b48e11ac08e936a102f5458eb4486bf9e2798dc23d74ec2b03751bed",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b8/Snoozleberg-1.0-b8.ipa",
+          "size": 20069027,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0",
           "buildVersion": "7",
