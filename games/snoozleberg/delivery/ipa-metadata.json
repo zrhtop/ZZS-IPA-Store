@@ -2,10 +2,10 @@
   "bundleIdentifier": "top.zrh.snoozleberg",
   "name": "梦游先生",
   "version": "1.0",
-  "buildVersion": "8",
+  "buildVersion": "9",
   "minOSVersion": "15.0",
-  "size": 20069027,
-  "sha256": "63c32443b48e11ac08e936a102f5458eb4486bf9e2798dc23d74ec2b03751bed",
+  "size": 20090916,
+  "sha256": "1314f9730de19a68fe44d32836f3a41ccaafb6dc19dfa0229b378e2e3a2d9182",
   "arm64": true,
   "machoPlatform": "iOS device",
   "appPermissions": {
@@ -24,8 +24,8 @@
       "sha256": "b020397fa2faaedbb5c2f5fc8ab1eae7eae1ee78cfee37bf09c99d97ce863553"
     },
     "bridge.swf": {
-      "size": 981,
-      "sha256": "a2da3b19966c591b5f6ee36dae244a14138d9ea7aade905967333b876bb3d9b1"
+      "size": 5958,
+      "sha256": "7052b990f1a0f5ac2aecc96be558ecb5af617f0c700d3de9fea34387d78c3ede"
     },
     "games/Menu.htm": {
       "size": 396,
@@ -72,12 +72,12 @@
       "sha256": "50a3126804d3ab42ef0c352d803a9dc836a1857f4770a3547ad65331699d4e86"
     },
     "host.js": {
-      "size": 3609,
-      "sha256": "09079b7d7ff4be2e02ac949281f707d00cef0aae19fe8930d382008f3e587f01"
+      "size": 8902,
+      "sha256": "d188cfc1b7b6b06e5d037aa2d0b923876ce7ec7c10c9b2d8a20f3b527d08d6a7"
     },
     "index.html": {
-      "size": 3016,
-      "sha256": "6fc07adc6f2fcc06a3546d00b915b1164ce274e2b289d9b3c512b2e2b171106a"
+      "size": 3850,
+      "sha256": "b8e160eef46ad87028902b3b797d1a731652642da6a2c8c1d79ff9f27104567a"
     },
     "ruffle/ruffle.js": {
       "size": 683062,
