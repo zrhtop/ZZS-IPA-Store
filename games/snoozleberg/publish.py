@@ -57,6 +57,15 @@ def verify():
     print(json.dumps({key: actual[key] for key in EXPECTED}, indent=2), flush=True)
     return actual
 
+def release_state():
+    # A draft's tag ref need not exist yet; the /releases/tags endpoint can 404
+    # even after gh has successfully uploaded/downloaded its assets. The
+    # authenticated release list includes drafts, so resume that exact object.
+    releases = json.loads(command('gh', 'api', f'repos/{REPO}/releases?per_page=100'))
+    matches = [r for r in releases if r.get('tag_name') == TAG]
+    if len(matches) > 1: raise RuntimeError('Ambiguous same-tag releases; no mutation performed')
+    return matches[0] if matches else None
+
 def tests():
     print(command('python3', '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_*.py', '-v'))
 
@@ -93,15 +102,14 @@ def publish(actual):
     commit = os.environ.get('GITHUB_SHA','')
     if len(commit) != 40: raise RuntimeError('Missing reviewed source commit')
     tests()
-    probe = subprocess.run(['gh','api',f'repos/{REPO}/releases/tags/{TAG}'], cwd=ROOT, text=True, capture_output=True)
-    if probe.returncode:
-        if '404' not in probe.stderr: raise RuntimeError('Could not establish whether release exists: '+probe.stderr)
+    rel = release_state()
+    if rel is None:
         with tempfile.NamedTemporaryFile(mode='w', suffix='.txt', encoding='utf-8') as body:
             body.write(NOTES+'\n\n发布提交：'+commit+'\n'); body.flush()
             command('gh','release','create',TAG,str(IPA),'--repo',REPO,'--target',commit,
                     '--title','梦游先生 1.0 (build 5)','--notes-file',body.name,'--draft')
     else:
-        rel = json.loads(probe.stdout); names = {a['name'] for a in rel.get('assets',[])}
+        names = {a['name'] for a in rel.get('assets',[])}
         if names - {IPA.name}: raise RuntimeError('Unexpected release assets; nothing replaced')
         if IPA.name not in names:
             if not rel.get('draft'): raise RuntimeError('Published release missing IPA; refusing ambiguous repair')
@@ -112,11 +120,11 @@ def publish(actual):
         downloaded = Path(tmp,IPA.name).read_bytes()
         if len(downloaded) != EXPECTED['size'] or hashlib.sha256(downloaded).hexdigest() != EXPECTED['sha256']:
             raise RuntimeError('Uploaded IPA differs from verified local artifact')
-    rel = json.loads(command('gh','api',f'repos/{REPO}/releases/tags/{TAG}'))
+    rel = release_state()
     if {a['name'] for a in rel['assets']} != {IPA.name}: raise RuntimeError('Expected exactly one IPA asset')
     if rel.get('draft'):
         command('gh','release','edit',TAG,'--repo',REPO,'--draft=false','--latest=false')
-    rel = json.loads(command('gh','api',f'repos/{REPO}/releases/tags/{TAG}'))
+    rel = release_state()
     # Preserve the existing Actions sync mechanism and its serialization lock.
     command('git','pull','--ff-only','origin','main')
     path = ROOT / 'docs/source.json'; before = json.loads(path.read_text())
