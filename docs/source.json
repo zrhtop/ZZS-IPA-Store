@@ -125,6 +125,15 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-03",
+          "localizedDescription": "《俄罗斯宝石2000》0.1.2（3）测试版。支持 iOS 17 或更新版本，IPA 未签名，需自行签名安装。\r\n\r\n• 恢复原版式 TCP/IP 局域网建房和加入，不再扫码。两台设备连同一 Wi‑Fi；主持方分享房间地址和一次性码，等连接成功后再点开始。不支持与 Win32 原版互通。\r\n• 首次回到前台时，同一首背景音乐从原进度继续；手动停过的音乐不会自行播放。\r\n• 使用实体按键应用音乐设置，也会保存选项。\r\n\r\nWindows 回归 183/183，直连与协调器模拟通过；iPhoneOS Release 构建通过。双 iPhone 局域网及实机音乐续播仍待验收。\r\n\r\nIPA SHA-256: 32b22bbae1b4586e8489c9bc238f1c4899b82f79dbf47c1ebb9b8f9f7115a77d",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.2-b3/Columns2000-0.1.2-b3-unsigned.ipa",
+          "size": 21704292,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "2",
           "date": "2026-12-03",
