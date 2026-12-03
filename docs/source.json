@@ -109,6 +109,33 @@
       ]
     },
     {
+      "name": "俄罗斯宝石2000",
+      "bundleIdentifier": "dev.zrhtop.Columns2000",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "《俄罗斯宝石2000》0.1.0（1）测试版，iOS 17 或更新版本。IPA 未签名，需自行签名。\r\n\r\n包含单人、本机双人、扫码附近联机、五种原版动态背景、私有存档与高分。Windows 回归 172/172，iPhoneOS Release 编译通过。两台真机上的扫码、权限、音乐、切后台、重连和终局仍待验证。\r\n\r\nIPA SHA-256: 246fc5c780ad53a2fa014b10b278becfe1b073b08e89e2a4503a93346c60f6e2",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.0-b1/Columns2000-app-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描好友的附近联机配对码，不保存拍摄画面。",
+          "NSLocalNetworkUsageDescription": "用于与身边的好友连接，进行俄罗斯宝石双人对战。"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-03",
+          "localizedDescription": "《俄罗斯宝石2000》0.1.0（1）测试版，iOS 17 或更新版本。IPA 未签名，需自行签名。\r\n\r\n包含单人、本机双人、扫码附近联机、五种原版动态背景、私有存档与高分。Windows 回归 172/172，iPhoneOS Release 编译通过。两台真机上的扫码、权限、音乐、切后台、重连和终局仍待验证。\r\n\r\nIPA SHA-256: 246fc5c780ad53a2fa014b10b278becfe1b073b08e89e2a4503a93346c60f6e2",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.0-b1/Columns2000-0.1.0-b1-unsigned.ipa",
+          "size": 21637779,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "WardWords",
       "bundleIdentifier": "jp.zrh.wardwords",
       "developerName": "ZZS",
