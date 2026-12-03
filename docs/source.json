@@ -23,7 +23,7 @@
           "version": "1.0",
           "buildVersion": "9",
           "date": "2026-12-03",
-          "localizedDescription": "梦游先生 1.0 (build 9)\n- 修复第 1–8 集原作 Save/Load 接口，并为第 9 集补齐保存、读取入口；每集独立存档。\n- 当前关卡检查点自动保存到原生 Application Support 文件，原子写入并确认读取，不依赖网页端口或内存；返回选集点击已存集数继续。\n- 悬浮面板可手动保存/读取，读取从该关开头继续，不保存关内机关瞬间状态和作弊开关；删除应用/LiveContainer 容器会删除存档。\n- 原作 FSCommand 保存回调延后执行，避免重入失败；增加写入错误提示、备份恢复和输入校验。保留 b8 Quit 菜单修复、横屏与游戏 SWF。\n验证：44 个检查点自动存取与恢复场景动画、8 集原作保存/读取按钮、九集不同进度隔离、桌面浏览器 SIGKILL 后跨端口重开、同份 Swift 存档核心跨进程/损坏/失败用例通过；第一集 27 项扣命/开关回归、设备构建与包/签名检查通过。\n限制：检查点测试为受控入口，不代表九集全程通关；原生文件核心在 macOS 测试，WK 传输与 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 实际冷启动仍待真机确认。\nIPA SHA-256: 1314f9730de19a68fe44d32836f3a41ccaafb6dc19dfa0229b378e2e3a2d9182",
+          "localizedDescription": "梦游先生 1.0 (build 9)\n- 修复第 1–8 集原作 Save/Load 接口，并为第 9 集补齐保存、读取入口；每集独立存档。\n- 当前关卡检查点自动保存到原生 Application Support 文件，原子写入并确认读取，不依赖网页端口或内存；返回选集点击已存集数继续。\n- 悬浮面板可手动保存/读取，读取从该关开头继续，不保存关内机关瞬间状态和作弊开关；删除应用/LiveContainer 容器会删除存档。\n- 原作 FSCommand 保存回调延后执行，避免重入失败；增加写入错误提示、备份恢复和输入校验。保留 b8 Quit 菜单修复、横屏与游戏 SWF。\n验证：44 个检查点自动存取与恢复场景动画、8 集原作保存/读取按钮、九集不同进度隔离、桌面浏览器 SIGKILL 后跨端口重开、同份 Swift 存档核心跨进程/损坏/失败用例通过；第一集 27 项扣命/开关回归、设备构建与包/签名检查通过。\n限制：检查点测试为受控入口，不代表九集全程通关；原生文件核心在 macOS 测试，WK 传输与 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 实际冷启动仍待真机确认。\nIPA SHA-256: 1314f9730de19a68fe44d32836f3a41ccaafb6dc19dfa0229b378e2e3a2d9182\n\n发布提交：1fea21d95ee78ee7e6ebdfaae30a8dcafdeaf612",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b9/Snoozleberg-1.0-b9.ipa",
           "size": 20090916,
           "minOSVersion": "15.0"
