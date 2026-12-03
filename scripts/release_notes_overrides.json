@@ -12,5 +12,8 @@
   },
   "dev.zrhtop.Tangram2000": {
     "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v1.0.0-b27/Tangram-AppIcon-1024-v1.png"
+  },
+  "dev.zrhtop.Columns2000": {
+    "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.5-b6/Columns2000-app-icon.png"
   }
 }
