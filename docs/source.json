@@ -62,6 +62,15 @@
       },
       "versions": [
         {
+          "version": "1.0.0",
+          "buildVersion": "27",
+          "date": "2026-12-03",
+          "localizedDescription": "七巧板 1.0 正式版（包内 1.0.0，构建 27）。适用 iOS 17 或更新版本。桌面应用名称现为「七巧板」，移除了「试玩」字样；玩法、关卡、资源及存档格式未改。此 IPA 未签名，请自行签名安装并保留现有存档。新版尚待真机确认。\n\nIPA SHA-256: 9401cbaa8ee066548e47c2bcf5c16a6805b281f8851a99fbca1959c14a63c77a",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v1.0.0-b27/Tangram2000-1.0.0-b27-unsigned.ipa",
+          "size": 279615689,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.19",
           "buildVersion": "26",
           "date": "2026-12-02",
