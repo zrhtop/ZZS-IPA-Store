@@ -125,6 +125,15 @@
       },
       "versions": [
         {
+          "version": "0.1.5",
+          "buildVersion": "6",
+          "date": "2026-12-03",
+          "localizedDescription": "iPhone 新增「开设 Windows 原版兼容房间」入口：在同一局域网内，未修改的 Windows 原版可通过 TCP/IP 输入 iPhone 显示的 IPv4 地址加入。保留 Windows 原版开房、iPhone 加入，以及双 iPhone 联机。更换为以原版素材为原型的新图标。\n\niOS 17 或更新版本；IPA 未签名，需自行签名安装。实体设备上的整局联机与两端结算仍待验收。\n\nIPA SHA-256: 21a77d2f60c04937151e0e18ca02dbc0949e6b7e1c5f2c42478a084346174e41",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.5-b6/Columns2000-0.1.5-b6-unsigned.ipa",
+          "size": 25518156,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.4",
           "buildVersion": "5",
           "date": "2026-12-03",
