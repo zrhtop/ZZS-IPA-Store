@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - codex/snoozleberg-b5-live-cheats
+      - codex/snoozleberg-b5-draft-recovery
     paths:
       - games/snoozleberg/**
       - .github/workflows/publish-snoozleberg.yml
