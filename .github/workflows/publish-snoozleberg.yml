@@ -6,6 +6,7 @@ on:
       - main
       - codex/snoozleberg-b5-live-cheats
       - codex/snoozleberg-b5-draft-recovery
+      - codex/snoozleberg-b6-scene-launch
     paths:
       - games/snoozleberg/**
       - .github/workflows/publish-snoozleberg.yml
@@ -27,7 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify exact previously tested arm64 IPA
+      - name: Verify exact arm64 IPA and iOS 27 scene launch configuration
         run: python3 games/snoozleberg/publish.py --verify-only
       - name: Run all offline source tests
         run: python3 -m unittest discover -s tests -p 'test_*.py' -v

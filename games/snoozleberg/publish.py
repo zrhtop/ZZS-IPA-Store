@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish only the hash-locked Snoozleberg b5 IPA through the existing store path."""
+"""Publish only the hash-locked Snoozleberg b6 IPA through the existing store path."""
 import argparse
 import copy
 import hashlib
@@ -14,24 +14,24 @@ ROOT = Path(__file__).resolve().parents[2]
 GAME = Path(__file__).resolve().parent
 REPO = 'zrhtop/ZZS-IPA-Store'
 BUNDLE = 'top.zrh.snoozleberg'
-EXPECTED = {'version': '1.0', 'buildVersion': '5', 'size': 20060652,
-            'sha256': '8765d4deb263cbdfd2132e1d2a612914d0af63b8e41fc17238ce85bc0537310e',
+EXPECTED = {'version': '1.0', 'buildVersion': '6', 'size': 20063119,
+            'sha256': '3c1b3c8458d42cee64156128420396632ab0b488cc1f6678fb147499a2e6ed4c',
             'bundleIdentifier': BUNDLE, 'minOSVersion': '15.0'}
-TAG = 'top.zrh.snoozleberg-v1.0-b5'
-IPA = GAME / 'delivery/Snoozleberg-1.0-b5.ipa'
+TAG = 'top.zrh.snoozleberg-v1.0-b6'
+IPA = GAME / 'delivery/Snoozleberg-1.0-b6.ipa'
 URL = f'https://github.com/{REPO}/releases/download/{TAG}/{IPA.name}'
 DESCRIPTION = ('《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集原版内容离线内置，'
                '选集即玩。可拖动悬浮按钮打开作弊面板，9 集无限生命支持游戏内即时开关，'
                '无需重载当前游戏；关闭后恢复原规则，保留原死亡与重试动画。'
                'iPhone/iPad、iOS 15+。已做浏览器回归，未做真机实测；需使用侧载工具重签安装。')
-NOTES = ('梦游先生 1.0 (build 5)\n'
-         '- 修复全 9 集原有无限生命的计数、失败与重试分支。\n'
-         '- 游戏内开关即时生效，不再换载 SWF 或重建播放器。\n'
-         '- 默认关闭，关闭后按当前计数恢复原规则；保留原游戏内容、死亡动画、图标与离线运行时。\n'
-         '- 75 项有效受控回归、9 项临界计数用例，以及九集共 180 次开关测试通过。\n'
-         '验证边界：浏览器/真实 Ruffle 运行时和 arm64 设备构建；未进行 iPhone/iPad 真机实测或逐关自然通关。'
-         '原生宿主已重建；原游戏内部 UI 与素材保留。\n'
-         'IPA 为 ad-hoc 封装，需通过 AltStore Classic 等既有侧载工具重新签名安装。\n'
+NOTES = ('梦游先生 1.0 (build 6)\n'
+         '- 修复 b5 原生外壳遗漏 UIScene 配置的 iOS 27 启动兼容缺陷。\n'
+         '- 新增 SceneDelegate 和显式应用窗口场景，使用标准 Xcode arm64 设备构建。\n'
+         '- 游戏、作弊和离线运行时与 b5 逐字节相同；局内无限生命开关逻辑未改动。\n'
+         '- 已通过设备构建、包/签名检查及实际 IPA 的 iOS 27 启动配置预检。\n'
+         '验证边界：尚未在用户的 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 环境实测，'
+         '不宣称已真机验证不闪退；需在 LiveContainer 更新导入并重新签名。\n'
+         '原图标、作者署名和历史版本保留。IPA 为 ad-hoc 封装，须由侧载工具重签。\n'
          f'IPA SHA-256: {EXPECTED["sha256"]}')
 
 def command(*args):
@@ -45,9 +45,14 @@ def command(*args):
 def verify():
     spec = importlib.util.spec_from_file_location('snoozleberg_audit', GAME / 'audit_ipa.py')
     audit = importlib.util.module_from_spec(spec); spec.loader.exec_module(audit)
-    actual = audit.audit(IPA, BUNDLE, '1.0', '5')
+    actual = audit.audit(IPA, BUNDLE, '1.0', '6')
     for key, value in EXPECTED.items():
         if actual.get(key) != value: raise RuntimeError(f'IPA {key} mismatch')
+    launch_spec = importlib.util.spec_from_file_location('snoozleberg_launch', GAME / 'validate_launch.py')
+    launch = importlib.util.module_from_spec(launch_spec); launch_spec.loader.exec_module(launch)
+    launch_result = launch.inspect(IPA, require_scenes=True)
+    if not launch_result['passed']: raise RuntimeError('iOS 27 scene launch preflight failed: '+str(launch_result['errors']))
+    print(json.dumps(launch_result, ensure_ascii=False, indent=2), flush=True)
     saved = json.loads((GAME / 'delivery/ipa-metadata.json').read_text())
     for key in EXPECTED:
         if saved.get(key) != actual.get(key): raise RuntimeError(f'Recorded metadata {key} mismatch')
@@ -107,7 +112,7 @@ def publish(actual):
         with tempfile.NamedTemporaryFile(mode='w', suffix='.txt', encoding='utf-8') as body:
             body.write(NOTES+'\n\n发布提交：'+commit+'\n'); body.flush()
             command('gh','release','create',TAG,str(IPA),'--repo',REPO,'--target',commit,
-                    '--title','梦游先生 1.0 (build 5)','--notes-file',body.name,'--draft')
+                    '--title','梦游先生 1.0 (build 6)','--notes-file',body.name,'--draft')
     else:
         names = {a['name'] for a in rel.get('assets',[])}
         if names - {IPA.name}: raise RuntimeError('Unexpected release assets; nothing replaced')
@@ -137,7 +142,7 @@ def publish(actual):
     staged = command('git','diff','--cached','--name-only')
     if staged:
         if staged != 'docs/source.json': raise RuntimeError('Unexpected staged paths')
-        command('git','commit','-m','Publish Snoozleberg 1.0 (5) live cheats [skip ci]')
+        command('git','commit','-m','Publish Snoozleberg 1.0 (6) iOS 27 scene launch fix [skip ci]')
         command('git','push','origin','HEAD:main')
     # Built-in GITHUB_TOKEN does not recursively trigger Pages on its own commit.
     command('gh','workflow','run','publish.yml','--repo',REPO,'--ref','main')

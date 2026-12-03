@@ -1,11 +1,8 @@
 {
-  "productControlledCases": 75,
-  "baselineControlledCases": 75,
-  "additionalCapCases": 9,
-  "productionEpisodeUITests": 9,
-  "productionUIToggleTotal": 180,
   "nativeDeviceBuild": true,
   "realDeviceRun": false,
+  "liveContainerRun": false,
   "simulatorRun": false,
-  "fullPlaythrough": false
+  "sceneLaunchPreflight": true,
+  "webByteIdenticalToB5": true
 }
