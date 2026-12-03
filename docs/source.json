@@ -125,6 +125,15 @@
       },
       "versions": [
         {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-03",
+          "localizedDescription": "新增 Windows 原版局域网加入入口：Windows 原版通过 TCP/IP 开房，iPhone 在双人界面点「加入 Windows 原版」，输入主持方 IP。保留现有双 iPhone 联机，完善加入页的地址回填。原版加速规则、音乐和背景不变。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。Windows 原版与 iPhone 的整局联机及两端结算一致性待真机验证。\n\nIPA SHA-256: ee7b1dad3fbe69d6dfe021e44474ec2b12e81d24ec8eca28167a9e2e65941b9c",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.4-b5/Columns2000-0.1.4-b5-unsigned.ipa",
+          "size": 21819454,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.3",
           "buildVersion": "4",
           "date": "2026-12-03",
