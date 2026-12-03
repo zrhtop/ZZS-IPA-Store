@@ -11,7 +11,7 @@
       "bundleIdentifier": "top.zrh.snoozleberg",
       "developerName": "Sarbakan（原作） · ZRH（iOS 适配）",
       "subtitle": "原版 9 集全收录 · 离线内置",
-      "localizedDescription": "《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集原版内容离线内置，选集即玩。可拖动悬浮按钮打开作弊面板，9 集无限生命支持游戏内即时开关，无需重载当前游戏；关闭后恢复原规则，保留原死亡与重试动画。iPhone/iPad、iOS 15+。已做浏览器回归，未做真机实测；需使用侧载工具重签安装。",
+      "localizedDescription": "《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集原版内容离线内置，可拖动悬浮按钮打开作弊面板，局内切换无需重载。b7 修复第一集实际扣命入口，保留原跌落与重试；原生配置仅允许横屏。iPhone/iPad、iOS 15+。未做 LiveContainer 真机实测，需侧载工具重签安装。",
       "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b4/icon-1024.png",
       "category": "games",
       "appPermissions": {
@@ -19,6 +19,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "7",
+          "date": "2026-12-03",
+          "localizedDescription": "梦游先生 1.0 (build 7)\n- 修复第一集真正的扣命入口：开启无限生命时不再推进 Mort 计数，保留原跌落和重试流程。\n- 第一集五关共享 reset 入口已逐个定位并保护；其它八集的游戏文件未改动，不宣称本轮已重新验证全部九集。\n- 修正竖屏配置：iPhone/iPad、AppDelegate、SceneDelegate 和视图控制器仅允许横屏，并主动请求场景旋转。\n- 保留 b6 的 iOS 27 UIScene 启动配置。\n验证：第一关浏览器自然跌落重试两次生命保持；27 项受控入口/开关检查、连续 20 次保护循环、关闭后正常扣命及原通关入口通过。横屏声明、实际原生方向掩码、设备构建和包校验通过。\n限制：尚未在 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 真机验证实际旋转与运行；需更新导入并重新签名。\nIPA SHA-256: 9a096b40988518849fdd08b0f9e2e33fdf576291f30b4d019585887ecf5ad5c4",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b7/Snoozleberg-1.0-b7.ipa",
+          "size": 20064713,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0",
           "buildVersion": "6",
