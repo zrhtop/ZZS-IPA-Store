@@ -21,6 +21,15 @@
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "4",
+          "date": "2026-12-03",
+          "localizedDescription": "梦游先生 1.0 (build 4)\r\n本版：新增正式图标；作弊悬浮球改为小魔杖图标；无限生命补丁覆盖全 9 集（第 1 至 4、8 集和第 7 集第 2 至 5 关原版每关死亡上限 10 次，现已解除；第 5、6、9 集为变量计数补丁；第 7 集第 1 关原版即无限重试）。未签名，需自行签名安装。IPA SHA256: 2a5c664b5d07f6b6b4dd1a4cd580d9a89967789278c2f12a289c20b606ad4d6a",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/top.zrh.snoozleberg-v1.0-b4/Snoozleberg-1.0-b4.ipa",
+          "size": 26294286,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0",
           "buildVersion": "3",
           "date": "2026-12-02",
           "localizedDescription": "梦游先生 1.0 (build 3)\r\n首发版：全 9 集离线内置，选集页随时返回重选；作弊面板含无限生命开关（第 5、6、9 集）。已通过模拟器实测第 1、9 集真实游戏标题画面与作弊面板。未签名，需自行签名安装。IPA SHA256: 75a59f0f5bfbc2a62db75902b418ac54ee77c70a6c591a25a1c7026086623497",
