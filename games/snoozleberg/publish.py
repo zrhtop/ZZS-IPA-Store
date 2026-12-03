@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish only the hash-locked Snoozleberg b7 IPA through the existing store path."""
+"""Publish only the hash-locked Snoozleberg b8 IPA through the existing store path."""
 import argparse
 import copy
 import hashlib
@@ -14,24 +14,21 @@ ROOT = Path(__file__).resolve().parents[2]
 GAME = Path(__file__).resolve().parent
 REPO = 'zrhtop/ZZS-IPA-Store'
 BUNDLE = 'top.zrh.snoozleberg'
-EXPECTED = {'version': '1.0', 'buildVersion': '7', 'size': 20064713,
-            'sha256': '9a096b40988518849fdd08b0f9e2e33fdf576291f30b4d019585887ecf5ad5c4',
+EXPECTED = {'version': '1.0', 'buildVersion': '8', 'size': 20069027,
+            'sha256': '63c32443b48e11ac08e936a102f5458eb4486bf9e2798dc23d74ec2b03751bed',
             'bundleIdentifier': BUNDLE, 'minOSVersion': '15.0'}
-TAG = 'top.zrh.snoozleberg-v1.0-b7'
-IPA = GAME / 'delivery/Snoozleberg-1.0-b7.ipa'
+TAG = 'top.zrh.snoozleberg-v1.0-b8'
+IPA = GAME / 'delivery/Snoozleberg-1.0-b8.ipa'
 URL = f'https://github.com/{REPO}/releases/download/{TAG}/{IPA.name}'
 DESCRIPTION = ('《梦游先生》（Good Night, Mr. Snoozleberg）全 9 集原版内容离线内置，'
-               '可拖动悬浮按钮打开作弊面板，局内切换无需重载。'
-               'b7 修复第一集实际扣命入口，保留原跌落与重试；原生配置仅允许横屏。'
-               'iPhone/iPad、iOS 15+。未做 LiveContainer 真机实测，需侧载工具重签安装。')
-NOTES = ('梦游先生 1.0 (build 7)\n'
-         '- 修复第一集真正的扣命入口：开启无限生命时不再推进 Mort 计数，保留原跌落和重试流程。\n'
-         '- 第一集五关共享 reset 入口已逐个定位并保护；其它八集的游戏文件未改动，不宣称本轮已重新验证全部九集。\n'
-         '- 修正竖屏配置：iPhone/iPad、AppDelegate、SceneDelegate 和视图控制器仅允许横屏，并主动请求场景旋转。\n'
-         '- 保留 b6 的 iOS 27 UIScene 启动配置。\n'
-         '验证：第一关浏览器自然跌落重试两次生命保持；27 项受控入口/开关检查、连续 20 次保护循环、关闭后正常扣命及原通关入口通过。'
-         '横屏声明、实际原生方向掩码、设备构建和包校验通过。\n'
-         '限制：尚未在 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 真机验证实际旋转与运行；需更新导入并重新签名。\n'
+               '保留即时无限生命和横屏；b8 修复 Quit game 黑屏，退出返回选集菜单并可重新进入游戏。'
+               'iPhone/iPad、iOS 15+。需侧载工具重签安装，尚未完成 LiveContainer 真机验证。')
+NOTES = ('梦游先生 1.0 (build 8)\n'
+         '- 修复 Quit game 跳转旧网站缺失菜单而导致黑屏的问题，退出返回九集选集菜单。\n'
+         '- 原生拦截旧菜单导航，并补齐离线返回页和 .htm MIME 支持。\n'
+         '- 保留 b7 的九集游戏、作弊桥、Ruffle 与横屏配置，游戏文件逐字节未变。\n'
+         '验证：浏览器真实点击第一集 Quit、返回选集、重新进入第一关、即时作弊开关及四个返回入口共 8 项通过；设备构建、签名及包审计通过。\n'
+         '限制：未在 iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer 真机验证，其他集 Quit 按钮未逐集手点。\n'
          f'IPA SHA-256: {EXPECTED["sha256"]}')
 
 def command(*args):
@@ -45,7 +42,7 @@ def command(*args):
 def verify():
     spec = importlib.util.spec_from_file_location('snoozleberg_audit', GAME / 'audit_ipa.py')
     audit = importlib.util.module_from_spec(spec); spec.loader.exec_module(audit)
-    actual = audit.audit(IPA, BUNDLE, '1.0', '7')
+    actual = audit.audit(IPA, BUNDLE, '1.0', '8')
     for key, value in EXPECTED.items():
         if actual.get(key) != value: raise RuntimeError(f'IPA {key} mismatch')
     launch_spec = importlib.util.spec_from_file_location('snoozleberg_launch', GAME / 'validate_launch.py')
@@ -112,7 +109,7 @@ def publish(actual):
         with tempfile.NamedTemporaryFile(mode='w', suffix='.txt', encoding='utf-8') as body:
             body.write(NOTES+'\n\n发布提交：'+commit+'\n'); body.flush()
             command('gh','release','create',TAG,str(IPA),'--repo',REPO,'--target',commit,
-                    '--title','梦游先生 1.0 (build 7)','--notes-file',body.name,'--draft')
+                    '--title','梦游先生 1.0 (build 8)','--notes-file',body.name,'--draft')
     else:
         names = {a['name'] for a in rel.get('assets',[])}
         if names - {IPA.name}: raise RuntimeError('Unexpected release assets; nothing replaced')
@@ -142,7 +139,7 @@ def publish(actual):
     staged = command('git','diff','--cached','--name-only')
     if staged:
         if staged != 'docs/source.json': raise RuntimeError('Unexpected staged paths')
-        command('git','commit','-m','Publish Snoozleberg 1.0 (7) debit protection and landscape [skip ci]')
+        command('git','commit','-m','Publish Snoozleberg 1.0 (8) quit menu recovery [skip ci]')
         command('git','push','origin','HEAD:main')
     # Built-in GITHUB_TOKEN does not recursively trigger Pages on its own commit.
     command('gh','workflow','run','publish.yml','--repo',REPO,'--ref','main')

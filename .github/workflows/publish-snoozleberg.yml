@@ -8,6 +8,7 @@ on:
       - codex/snoozleberg-b5-draft-recovery
       - codex/snoozleberg-b6-scene-launch
       - codex/snoozleberg-b7-debit-landscape
+      - codex/snoozleberg-b8-quit-menu
     paths:
       - games/snoozleberg/**
       - .github/workflows/publish-snoozleberg.yml
