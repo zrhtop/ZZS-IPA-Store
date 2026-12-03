@@ -29,6 +29,9 @@ def inspect(path,require_scenes=False):
      elif name.encode()+b'\0' not in b:errors.append('Configured Objective-C scene delegate class is absent from executable: '+name)
      else:delegates.append(name)
    if 'UILaunchScreen' not in info and not info.get('UILaunchStoryboardName'):errors.append('Missing launch screen')
+  expected_orientations={'UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight'}
+  for key in ['UISupportedInterfaceOrientations','UISupportedInterfaceOrientations~ipad']:
+   if set(info.get(key,[]))!=expected_orientations:errors.append('Landscape-only orientation declaration missing: '+key)
   if encrypted:errors.append('Encrypted executable cannot be imported as this sideload artifact')
   return {'artifact':str(path),'bundleIdentifier':info['CFBundleIdentifier'],'build':info['CFBundleVersion'],'sdkMajor':major,'sceneDelegates':delegates,'encrypted':encrypted,'passed':not errors,'errors':errors,'scope':'static package/launch-policy preflight, not runtime or LiveContainer verification'}
 if __name__=='__main__':
