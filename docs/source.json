@@ -114,7 +114,7 @@
       "developerName": "ZZS",
       "subtitle": "在 ZZS IPA Store 发布",
       "localizedDescription": "《俄罗斯宝石2000》0.1.0（1）测试版，iOS 17 或更新版本。IPA 未签名，需自行签名。\r\n\r\n包含单人、本机双人、扫码附近联机、五种原版动态背景、私有存档与高分。Windows 回归 172/172，iPhoneOS Release 编译通过。两台真机上的扫码、权限、音乐、切后台、重连和终局仍待验证。\r\n\r\nIPA SHA-256: 246fc5c780ad53a2fa014b10b278becfe1b073b08e89e2a4503a93346c60f6e2",
-      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.0-b1/Columns2000-app-icon.png",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.5-b6/Columns2000-app-icon.png",
       "category": "utilities",
       "appPermissions": {
         "entitlements": [],
