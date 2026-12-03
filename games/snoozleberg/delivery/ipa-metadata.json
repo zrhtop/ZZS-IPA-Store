@@ -2,10 +2,10 @@
   "bundleIdentifier": "top.zrh.snoozleberg",
   "name": "梦游先生",
   "version": "1.0",
-  "buildVersion": "6",
+  "buildVersion": "7",
   "minOSVersion": "15.0",
-  "size": 20063119,
-  "sha256": "3c1b3c8458d42cee64156128420396632ab0b488cc1f6678fb147499a2e6ed4c",
+  "size": 20064713,
+  "sha256": "9a096b40988518849fdd08b0f9e2e33fdf576291f30b4d019585887ecf5ad5c4",
   "arm64": true,
   "machoPlatform": "iOS device",
   "appPermissions": {
@@ -20,8 +20,8 @@
       "sha256": "a2da3b19966c591b5f6ee36dae244a14138d9ea7aade905967333b876bb3d9b1"
     },
     "games/ep1.swf": {
-      "size": 654658,
-      "sha256": "cb27febbb8075daa7dcf1a3f3924dc03a0be2ce9b4fa551f8abdc4bc8c7aeba3"
+      "size": 654828,
+      "sha256": "c33d2601a3e99362cacbda759af8633681c071bc7807c156612ea0320a525c94"
     },
     "games/ep2.swf": {
       "size": 801847,

@@ -1,7 +1,7 @@
-# Snoozleberg publication
+# Snoozleberg b7 publication
 
-The b6 IPA fixes the b5 host's missing iOS 27 UIScene lifecycle. It declares an application-window scene, supplies a stable Objective-C scene delegate class, and creates UIWindow with its UIWindowScene. The source native fix is in the repair chat's b6 source bundle. All game, cheat, runtime and original icon bytes remain unchanged from b5.
+The hash-locked b7 IPA corrects the episode-one debit entry rather than only wrapping its exhaustion state. Its five reset actions guard the original Mort.play call. The first level's nine actual failure entries, original retry/completion routes, toggle restoration and repeated protection were tested in the real Ruffle runtime. Natural play reproduced b6 life loss and showed b7 preserving life through two fall/retry cycles. Episodes 2–9 remain byte-identical to b6.
 
-The workflow verifies the hash-locked device IPA and actual scene manifest/delegate before using the existing built-in Actions token to create its new versioned release, verify the uploaded bytes, update only this app, and dispatch the existing Pages workflow. No old release or asset is overwritten or deleted.
+The native package now allows landscape only in the iPhone/iPad manifest and application, scene and view-controller masks, with a public geometry rotation request. The iOS 27 scene lifecycle fix is retained. This is not a claim of iPhone/LiveContainer hardware execution.
 
-The iPhone 16 Pro Max / iOS 27.0.1 / LiveContainer environment has NOT been tested on hardware; publication does not imply hardware launch success. The user explicitly requested b6 publication before that confirmation.
+The user explicitly authorized publication. This workflow verifies the exact existing IPA and scene/orientation preflight, creates only its new versioned release, verifies uploaded bytes, preserves historical records/author/icon, changes only this app and dispatches the existing Pages workflow. No old assets are overwritten or removed.

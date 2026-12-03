@@ -7,6 +7,7 @@ on:
       - codex/snoozleberg-b5-live-cheats
       - codex/snoozleberg-b5-draft-recovery
       - codex/snoozleberg-b6-scene-launch
+      - codex/snoozleberg-b7-debit-landscape
     paths:
       - games/snoozleberg/**
       - .github/workflows/publish-snoozleberg.yml
@@ -28,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify exact arm64 IPA and iOS 27 scene launch configuration
+      - name: Verify exact IPA, scene lifecycle and landscape-only configuration
         run: python3 games/snoozleberg/publish.py --verify-only
       - name: Run all offline source tests
         run: python3 -m unittest discover -s tests -p 'test_*.py' -v
