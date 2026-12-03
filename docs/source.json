@@ -125,6 +125,15 @@
       },
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-03",
+          "localizedDescription": "《俄罗斯宝石2000》0.1.1（2）测试版。支持 iOS 17 或更新版本，IPA 未签名，需自行签名安装。\r\n\r\n• 仅横屏；修复首帧画布布局。单人、同屏双人和附近联机的按键可分别移动、缩放并保存；退出增加二次确认。\r\n• 开房登记成功后才显示可用二维码；权限或准备失败会明确提示，可重试，不会误报已连接或自行关闭窗口。\r\n• 声音跟随媒体音量；原版设置支持触屏与实体按键。\r\n\r\nWindows 回归 180/180，iPhoneOS Release 构建通过；此版仍待真机验收，重点请测两台手机扫码、权限与重连。\r\n\r\nIPA SHA-256: c43d87faaec1397933878f2a71853e6511b85750744f7150eb31e45c9f21e21a",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.1-b2/Columns2000-0.1.1-b2-unsigned.ipa",
+          "size": 21674955,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-03",
