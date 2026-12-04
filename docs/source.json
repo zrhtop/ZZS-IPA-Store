@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.1.13",
+          "buildVersion": "14",
+          "date": "2026-12-04",
+          "localizedDescription": "手机开房后，客人完成登记就会显示已加入，无需房主批准；仍由房主手动开始。客人在登记中离开或超时，房间保持开放，可以重新加入。多人对局恢复原版的移动、换序、落定、消除和终局碎裂音效。单人玩法、背景音乐和比分规则不变。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。新版联机流程和音效仍待真机验证。\n\nIPA SHA-256: 543445d4e806817891ce9b188c1fa6880a401b1c04e0583e6d842765c0005763",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.13-b14/Columns2000-0.1.13-b14-unsigned.ipa",
+          "size": 25587549,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.12",
           "buildVersion": "13",
           "date": "2026-12-04",
