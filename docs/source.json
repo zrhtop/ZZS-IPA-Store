@@ -7,6 +7,96 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "俄罗斯宝石2000",
+      "bundleIdentifier": "dev.zrhtop.Columns2000",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "《俄罗斯宝石2000》0.1.0（1）测试版，iOS 17 或更新版本。IPA 未签名，需自行签名。\r\n\r\n包含单人、本机双人、扫码附近联机、五种原版动态背景、私有存档与高分。Windows 回归 172/172，iPhoneOS Release 编译通过。两台真机上的扫码、权限、音乐、切后台、重连和终局仍待验证。\r\n\r\nIPA SHA-256: 246fc5c780ad53a2fa014b10b278becfe1b073b08e89e2a4503a93346c60f6e2",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.5-b6/Columns2000-app-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描好友的附近联机配对码，不保存拍摄画面。",
+          "NSLocalNetworkUsageDescription": "用于与身边的好友连接，进行俄罗斯宝石双人对战。"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "date": "2026-12-04",
+          "localizedDescription": "TCP/IP 对局恢复所选背景音乐与曲目轮播，补回两侧棋盘动画，本机固定为左侧玩家 1。加入登记失败时显示完整分段错误码。原版 TCP/IP 不支持的 Enter 加速和暂停未新增。\n\nWindows 原版开房后 iPhone 登记尚未确认可用。如在此版本真机遇到失败，请记录界面完整错误码（例如 DPLAY-ID 或 LIST-…）。iOS 17 或更新版本；IPA 未签名，请自行签名安装。\n\nIPA SHA-256: 075a8f58bf433e47cde483b0c068cb2990f8bebd53a8b4fe94cae15af225b71e",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.7-b8/Columns2000-0.1.7-b8-unsigned.ipa",
+          "size": 25527515,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.6",
+          "buildVersion": "7",
+          "date": "2026-12-03",
+          "localizedDescription": "联机统一使用 Windows 原版 TCP/IP：iPhone 和 Windows 都可以开房。同一局域网内，加入方只需输入房主的 IPv4 地址，无需连接码。联机棋盘和按键沿用单人布局。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。双 iPhone、Windows 原版作房主、iPhone 作房主的完整对局及两端结算仍待真机验证。\n\nIPA SHA-256: 9cec7fd5e6d3b62ea7b48d2af5593f9a569645770d06c66b15ac69cf6d85b46a",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.6-b7/Columns2000-0.1.6-b7-unsigned.ipa",
+          "size": 25519961,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.5",
+          "buildVersion": "6",
+          "date": "2026-12-03",
+          "localizedDescription": "iPhone 新增「开设 Windows 原版兼容房间」入口：在同一局域网内，未修改的 Windows 原版可通过 TCP/IP 输入 iPhone 显示的 IPv4 地址加入。保留 Windows 原版开房、iPhone 加入，以及双 iPhone 联机。更换为以原版素材为原型的新图标。\n\niOS 17 或更新版本；IPA 未签名，需自行签名安装。实体设备上的整局联机与两端结算仍待验收。\n\nIPA SHA-256: 21a77d2f60c04937151e0e18ca02dbc0949e6b7e1c5f2c42478a084346174e41",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.5-b6/Columns2000-0.1.5-b6-unsigned.ipa",
+          "size": 25518156,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-03",
+          "localizedDescription": "新增 Windows 原版局域网加入入口：Windows 原版通过 TCP/IP 开房，iPhone 在双人界面点「加入 Windows 原版」，输入主持方 IP。保留现有双 iPhone 联机，完善加入页的地址回填。原版加速规则、音乐和背景不变。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。Windows 原版与 iPhone 的整局联机及两端结算一致性待真机验证。\n\nIPA SHA-256: ee7b1dad3fbe69d6dfe021e44474ec2b12e81d24ec8eca28167a9e2e65941b9c",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.4-b5/Columns2000-0.1.4-b5-unsigned.ipa",
+          "size": 21819454,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-03",
+          "localizedDescription": "《俄罗斯宝石2000》0.1.3（4）测试版。支持 iOS 17 或更新版本；IPA 未签名，需自行签名安装。\r\n\r\n恢复原版冷启动开场：先显示红宝石「俄罗斯宝石 2000／北京创想天地 出品」，再显示蓝色「ChaosSoft／合作开发」。两张图按原版顺序各停留略超过 3 秒，不加动画；进入主菜单后才开始播放菜单音乐。\r\n\r\n本版不改现有双 iPhone 联机，未加入 Windows 原版互通。Windows 回归 187/187，iPhoneOS Release 构建通过；启动画面和音乐起播时机仍待真机验收。\r\n\r\nIPA SHA-256: 741c45583a931d378afa00b2811779c85b3546992dc87e54e6930ab00ce71dba",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.3-b4/Columns2000-0.1.3-b4-unsigned.ipa",
+          "size": 21709478,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-03",
+          "localizedDescription": "《俄罗斯宝石2000》0.1.2（3）测试版。支持 iOS 17 或更新版本，IPA 未签名，需自行签名安装。\r\n\r\n• 恢复原版式 TCP/IP 局域网建房和加入，不再扫码。两台设备连同一 Wi‑Fi；主持方分享房间地址和一次性码，等连接成功后再点开始。不支持与 Win32 原版互通。\r\n• 首次回到前台时，同一首背景音乐从原进度继续；手动停过的音乐不会自行播放。\r\n• 使用实体按键应用音乐设置，也会保存选项。\r\n\r\nWindows 回归 183/183，直连与协调器模拟通过；iPhoneOS Release 构建通过。双 iPhone 局域网及实机音乐续播仍待验收。\r\n\r\nIPA SHA-256: 32b22bbae1b4586e8489c9bc238f1c4899b82f79dbf47c1ebb9b8f9f7115a77d",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.2-b3/Columns2000-0.1.2-b3-unsigned.ipa",
+          "size": 21704292,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-03",
+          "localizedDescription": "《俄罗斯宝石2000》0.1.1（2）测试版。支持 iOS 17 或更新版本，IPA 未签名，需自行签名安装。\r\n\r\n• 仅横屏；修复首帧画布布局。单人、同屏双人和附近联机的按键可分别移动、缩放并保存；退出增加二次确认。\r\n• 开房登记成功后才显示可用二维码；权限或准备失败会明确提示，可重试，不会误报已连接或自行关闭窗口。\r\n• 声音跟随媒体音量；原版设置支持触屏与实体按键。\r\n\r\nWindows 回归 180/180，iPhoneOS Release 构建通过；此版仍待真机验收，重点请测两台手机扫码、权限与重连。\r\n\r\nIPA SHA-256: c43d87faaec1397933878f2a71853e6511b85750744f7150eb31e45c9f21e21a",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.1-b2/Columns2000-0.1.1-b2-unsigned.ipa",
+          "size": 21674955,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-03",
+          "localizedDescription": "《俄罗斯宝石2000》0.1.0（1）测试版，iOS 17 或更新版本。IPA 未签名，需自行签名。\r\n\r\n包含单人、本机双人、扫码附近联机、五种原版动态背景、私有存档与高分。Windows 回归 172/172，iPhoneOS Release 编译通过。两台真机上的扫码、权限、音乐、切后台、重连和终局仍待验证。\r\n\r\nIPA SHA-256: 246fc5c780ad53a2fa014b10b278becfe1b073b08e89e2a4503a93346c60f6e2",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.0-b1/Columns2000-0.1.0-b1-unsigned.ipa",
+          "size": 21637779,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "梦游先生",
       "bundleIdentifier": "top.zrh.snoozleberg",
       "developerName": "Sarbakan（原作） · ZRH（iOS 适配）",
@@ -104,87 +194,6 @@
           "localizedDescription": "七巧板 1.0 正式版（包内 1.0.0，构建 27）。适用 iOS 17 或更新版本。桌面应用名称为「七巧板」；玩法、关卡、资源及存档格式未改。此 IPA 未签名，请自行签名安装并保留现有存档。\n\nIPA SHA-256: 9401cbaa8ee066548e47c2bcf5c16a6805b281f8851a99fbca1959c14a63c77a",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Tangram2000-v1.0.0-b27/Tangram2000-1.0.0-b27-unsigned.ipa",
           "size": 279615689,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "俄罗斯宝石2000",
-      "bundleIdentifier": "dev.zrhtop.Columns2000",
-      "developerName": "ZZS",
-      "subtitle": "在 ZZS IPA Store 发布",
-      "localizedDescription": "《俄罗斯宝石2000》0.1.0（1）测试版，iOS 17 或更新版本。IPA 未签名，需自行签名。\r\n\r\n包含单人、本机双人、扫码附近联机、五种原版动态背景、私有存档与高分。Windows 回归 172/172，iPhoneOS Release 编译通过。两台真机上的扫码、权限、音乐、切后台、重连和终局仍待验证。\r\n\r\nIPA SHA-256: 246fc5c780ad53a2fa014b10b278becfe1b073b08e89e2a4503a93346c60f6e2",
-      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.5-b6/Columns2000-app-icon.png",
-      "category": "utilities",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "用于扫描好友的附近联机配对码，不保存拍摄画面。",
-          "NSLocalNetworkUsageDescription": "用于与身边的好友连接，进行俄罗斯宝石双人对战。"
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.6",
-          "buildVersion": "7",
-          "date": "2026-12-03",
-          "localizedDescription": "联机统一使用 Windows 原版 TCP/IP：iPhone 和 Windows 都可以开房。同一局域网内，加入方只需输入房主的 IPv4 地址，无需连接码。联机棋盘和按键沿用单人布局。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。双 iPhone、Windows 原版作房主、iPhone 作房主的完整对局及两端结算仍待真机验证。\n\nIPA SHA-256: 9cec7fd5e6d3b62ea7b48d2af5593f9a569645770d06c66b15ac69cf6d85b46a",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.6-b7/Columns2000-0.1.6-b7-unsigned.ipa",
-          "size": 25519961,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.5",
-          "buildVersion": "6",
-          "date": "2026-12-03",
-          "localizedDescription": "iPhone 新增「开设 Windows 原版兼容房间」入口：在同一局域网内，未修改的 Windows 原版可通过 TCP/IP 输入 iPhone 显示的 IPv4 地址加入。保留 Windows 原版开房、iPhone 加入，以及双 iPhone 联机。更换为以原版素材为原型的新图标。\n\niOS 17 或更新版本；IPA 未签名，需自行签名安装。实体设备上的整局联机与两端结算仍待验收。\n\nIPA SHA-256: 21a77d2f60c04937151e0e18ca02dbc0949e6b7e1c5f2c42478a084346174e41",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.5-b6/Columns2000-0.1.5-b6-unsigned.ipa",
-          "size": 25518156,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.4",
-          "buildVersion": "5",
-          "date": "2026-12-03",
-          "localizedDescription": "新增 Windows 原版局域网加入入口：Windows 原版通过 TCP/IP 开房，iPhone 在双人界面点「加入 Windows 原版」，输入主持方 IP。保留现有双 iPhone 联机，完善加入页的地址回填。原版加速规则、音乐和背景不变。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。Windows 原版与 iPhone 的整局联机及两端结算一致性待真机验证。\n\nIPA SHA-256: ee7b1dad3fbe69d6dfe021e44474ec2b12e81d24ec8eca28167a9e2e65941b9c",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.4-b5/Columns2000-0.1.4-b5-unsigned.ipa",
-          "size": 21819454,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.3",
-          "buildVersion": "4",
-          "date": "2026-12-03",
-          "localizedDescription": "《俄罗斯宝石2000》0.1.3（4）测试版。支持 iOS 17 或更新版本；IPA 未签名，需自行签名安装。\r\n\r\n恢复原版冷启动开场：先显示红宝石「俄罗斯宝石 2000／北京创想天地 出品」，再显示蓝色「ChaosSoft／合作开发」。两张图按原版顺序各停留略超过 3 秒，不加动画；进入主菜单后才开始播放菜单音乐。\r\n\r\n本版不改现有双 iPhone 联机，未加入 Windows 原版互通。Windows 回归 187/187，iPhoneOS Release 构建通过；启动画面和音乐起播时机仍待真机验收。\r\n\r\nIPA SHA-256: 741c45583a931d378afa00b2811779c85b3546992dc87e54e6930ab00ce71dba",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.3-b4/Columns2000-0.1.3-b4-unsigned.ipa",
-          "size": 21709478,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.2",
-          "buildVersion": "3",
-          "date": "2026-12-03",
-          "localizedDescription": "《俄罗斯宝石2000》0.1.2（3）测试版。支持 iOS 17 或更新版本，IPA 未签名，需自行签名安装。\r\n\r\n• 恢复原版式 TCP/IP 局域网建房和加入，不再扫码。两台设备连同一 Wi‑Fi；主持方分享房间地址和一次性码，等连接成功后再点开始。不支持与 Win32 原版互通。\r\n• 首次回到前台时，同一首背景音乐从原进度继续；手动停过的音乐不会自行播放。\r\n• 使用实体按键应用音乐设置，也会保存选项。\r\n\r\nWindows 回归 183/183，直连与协调器模拟通过；iPhoneOS Release 构建通过。双 iPhone 局域网及实机音乐续播仍待验收。\r\n\r\nIPA SHA-256: 32b22bbae1b4586e8489c9bc238f1c4899b82f79dbf47c1ebb9b8f9f7115a77d",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.2-b3/Columns2000-0.1.2-b3-unsigned.ipa",
-          "size": 21704292,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.1",
-          "buildVersion": "2",
-          "date": "2026-12-03",
-          "localizedDescription": "《俄罗斯宝石2000》0.1.1（2）测试版。支持 iOS 17 或更新版本，IPA 未签名，需自行签名安装。\r\n\r\n• 仅横屏；修复首帧画布布局。单人、同屏双人和附近联机的按键可分别移动、缩放并保存；退出增加二次确认。\r\n• 开房登记成功后才显示可用二维码；权限或准备失败会明确提示，可重试，不会误报已连接或自行关闭窗口。\r\n• 声音跟随媒体音量；原版设置支持触屏与实体按键。\r\n\r\nWindows 回归 180/180，iPhoneOS Release 构建通过；此版仍待真机验收，重点请测两台手机扫码、权限与重连。\r\n\r\nIPA SHA-256: c43d87faaec1397933878f2a71853e6511b85750744f7150eb31e45c9f21e21a",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.1-b2/Columns2000-0.1.1-b2-unsigned.ipa",
-          "size": 21674955,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-03",
-          "localizedDescription": "《俄罗斯宝石2000》0.1.0（1）测试版，iOS 17 或更新版本。IPA 未签名，需自行签名。\r\n\r\n包含单人、本机双人、扫码附近联机、五种原版动态背景、私有存档与高分。Windows 回归 172/172，iPhoneOS Release 编译通过。两台真机上的扫码、权限、音乐、切后台、重连和终局仍待验证。\r\n\r\nIPA SHA-256: 246fc5c780ad53a2fa014b10b278becfe1b073b08e89e2a4503a93346c60f6e2",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.0-b1/Columns2000-0.1.0-b1-unsigned.ipa",
-          "size": 21637779,
           "minOSVersion": "17.0"
         }
       ]
