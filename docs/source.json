@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.1.10",
+          "buildVersion": "11",
+          "date": "2026-12-04",
+          "localizedDescription": "TCP/IP 联机时，短暂切换应用不再主动退房。返回游戏时，如果原连接仍然有效，就能继续同一局。长时间停留在后台、切换网络或对方退出，仍可能断开。房主和加入方的提示已统一，不再区分设备平台。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。iPhone 切换应用后的实际表现仍待真机验证。\n\nIPA SHA-256: 55989e1ea34f13046a74731b7fa2d46d2e9b3eace940a7d5a1e59d65f5e856ec",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.10-b11/Columns2000-0.1.10-b11-unsigned.ipa",
+          "size": 25550072,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.9",
           "buildVersion": "10",
           "date": "2026-12-04",
