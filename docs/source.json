@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.1.12",
+          "buildVersion": "13",
+          "date": "2026-12-04",
+          "localizedDescription": "优化双 iPhone 局域网对局的结算：双方都更新后，若个别出局通知丢失，出局的一方会有限次数补发，让双方有机会核对最终分数和消除数。若仍未核对成功，不会因超时或断线判胜。与 Windows 原版对局时保持原有行为。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。弱网下的双 iPhone 表现待真机验证。\n\nIPA SHA-256: c92073020566626b70400575df0b0d298702340cbd6b8ffc03fca6823661b49f",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.12-b13/Columns2000-0.1.12-b13-unsigned.ipa",
+          "size": 25586843,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.11",
           "buildVersion": "12",
           "date": "2026-12-04",
