@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "1.0.0",
+          "buildVersion": "15",
+          "date": "2026-12-04",
+          "localizedDescription": "正式版。联机对局简洁显示双方分数、消除数和胜负。联机规则、玩法和音效保持不变。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。\n\nIPA SHA-256: 921c656eb158eb5b83bb8c4d3ebe4136d28b54eab2e14d88edb2f1e0bd114a99",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v1.0.0-b15/Columns2000-1.0.0-b15-unsigned.ipa",
+          "size": 25587772,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.13",
           "buildVersion": "14",
           "date": "2026-12-04",
