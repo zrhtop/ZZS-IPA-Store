@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.1.11",
+          "buildVersion": "12",
+          "date": "2026-12-04",
+          "localizedDescription": "两台 iPhone 都更新后，局域网对局中一方出局时先冻结成绩。双方核对完成后，才显示最终比分和消除数；如果核对超时，不会把上次同步的分数当作最终成绩。Windows 原版保留原有结算方式。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。请用两台更新后的 iPhone 验证。\n\nIPA SHA-256: 5db9a67a502ee661ab45cec027a84dbc027f4d3b9d58a6c2f3f9cd8ea8e8fa47",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.11-b12/Columns2000-0.1.11-b12-unsigned.ipa",
+          "size": 25584437,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.10",
           "buildVersion": "11",
           "date": "2026-12-04",
