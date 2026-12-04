@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.1.9",
+          "buildVersion": "10",
+          "date": "2026-12-04",
+          "localizedDescription": "修复加入 Windows 原版 TCP/IP 房间时可能提示「玩家列表格式不符」的问题。iPhone 与电脑连接同一局域网，在 iPhone 输入房主的局域网 IPv4 即可加入。\n\niOS 17 或更新版本；IPA 未签名，请自行签名安装。跨设备完整对局与结算仍待真机验证。\n\nIPA SHA-256: 0c89b0c87ec185750655a9863821d0e2f758afe814b133b22accc5312e894016",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.9-b10/Columns2000-0.1.9-b10-unsigned.ipa",
+          "size": 25544034,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.8",
           "buildVersion": "9",
           "date": "2026-12-04",
