@@ -23,6 +23,15 @@
       },
       "versions": [
         {
+          "version": "0.1.8",
+          "buildVersion": "9",
+          "date": "2026-12-04",
+          "localizedDescription": "恢复双人对局每次消除的动画和原版音效，胜负提示前先清除双方棋盘。修复加入方收到迟到等级消息时可能提前退出、看不到胜负结果的问题。\n\nWindows 原版作房主时的 DPLAY-LIST-FORMAT 仍在排查，本版未修复。此包尚未做真机验收。iOS 17 或更新版本；IPA 未签名，请自行签名安装。\n\nIPA SHA-256: b7aa99907c387d5d806180facbcfe75f29b5657ed6f883c8b67ddd7a2afa3385",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Columns2000-v0.1.8-b9/Columns2000-0.1.8-b9-unsigned.ipa",
+          "size": 25543308,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.7",
           "buildVersion": "8",
           "date": "2026-12-04",
