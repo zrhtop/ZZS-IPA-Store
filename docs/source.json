@@ -7,11 +7,11 @@
   "tintColor": "#6559E8",
   "apps": [
     {
-      "name": "Twoyi 免费版",
+      "name": "Twoyi（最后一个免费版）",
       "bundleIdentifier": "jp.zrh.twoyi.free",
-      "developerName": "ZZS",
-      "subtitle": "在 ZZS IPA Store 发布",
-      "localizedDescription": "Twoyi 1.2.6 (build 940), the last free version of Twoyi for iOS: versions before 1.3 stay free, per the official changelog. This copy is the official 1.2.6 IPA repackaged by the source owner with only the bundle identifier changed to jp.zrh.twoyi.free and the display name changed to Twoyi 免费版, so it can be installed alongside the current Twoyi as a separate app. All other contents are identical to the official release. Original app by weishu.",
+      "developerName": "weishu",
+      "subtitle": "最后一个免费版，可与现行 Twoyi 同时安装",
+      "localizedDescription": "Twoyi 1.2.6 (build 940) 是 Twoyi 的最后一个免费版：按官方更新日志，1.3 之前的版本保持免费。Twoyi 在 iPhone 或 iPad 上运行一个完整、独立的 Android 13 系统，有自己的主屏幕、应用和数据，无需越狱、无需 JIT。Android 内部支持 KernelSU，/sdcard 是 iOS「文件」App 里的共享文件夹。\n\n这一条目是官方 1.2.6 IPA 的重打包副本：只把 Bundle ID 改成 jp.zrh.twoyi.free、显示名改成「Twoyi 免费版」，其余内容与官方发布完全一致，因此可以和现行版 Twoyi 作为两个独立应用同时安装。原应用作者 weishu。需要 iOS 或 iPadOS 15 或更高版本。",
       "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.twoyi.free-v1.2.6-b940/icon.png",
       "category": "utilities",
       "appPermissions": {
