@@ -7,6 +7,35 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "Twoyi 免费版",
+      "bundleIdentifier": "jp.zrh.twoyi.free",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "Twoyi 1.2.6 (build 940), the last free version of Twoyi for iOS: versions before 1.3 stay free, per the official changelog. This copy is the official 1.2.6 IPA repackaged by the source owner with only the bundle identifier changed to jp.zrh.twoyi.free and the display name changed to Twoyi 免费版, so it can be installed alongside the current Twoyi as a separate app. All other contents are identical to the official release. Original app by weishu.",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.twoyi.free-v1.2.6-b940/icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "When an Android app opens the camera, twoyi passes the iOS camera image to Android.",
+          "NSLocationWhenInUseUsageDescription": "When an Android app requests location, twoyi passes the iOS location to Android.",
+          "NSMicrophoneUsageDescription": "When an Android app records audio, twoyi passes the iOS microphone to Android.",
+          "NSMotionUsageDescription": "When an Android app uses the step counter, twoyi passes iOS motion data to Android."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.2.6",
+          "buildVersion": "940",
+          "date": "2026-12-10",
+          "localizedDescription": "Twoyi 1.2.6 (build 940), the last free version of Twoyi for iOS: versions before 1.3 stay free, per the official changelog. This copy is the official 1.2.6 IPA repackaged by the source owner with only the bundle identifier changed to jp.zrh.twoyi.free and the display name changed to Twoyi 免费版, so it can be installed alongside the current Twoyi as a separate app. All other contents are identical to the official release. Original app by weishu.",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.twoyi.free-v1.2.6-b940/twoyi_1.2.6_940_free_jp.zrh.twoyi.free.ipa",
+          "size": 612607468,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "俄罗斯宝石2000",
       "bundleIdentifier": "dev.zrhtop.Columns2000",
       "developerName": "ZZS",
