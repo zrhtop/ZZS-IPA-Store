@@ -44,6 +44,15 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-12",
+          "localizedDescription": "桥牌退出恢复原版是／否确认窗；选择否保留当前牌局，选择是返回选棋页。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.2-b3/ChessMaster2000-0.1.2-b3-unsigned.ipa",
+          "size": 147230203,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "2",
           "date": "2026-12-12",
