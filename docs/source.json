@@ -7,6 +7,30 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "十四方阵",
+      "bundleIdentifier": "dev.zrhtop.Fourteen2000",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-app-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-12",
+          "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-0.1.0-b1-unsigned.ipa",
+          "size": 297075454,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "棋牌大师",
       "bundleIdentifier": "dev.zrhtop.ChessMaster2000",
       "developerName": "ZZS",
