@@ -44,6 +44,15 @@
       },
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "date": "2026-12-12",
+          "localizedDescription": "菜单恢复经典 Windows 级联样式。补回中国象棋、国际象棋和五子棋的原版帮助，显示围棋电脑的思考过程，并恢复桥牌「帮助 → 关于」的原版中文窗口。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.7-b8/ChessMaster2000-0.1.7-b8-unsigned.ipa",
+          "size": 149021232,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.4",
           "buildVersion": "5",
           "date": "2026-12-12",
