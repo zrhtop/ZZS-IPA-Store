@@ -951,6 +951,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "4.2.0",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS.ipa",
+          "size": 135015868,
+          "buildVersion": "305",
+          "minOSVersion": "15.0",
+          "localizedDescription": "### Features\n\n- Add Reddit's **For You** feed to Home: pick For You in Home's Sort by… menu to see the posts Reddit picks for you, drawn with Apollo's own post cards (#1641: @jordanearle)\n  - It needs a signed-in account: API-Key-Free accounts load it right away, and API-key accounts sign in to reddit.com once, the same sign-in Polls use. It stays on across launches until you pick another sort\n- Add **GraphQL (Beta)** for **API-Key-Free** accounts: with **Use GraphQL** on, Apollo loads a subreddit's posts, a post's comments and their \"more replies\" through Reddit's GraphQL API, the one Reddit's own apps use, which Reddit counts separately from the usual rate limit (#1811, #1818: @DeltAndy123, @icpryde)\n  - Off by default under Accounts & API Keys → Routes → GraphQL (Beta). It covers a subreddit's Best, Hot, New and Top, its details, threads and lookups by ID such as your subreddits' icons; Home, r/all, profiles, search and everything you post take the usual route, as does anything it can't answer\n  - While the usual route waits out a rate limit, a subreddit's next page and a thread's \"more replies\" keep loading through GraphQL"
+        },
+        {
           "version": "4.1.0",
           "date": "2026-11-14",
           "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.1.0/Apollo-Reborn-4.1.0-GLASS.ipa",
@@ -1003,6 +1012,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "0.1.1009",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
+          "size": 239668237,
+          "minOSVersion": "18.0",
+          "buildVersion": "1009",
+          "localizedDescription": "# BCD 0.1.1009 (Beta)\n\nBCD 0.1.1009 restores full **Rockstar Games Launcher (`2.4.0.319`)** support and smooth JIT code-buffer performance across Rockstar titles (Red Dead Redemption 2, GTA V Enhanced/Legacy, Max Payne 3, GTA IV, and Red Dead Redemption), ships a **bundled, auto-refreshing Community Compatibility Catalog (rev 3)**, adds **Dynamic Thumbstick**, **Mouse-Look Cursor** modes, **Movable Desktop Icons**, lower-latency touch controls with haptics, and delivers broad D3D12, D3D9, Wine, runtime, Auto-Tune, and recommended-settings (`v101`) improvements based on beta reports and Discord `#ideas`.\n\n## Rockstar Games Launcher & Performance\n\n- **Rockstar Social Club `2.4.0.319` support.** Added the renderer bridge for Rockstar's December 2026 `SocialClubHelper.exe` update (`2.4.0.319`) so GTA V (Enhanced & Legacy), Red Dead Redemption 2, GTA IV, Max Payne 3, and Red Dead Redemption sign in and launch cleanly again."
+        },
         {
           "version": "0.1.1000",
           "date": "2026-12-04",
@@ -1417,6 +1435,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "2.4.9",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Updated to v2.4.9.",
+          "buildVersion": "20409"
+        },
+        {
           "version": "2.4.7",
           "date": "2026-11-29",
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
@@ -1555,13 +1582,13 @@
       "category": "other",
       "versions": [
         {
-          "version": "3.8.14",
-          "date": "2026-11-15",
+          "version": "3.8.15",
+          "date": "2026-12-05",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 23754976,
+          "size": 22028267,
           "minOSVersion": "15.0",
-          "localizedDescription": "**Commit:** [b7cfda60c39933a94d616f2a358ac2e48fd4e5cd](https://github.com/LiveContainer/LiveContainer/commit/b7cfda60c39933a94d616f2a358ac2e48fd4e5cd)\n**Message:** don't load source until source view is opened, implement #1726, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/43722603537/attempts/1).",
-          "buildVersion": "3.8.14"
+          "localizedDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
+          "buildVersion": "3.8.15"
         },
         {
           "version": "3.8.13",
@@ -1699,6 +1726,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.7.1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It used to move 0.1 Wh a tap — 216 taps from 15 Wh to 36.6 Wh. (#34)\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.0...v1.7.1",
+          "buildVersion": "23"
+        },
+        {
           "version": "1.7.0",
           "date": "2026-11-07",
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
@@ -1804,6 +1840,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.1.0/musly-ios.ipa",
+          "size": 14410784,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 🎉 Musly v2.1.0\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed, iOS 15.0+)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `*.deb` (Debian, Ubuntu, Linux Mint)\n- `*.rpm` (Fedora, RHEL, openSUSE)\n- `*.pkg.tar.zst` (Arch Linux, Manjaro)\n- `*.AppImage` (Universal AppImage for any distro)\n- `*.flatpak` (Flatpak standalone bundle)\n- `*.snap` (Snap package)\n- `*.tar.gz` (portable standalone tarball)\n\n**Tizen Smart TV:**\n- `*.tpk` (Native version for Tizen 4.0+ / 2018 or newer TVs)\n\n### 📝 Changelog\nSee [CHANGELOG.md](https://github.com/dddevid/Musly/blob/master/CHANGELOG.md)\n\n### 🌍 Translations\nContribute translations at [Crowdin](https://crowdin.com/project/musly)",
+          "buildVersion": "9"
+        },
         {
           "version": "2.0.3",
           "date": "2026-10-18",
@@ -2158,6 +2203,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "3.3.0",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Migrate off LocalDevVPN. Note: our alternative app has delisted itself and is removing loopback functionality, sorry for the interruption while we find another course of action.\n- Location simulation and route screen overhaul.\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+          "buildVersion": "1"
+        },
+        {
           "version": "3.2.2",
           "date": "2026-11-08",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
@@ -2235,6 +2289,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+          "size": 17464944,
+          "minOSVersion": "15.0",
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added in-app updates to Android APKs from GitHub releases (@aaronbamblett)\n- Added in-app updates to Windows builds from GitHub releases (@aaronbamblett)\n- Added in-app updates to Linux AppImages from GitHub releases (@aaronbamblett)\n- Added **E-ink mode** under **Appearance** with a flat black and white theme, no animations, periodic screen refreshes and automatic e-ink display detection (@aaronbamblett)\n- Added paged lists and a **Go to page** dialog for Library, Browse and Updates in **E-ink mode** (@aaronbamblett)\n- Added password manager autofill across sign-in, account, tracker and server forms (@aaronbamblett)\n- Added a **Trackers not logged into** warning before restoring a backup (@aaronbamblett)\n- Added **Delete downloads of current entry after migration** to clean up the old series' downloads automatically (@aaronbamblett)\n- Added **Advanced search mode** to migration for searching by title keywords (@aaronbamblett)\n- Added hosted web mode with a dedicated login page when Suwayomi-Server serves Tsumiru as its web interface (@aaronbamblett)",
+          "buildVersion": "5008"
+        },
         {
           "version": "1.6.6",
           "date": "2026-12-02",
@@ -2444,24 +2507,6 @@
           "size": 137252271,
           "minOSVersion": "17.0",
           "localizedDescription": "• YouTube updated to v21.49.5"
-        },
-        {
-          "version": "21.47.6",
-          "buildVersion": "21.47.6",
-          "date": "2026-11-26",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.47.6.+.YTPlus.6.0.base.ipa",
-          "size": 172278702,
-          "minOSVersion": "17.0",
-          "localizedDescription": "• YouTube updated to v21.47.6"
-        },
-        {
-          "version": "21.46.3",
-          "buildVersion": "21.46.3",
-          "date": "2026-11-16",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.46.3.+.YTPlus.v6.0.ipa",
-          "size": 171073553,
-          "minOSVersion": "17.0",
-          "localizedDescription": "• YouTube updated to v21.46.3"
         }
       ]
     },
@@ -3656,22 +3701,13 @@
       "category": "other",
       "versions": [
         {
-          "version": "12.49",
-          "date": "2026-12-07",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.49.+.NFB.v7.4.0.ipa",
-          "size": 316546471,
-          "localizedDescription": "• X updated to v12.49",
-          "buildVersion": "12",
+          "version": "12.51",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.51.+.NFB.v7.4.0.ipa",
+          "size": 295368323,
+          "localizedDescription": "• X updated to v12.51",
+          "buildVersion": "29",
           "minOSVersion": "15.4"
-        },
-        {
-          "version": "12.46.1",
-          "date": "2026-11-29",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.1.+.NFB.v7.3.1.ipa",
-          "size": 322433591,
-          "localizedDescription": "• X updated to v12.46.1",
-          "buildVersion": "1",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -3720,24 +3756,6 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/72/b7/7f72b76a-5865-3da5-8dc3-71a2b75551e9/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "category": "other",
       "versions": [
-        {
-          "version": "589.0.0",
-          "date": "2026-12-07",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v589.0.0.+.iQFace.v1.2.ipa",
-          "size": 263793338,
-          "localizedDescription": "• Facebook updated to v589.0.0",
-          "buildVersion": "1128161262",
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "588.1.0",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v588.1.0.+.iQFace.v1.2.ipa",
-          "size": 256777664,
-          "localizedDescription": "• Facebook updated to v588.1.0",
-          "buildVersion": "1119078847",
-          "minOSVersion": "15.1"
-        },
         {
           "version": "585.0.0",
           "date": "2026-10-28",
@@ -4077,15 +4095,6 @@
           "minOSVersion": "18.5"
         },
         {
-          "version": "9.1.0",
-          "date": "2026-11-29",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.1.0.+.NexaSC-b5.ipa",
-          "size": 166748130,
-          "localizedDescription": "• SoundCloud updated to v9.1.0",
-          "buildVersion": "1262896",
-          "minOSVersion": "18.5"
-        },
-        {
           "version": "8.85.0",
           "date": "2026-11-04",
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v8.85.0.+.NexaSC.ipa",
@@ -4396,6 +4405,15 @@
       "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/JP0Fncv.png",
       "category": "other",
       "versions": [
+        {
+          "version": "20000.0.0",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
+          "localizedDescription": "• PPSSPP updated to v2.0",
+          "buildVersion": "20000.0.0",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.20.4",
           "date": "2026-05-16",
@@ -4863,6 +4881,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.51",
+          "buildVersion": "125",
+          "date": "2026-12-10",
+          "localizedDescription": "WQ Files 0.9.51 (build 125)",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+          "size": 3678660,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.40",
           "buildVersion": "122",
           "date": "2026-12-04",
@@ -4968,6 +4995,15 @@
       },
       "versions": [
         {
+          "version": "0.1.21",
+          "buildVersion": "36",
+          "date": "2026-12-08",
+          "localizedDescription": "小浣熊阅读 0.1.21（构建 36），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 从其他应用分享 TXT 文件时，小说会加入书架，书源 JSON 会打开导入预览。\n- HTTP 朗读规则支持直接使用 speakText 和数值型 speakSpeed，修复语速计算和文本转义问题。\n- 文字阅读的覆盖和仿真翻页动画延伸至整个阅读页面，保留正文排版与边距。\n- 换源和刷新时保留自定义封面，修复退出后仍可能保存图片的问题。相册和文件选图上限为 32 MiB。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.21/legado-ios-v0.1.21-build36-unsigned.ipa",
+          "size": 30456190,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.20",
           "buildVersion": "35",
           "date": "2026-12-04",
@@ -5022,6 +5058,15 @@
         }
       },
       "versions": [
+        {
+          "version": "2.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loopback On**.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "size": 12088921,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.2.0",
           "buildVersion": "1",
@@ -5233,13 +5278,13 @@
       },
       "versions": [
         {
-          "version": "2026.48.1",
-          "buildVersion": "682294",
-          "date": "2026-12-07",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
-          "size": 148794622,
+          "version": "2026.49.0",
+          "buildVersion": "685723",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
+          "size": 149192595,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Reddit updated to v2026.48.1"
+          "localizedDescription": "• Reddit updated to v2026.49.0"
         }
       ]
     },
@@ -5615,6 +5660,15 @@
       },
       "versions": [
         {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "minOSVersion": "16.0",
+          "localizedDescription": "Thank you for all your feedback and contributions!\n\n> [!TIP]\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\n\n## What's Changed\n* Added app update checker inside of library.\n* Added option to merge entitlements inside of signing options.\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\n* Added Korean localization by @seomin0610 in #674\n* Added an alert before initiating a download via URL scheme.\n* Added minimum iOS information within app details by @Am1nCmd in #721\n* Added MikeBuildsApps as a default source.\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\n* Fixed crash when checking certificate revocation.\n* Removed unused settings bundle.\n\n## New Contributors\n* @seomin0610 made their first contribution in https://github.com/claration/Feather/pull/674\n\n**Full Changelog**: https://github.com/claration/Feather/compare/v2.9.0...v2.10.1"
+        },
+        {
           "version": "2.9.0",
           "buildVersion": "1",
           "date": "2026-07-05",
@@ -5767,6 +5821,15 @@
       },
       "versions": [
         {
+          "version": "3.1.9",
+          "buildVersion": "30109",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
+          "size": 21430046,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### 新增\n\n- 新增多声道输出：片源带 5.1 / 7.1 声轨时保留原始声道布局，不再混成双声道。证书签名安装时把 bundle id（标识符）改为证书 id，或者直接用 AltStore 等自签，才能够使用耳机的空间音频\n\n### 优化\n\n- 超分辨率改用计算着色器，线条修复在相同档位下开销更低；效率档与质量档的含义不变\n- 重新分配解复用缓存：常规档前向缓存从 1500 MiB 降到 192 MiB，另给 64 MiB 后向缓存；低内存档前向缓存从 2 MiB 升到 16 MiB，后向 4 MiB。慢速源不再一停一停，也不容易撞 iOS 内存上限\n- 弹幕解析与渲染移出主线程，弹幕量大时拖动进度条和切换菜单不再卡顿；登录后注入 Cookie 改为并发写入，站点多时等待明显变短\n- 推荐页轮播卡片的尺寸在封面全部解码完之前按占位比例计算，不再随每张图加载完跳一次；占位比例调整为 3:4，定形时几乎看不出位移\n\n### 修复\n\n- 修复横屏退出全屏时先转竖屏再转回横屏的抖动：改为按退出那一刻的设备方向判断，设备竖着才转竖屏，横着或平放保持横屏；全屏期间开关方向锁定也能正确处理\n- 修复快速切集后被历史续播改回原来那一集\n- 修复弹幕在切换播放倍速时回跳抽搐\n- 修复结尾 5 秒内退出时历史进度被清零：历史页进度条和「已看完」状态恢复准确，下次起播仍从头开始\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>"
+        },
+        {
           "version": "3.1.5",
           "buildVersion": "30105",
           "date": "2026-12-04",
@@ -5834,6 +5897,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "487",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.0/Kumone-iOS-0.4.0.ipa",
+          "size": 4738627,
+          "minOSVersion": "16.0",
+          "localizedDescription": "### Added\n\n- **App**: the whole interface is rebuilt in native AppKit on macOS and UIKit on iOS/iPadOS, with Liquid Glass on macOS 26 / iOS 26 and the previous look on earlier systems; scrolling, page transitions and Now Playing are smoother (#248).\n- **Podcasts**: a Podcasts page with your subscribed shows plus featured and popular ones, podcast pages with subscribe, play all, oldest/newest order and paged episodes, and a Podcasts tab in search (#133).\n- **Custom sources**: import LX Music–style custom source scripts from a file, link or pasted text; they join the built-in sources in one ordered list and are only asked when NetEase refuses a song or offers a trial (#82).\n- **Siri and Shortcuts**: play daily recommendations, liked songs, Personal FM, a playlist by name or a song, and pause, resume, skip or like, by voice or from the Shortcuts app (#194).\n- **iOS**: AutoMix smart transitions, with gapless and beat-matched crossfades and loudness matching, using the same engine as macOS (#222).\n- **macOS**: an opt-in Spatial Audio switch plays through the system player so AirPods Spatial Audio works while AutoMix is off (#179, thanks @Ouyang-Yu)."
+        },
         {
           "version": "0.3.38",
           "buildVersion": "470",
@@ -5951,6 +6023,15 @@
       },
       "versions": [
         {
+          "version": "128.9955",
+          "buildVersion": "128.9955",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa",
+          "size": 77587720,
+          "localizedDescription": "[Download IPA](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa) | [IPA with English installation instructions](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-iOS-JIT-128.9955-English.zip)\n\n- The original PS4 Hollow Knight now uses the same CPU and launch settings for CUSA13285, CUSA13632 and CUSA17681. Other games keep their existing profiles.\n- Added optional iOS crash reports under Settings > Send data to server. Reports are off by default. If you enable them, Firebase Crashlytics can receive native crash reports, import errors and memory warnings. A game launch can include its title ID. This is separate from public compatibility reports. Google Analytics is not included.\n\niOS 26+, JIT. Update with the same signing account and bundle ID. Keep app extensions enabled. [Installation guide](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/INSTALLATION.txt)",
+          "minOSVersion": "None"
+        },
+        {
           "version": "128.9954",
           "buildVersion": "128.9954",
           "date": "2026-12-04",
@@ -5990,6 +6071,15 @@
         }
       },
       "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "9110600",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
+          "size": 34402925,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.0`\n- Commit: `8dc1142308582a4e26e11598bd0d26e6418365a9`\n- Build: `188`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.0`\n- Commit：`8dc1142308582a4e26e11598bd0d26e6418365a9`\n- 构建编号：`188`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了仅含 iPhone 和 iPad 应用的 IPA，可在 CI 构建和 GitHub Release 中与含 Apple Watch 应用的版本按需选择\n- 增加了网易云音乐扫码和短信验证码登录，可切换到官方网页继续登录\n- 增加了独立的音乐插件源设置，支持 QQ 音乐扫码登录和插件提供的网页登录，搜索与播放可沿用已登录的账号\n- 增加了首页、音乐库和底部标签栏的独立显示开关与排序，同一页面可在多处显示，首页的推荐也可隐藏或移动"
+        },
         {
           "version": "2.0",
           "buildVersion": "9110500",
@@ -6148,6 +6238,15 @@
       },
       "versions": [
         {
+          "version": "1.0.13",
+          "buildVersion": "101",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/nightly/OpenScreenSharing.ipa",
+          "size": 12223654,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Updated to v1.0.13."
+        },
+        {
           "version": "1.0.12",
           "buildVersion": "84",
           "date": "2026-12-01",
@@ -6213,12 +6312,12 @@
       "versions": [
         {
           "version": "2.0.0",
-          "buildVersion": "283",
-          "date": "2026-11-29",
+          "buildVersion": "320",
+          "date": "2026-12-09",
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
-          "size": 4456275,
+          "size": 2017023,
           "minOSVersion": "14.0",
-          "localizedDescription": "OpenParsec nightly build 283."
+          "localizedDescription": "OpenParsec nightly build 320."
         },
         {
           "version": "2.0.0",
@@ -6401,12 +6500,12 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "98",
-          "date": "2026-11-29",
+          "buildVersion": "113",
+          "date": "2026-12-12",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 48265258,
+          "size": 65661856,
           "minOSVersion": "16.4",
-          "localizedDescription": "Swipt nightly build 98."
+          "localizedDescription": "Swipt nightly build 113."
         },
         {
           "version": "0.1.0",
@@ -8286,6 +8385,14 @@
         }
       },
       "versions": [
+        {
+          "version": "355.0_1.13.2",
+          "buildVersion": "124114",
+          "date": "2026-11-26",
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "size": 85561973,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "355.0_1.13.1",
           "buildVersion": "124114",
@@ -12431,22 +12538,13 @@
       },
       "versions": [
         {
-          "version": "32.3",
-          "buildVersion": "263300305312515369",
+          "version": "32.4",
+          "buildVersion": "263380538299241667",
           "date": "2026-12-07",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.3.+.TwitchAdBlock.v0.1.31.ipa",
-          "size": 197618451,
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.4.+.TwitchAdBlock.v0.1.31.ipa",
+          "size": 199109112,
           "minOSVersion": "16.4",
-          "localizedDescription": "• Twitch updated to v32.3"
-        },
-        {
-          "version": "32.2",
-          "buildVersion": "263241857361451067",
-          "date": "2026-11-26",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.2.+.TwitchAdBlock.v0.1.24.ipa",
-          "size": 196595031,
-          "minOSVersion": "13.0",
-          "localizedDescription": "• Twitch updated to v32.2"
+          "localizedDescription": "• Twitch updated to v32.4"
         },
         {
           "version": "9.3.1",
@@ -12777,6 +12875,15 @@
       },
       "versions": [
         {
+          "version": "1.4.2",
+          "buildVersion": "66",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
+          "size": 1544522042,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 1.4.2 改了什么\n- **先说声抱歉：今天下午的 1.4 更新得比较匆忙，没有仔细检查，出了不少 bug，所以当天临时连着更新了两个版本（1.4.1、1.4.2）。给大家添麻烦了。**\n- **盛世起航：所有船都在海上时，每月 1 号不再弹出银行结算。** 电脑的船不留存款，那张榜除了自己全是 0，没有意义；10% 利息照发，有存款时会有一行「钱庄结息」提示。\n- **修正（1.4.1）：大富翁城赌馆里，扑克牌是一片白，筹码、牌背和按钮的图也没显示。**\n- 这个页面的六个安装包都是 1.4.2，其他内容和 1.4.0 一样。\n- **已经装了 1.4.0、1.4.1 的不用重新下载**：打开游戏，在标题画面点「更新」就是 1.4.2（只下载几 MB）。\n- 1.4.2 可以和 1.4.0、1.4.1 一起玩派对模式。\n\n## 谢谢大家\n1.4 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友。\n\n这一版两件大事：\n\n- **新地图「盛世起航」**：大明永乐年间，从南京出发下西洋。这次不买地，改跑船——34 个港口低买高卖，找村庄、当村长、闯关口，第一艘绕完一圈回到南京的船获胜。\n- **大富翁城重做**：整座城只剩赌。拉霸机、轮盘、骰宝、比大小，加上牛牛、21 点、百家乐、德州扑克、炸金花五种赌馆，馆主是真人时可以亲自坐庄。\n\n**这个游戏属于每一位喜欢大富翁4的玩家：永远不收任何费用，也不做任何商业用途，大家尽管拿去玩、拿去分享。**\n\n- **想玩「盛世起航」，请下载这个页面的 1.4.2 安装包覆盖安装**，存档会保留（保险起见，可以先在「游戏设置 → 存档备份」导出一份）。\n- **国内下载慢**：在国内提供下载需要备案，我个人没办法申请，建议挂梯子下载，或者等网盘版。\n- **遇到 bug 或小问题**：可以在 [Issues](https://github.com/iam567/rich4-renew-app/issues) 提交，也可以在 B 站 UP 主 **TrustBox**、**阿姆西_MC** 发布的大富翁4 重制版视频下面留言，各个评论区我都会看，能修的一定会修。\n\n祝大家玩得开心，一路顺风！\n\n## v1.4 更新内容\n\n- **新地图「盛世起航」（大明，郑和下西洋），在「自制地图」里：海商版的大富翁。** 所有人第一天就在南京港的船上，掷骰子沿航线出海：\n  - 34 个港口各有特产，低买高卖跑商赚钱；港口里有交易所、船坞（换船、升级）、钱庄、道具店、行会（接航线任务）。\n  - 沿岸有村庄和发现物，第一个找到的人当村长，可以把村子建成度假村、购物中心或船商渡口。\n  - 海上有海难、要你做选择的遭遇、塘报、游荡的船，还有掌舵过礁石等 4 个小游戏。\n  - 攒声望、买通关文书，解锁西洋关、西域关、东非关；最后在长崎关查验——关口全部解锁、声望 500、总资产 100 万、特产 5 种、到过麻林——第一艘回到南京的船获胜。\n  - 自己的一套界面、场所图、音乐和开场动画。可以 1 个人玩（一个人时村子只能建船商渡口），也可以派对模式、即时制。\n- **大富翁城重做：整座城都是赌。** 银行、命运、新闻、点券、医院、监狱全部拿掉，没有卡片、道具和股票。\n  - 四种格子游戏，对电脑庄家：拉霸机、轮盘、骰宝、比大小。赢的钱从所有人的存款（公共奖池）里出，输的钱进公共奖池；存款锁住不能取。"
+        },
+        {
           "version": "1.3.0",
           "buildVersion": "63",
           "date": "2026-11-25",
@@ -12849,6 +12956,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "0.7.1",
+          "buildVersion": "10",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248,
+          "minOSVersion": "26.0",
+          "localizedDescription": "WQManager 0.7.1 (build 10)"
+        },
         {
           "version": "0.6.2",
           "buildVersion": "8",
@@ -12935,6 +13051,15 @@
       },
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "977",
+          "date": "2026-12-07",
+          "localizedDescription": "Twoyi 1.5.1 for iOS: runs a complete Android 13 system on iPhone and iPad, pre-translated to native ARM64 code, so no jailbreak and no JIT are needed. Supports KernelSU inside Android and a shared folder with the Files app.",
+          "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
+          "size": 590357695,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "958",
           "date": "2026-12-02",
@@ -12953,6 +13078,31 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "Facet 是一款免越狱的 iOS 系统定制工具，支持 iOS 16.0 到 27.3 RC。可以定制 Wallet 卡面、状态栏与系统选项，还能自定义应用角标，并提供相机隐藏开关、系统时间显示秒数等调整。修改系统设置前请先备份设备。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.8",
+          "buildVersion": "1",
+          "date": "2026-12-12",
+          "localizedDescription": "0.1.8 更新：新增应用红点角标自定义，可设置任意数字或文字，或一键清除全部角标；新增独立相机工具，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示、前后双摄同时录像）；原 SpringBoard 调整更名为系统调整，新增系统时间显示秒数（HH:mm:ss）。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.8_unsigned.ipa",
+          "size": 855458,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Choose an image to use as your Wallet card artwork."
+        }
+      }
     }
   ],
   "news": [],
