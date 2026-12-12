@@ -7,6 +7,30 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "棋牌大师",
+      "bundleIdentifier": "dev.zrhtop.ChessMaster2000",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "《棋牌大师》五款合一的首个真机验证版本。在选棋页进入国际象棋、中国象棋、围棋、五子棋或桥牌，退出后可返回选棋页。需要 iOS 17 或更新版本；IPA 未签名，请自行签名安装。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.0-b1/ChessMaster2000-app-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-12",
+          "localizedDescription": "《棋牌大师》五款合一的首个真机验证版本。在选棋页进入国际象棋、中国象棋、围棋、五子棋或桥牌，退出后可返回选棋页。需要 iOS 17 或更新版本；IPA 未签名，请自行签名安装。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.0-b1/ChessMaster2000-0.1.0-b1-unsigned.ipa",
+          "size": 147180369,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Twoyi（最后一个免费版）",
       "bundleIdentifier": "jp.zrh.twoyi.free",
       "developerName": "weishu",
