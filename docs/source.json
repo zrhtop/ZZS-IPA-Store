@@ -53,6 +53,15 @@
       },
       "versions": [
         {
+          "version": "0.1.8",
+          "buildVersion": "9",
+          "date": "2026-12-12",
+          "localizedDescription": "五子棋手册改从顶栏「帮助」进入，恢复可开关的落子声。调整五款游戏的顶栏排版和大厅标题，恢复大厅原图标与围棋成绩窗。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.8-b9/ChessMaster2000-0.1.8-b9-unsigned.ipa",
+          "size": 149108853,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.7",
           "buildVersion": "8",
           "date": "2026-12-12",
