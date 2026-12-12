@@ -44,6 +44,15 @@
       },
       "versions": [
         {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-12",
+          "localizedDescription": "桥牌增加原版中文帮助。点牌桌上方「F1 帮助」或按外接键盘 F1，可查叫牌、打牌和计分；关闭后返回原牌局。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.3-b4/ChessMaster2000-0.1.3-b4-unsigned.ipa",
+          "size": 147248218,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "3",
           "date": "2026-12-12",
