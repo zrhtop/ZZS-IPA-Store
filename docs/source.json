@@ -44,6 +44,15 @@
       },
       "versions": [
         {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-12",
+          "localizedDescription": "国际象棋返回大厅再进入时，保留上次选择的难度和玩家席位；新对局仍从开局开始。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.4-b5/ChessMaster2000-0.1.4-b5-unsigned.ipa",
+          "size": 147248784,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.3",
           "buildVersion": "4",
           "date": "2026-12-12",
