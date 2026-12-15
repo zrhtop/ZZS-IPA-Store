@@ -62,6 +62,15 @@
       },
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "16",
+          "date": "2026-12-15",
+          "localizedDescription": "围棋、国际象棋、中国象棋和桥牌支持按住菜单标题，滑到命令上松手执行，停在有箭头的选项上约 0.4 秒展开子菜单。保留分步点选和长菜单滚动。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.15-b16/ChessMaster2000-0.1.15-b16-unsigned.ipa",
+          "size": 149255894,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.14",
           "buildVersion": "15",
           "date": "2026-12-15",
