@@ -62,6 +62,15 @@
       },
       "versions": [
         {
+          "version": "0.1.14",
+          "buildVersion": "15",
+          "date": "2026-12-15",
+          "localizedDescription": "围棋、国际象棋、中国象棋和桥牌的下拉菜单展开后，外接键盘可按菜单标注的字母或数字选择；同键多项循环高亮，回车确认。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.14-b15/ChessMaster2000-0.1.14-b15-unsigned.ipa",
+          "size": 149248403,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.13",
           "buildVersion": "14",
           "date": "2026-12-15",
