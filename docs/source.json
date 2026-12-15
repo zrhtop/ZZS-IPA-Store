@@ -62,6 +62,15 @@
       },
       "versions": [
         {
+          "version": "0.1.11",
+          "buildVersion": "12",
+          "date": "2026-12-15",
+          "localizedDescription": "围棋修正重复选择当前棋盘尺寸时误开新局的问题。切换尺寸或让子时恢复经典是／否窗口，选择否保留原局；新棋按原版直接开局。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.11-b12/ChessMaster2000-0.1.11-b12-unsigned.ipa",
+          "size": 149191778,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.10",
           "buildVersion": "11",
           "date": "2026-12-15",
