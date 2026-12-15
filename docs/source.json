@@ -62,6 +62,15 @@
       },
       "versions": [
         {
+          "version": "0.1.12",
+          "buildVersion": "13",
+          "date": "2026-12-15",
+          "localizedDescription": "国际象棋摆棋结束时改用经典窗口选择先手。只有一方可走时直接开局；局面无效时提示调整，并保留已摆棋子。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.12-b13/ChessMaster2000-0.1.12-b13-unsigned.ipa",
+          "size": 149211387,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.11",
           "buildVersion": "12",
           "date": "2026-12-15",
