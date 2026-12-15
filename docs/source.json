@@ -62,6 +62,15 @@
       },
       "versions": [
         {
+          "version": "0.1.10",
+          "buildVersion": "11",
+          "date": "2026-12-15",
+          "localizedDescription": "围棋「其它 → 棋盘透明度」改回经典 Windows 滑杆。拖动滑杆可在当前棋盘上预览 17 档透明度，确认保存，取消还原。支持移动窗口和键盘调整。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.10-b11/ChessMaster2000-0.1.10-b11-unsigned.ipa",
+          "size": 149177401,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.9",
           "buildVersion": "10",
           "date": "2026-12-15",
