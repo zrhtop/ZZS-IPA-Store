@@ -62,6 +62,15 @@
       },
       "versions": [
         {
+          "version": "0.1.13",
+          "buildVersion": "14",
+          "date": "2026-12-15",
+          "localizedDescription": "桥牌开局和重打窗口恢复经典按钮按下反馈，修复从按钮外滑入误确认的问题。支持外接键盘用方向键、选项字母、Tab 和回车操作。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.13-b14/ChessMaster2000-0.1.13-b14-unsigned.ipa",
+          "size": 149246991,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.12",
           "buildVersion": "13",
           "date": "2026-12-15",
