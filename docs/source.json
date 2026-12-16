@@ -107,6 +107,15 @@
       },
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "27",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。\r\n\r\n- 修复街机单机读档后更改武器锁定仍按旧设置换枪，以及部分复活动画中读档未恢复自选武器的问题。\r\n- 降低双人联机已连接后因迟到的 ICE 请求失败、信令轮询返回空白或异常内容而误断线的风险。\r\n- 状态校验不一致时新增“重建进度并重试”，从已记录的输入重新还原，双方校验一致才继续。\r\n\r\n建议双方升级到 Build 27 后再联机。《7》仍为单机。重签时请同时签署内嵌的 DeSmuME 框架。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.3-b27/ArcadeRoom-1.0.3-b27.ipa",
+          "size": 206865369,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "26",
           "date": "2026-12-16",
