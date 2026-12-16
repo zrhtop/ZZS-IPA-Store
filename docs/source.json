@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "1.0.0",
+          "buildVersion": "6",
+          "date": "2026-12-16",
+          "localizedDescription": "1.0.0 正式版。沿用已验收版本的经典菜单、玩法和音乐。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v1.0.0-b6/Fourteen2000-1.0.0-b6-unsigned.ipa",
+          "size": 297125095,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.4",
           "buildVersion": "5",
           "date": "2026-12-16",
