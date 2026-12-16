@@ -89,6 +89,15 @@
       },
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "25",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名，供真机验证。\r\n\r\n- 《7》关闭武器锁定后，重新选枪会自动切换到新选择，手动按 R 可接管。\r\n- 《4》修复第二关城墙段连续使用普通或强化激光时可能回到开机自检的问题。\r\n- 《2》《X》《3》《4》《5》修复变胖时补弹失效；《4》同时修复摩托车和末关绳降场景的补弹。\r\n- 修复骆驼、鸵鸟和步行机等骑乘状态下仅开启载具无限手雷仍会耗尽的问题。\r\n\r\n联机请先结束旧房间，双方升级到 Build 25 后重新建房，不支持跨版本续局。《7》仍为单机。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.1-b25/ArcadeRoom-1.0.1-b25.ipa",
+          "size": 206863480,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "21",
           "date": "2026-12-16",
