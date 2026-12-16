@@ -7,6 +7,30 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "暴力摩托2002",
+      "bundleIdentifier": "jp.zrh.roadrash",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "《暴力摩托2002》非官方 iOS 原生移植测试版，支持 iOS 15.0 及以上。\r\n\r\n- 横屏双侧触控，含五条赛道、15 款车型和单人比赛。\r\n- 修正骑手配色和道路贴图，加入追捕、被捕与车辆报废判定。\r\n- 可选撞车不掉车、氮气锁定和金钱锁定。开启防摔仍会减速、受损。\r\n\r\n本版未签名，需通过 AltStore 等工具签名安装。尚未完成真机验证，未包含联机功能。",
+      "iconURL": "https://avatars.githubusercontent.com/u/101614537?v=4",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-16",
+          "localizedDescription": "《暴力摩托2002》非官方 iOS 原生移植测试版，支持 iOS 15.0 及以上。\r\n\r\n- 横屏双侧触控，含五条赛道、15 款车型和单人比赛。\r\n- 修正骑手配色和道路贴图，加入追捕、被捕与车辆报废判定。\r\n- 可选撞车不掉车、氮气锁定和金钱锁定。开启防摔仍会减速、受损。\r\n\r\n本版未签名，需通过 AltStore 等工具签名安装。尚未完成真机验证，未包含联机功能。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.2.0-b4/RoadRash-iOS-0.2.0-b4-unsigned.ipa",
+          "size": 3817141,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Arcade Room",
       "bundleIdentifier": "jp.zrh.arcaderoom",
       "developerName": "ZZS",
