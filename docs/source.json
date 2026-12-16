@@ -62,6 +62,15 @@
       },
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "19",
+          "date": "2026-12-16",
+          "localizedDescription": "双人联机恢复优化，建议两台设备都更新到 0.1.7。\r\n\r\n- 对局断线后不设客户端等待上限。等待满 30 秒会提示一次，可继续等待、立即重试、切换线路重连、返回大厅保留联机，或彻底结束联机。\r\n- 选择「返回大厅（保留联机）」后可以先玩单机。在选择游戏页面点「恢复上次联机」，双方进度校验通过后继续，无需重新输入房间码。\r\n- 保留的是本机原座位，不是永久存档。需要原房间和凭据仍有效；主动结束联机后无法恢复。请勿卸载后重装。\r\n\r\n完整七款内置版；六款街机支持双人，双屏 7 仅单机。iOS / iPadOS 17+，未签名，重签请包含内嵌 DeSmuME 框架。构建及实验室测试通过，双真机体验待验证。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.7-b19/ArcadeRoom-0.1.7-b19.ipa",
+          "size": 206861049,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "18",
           "date": "2026-12-16",
