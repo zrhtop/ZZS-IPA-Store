@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.1",
+          "buildVersion": "13",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n• 前台播放不再受 iPhone 响铃静音开关影响，仍遵循媒体音量及游戏内音量设置。\r\n• 练习和比赛模式第一次点赛道只选中并预览，再点同一赛道才开始；换图重新确认，无需快速双击。\r\n• 联机房主先设置等级和规则，再进入选图页。第二次点同一赛道才建房；客人仍输入六位配对码加入。\r\n\r\n欢迎真机反馈静音开关、切后台恢复以及选图体验。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.1-b13/RoadRash-iOS-0.4.1-b13-unsigned.ipa",
+          "size": 332281427,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "12",
           "date": "2026-12-16",
