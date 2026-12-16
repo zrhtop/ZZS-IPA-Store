@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.17",
+          "buildVersion": "18",
+          "date": "2026-12-16",
+          "localizedDescription": "桥牌牌桌按下即叫牌、出牌，手指滑到邻格不会改选；对话框仍可滑出取消。围棋按原版每半秒检查棋钟；同场重开保留让子，回大厅再进则保留棋盘大小、恢复无让子黑先。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.17-b18/ChessMaster2000-0.1.17-b18-unsigned.ipa",
+          "size": 149257573,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.16",
           "buildVersion": "17",
           "date": "2026-12-16",
