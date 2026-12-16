@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "11",
+          "date": "2026-12-16",
+          "localizedDescription": "横屏双向显示，按原比例居中显示游戏，左右分区操作。单机点「辅助」暂停画面与声音，进入作弊、存读档和键位菜单，点「继续游戏」再恢复。\r\n\r\n「辅助 → 编辑键位」可拖动方向组和按键、调整尺寸、切换方向键或八向摇杆，支持保存、取消与重置。街机和 NDS 布局分开保存。\r\n\r\n联机服务已固定。建房前由房主设置双方辅助，入房后锁定；房间显示当前线路及最近一致帧。联机不做单端暂停。第 7 代仅单机。\r\n\r\niOS / iPadOS 17+，未签名，需同时签署内嵌的 DesmumeCore.framework。新操作和公网双机仍待真机验证。\r\n\r\nSHA-256：a3b612a8786276beb5946ef164650d0efd62ee8af5820c333fb5bc4fb50fbace",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.1-b11/ArcadeRoom-0.1.1-b11.ipa",
+          "size": 206598319,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "9",
           "date": "2026-12-16",
