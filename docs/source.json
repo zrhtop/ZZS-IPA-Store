@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.3.1",
+          "buildVersion": "6",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ 横屏真机测试版，未签名。\r\n\r\n比赛音乐改为使用 Windows DirectMusic 和系统 GM 音色离线渲染的五首原曲。菜单从 Hammerbox《Trip》开始，按 PC 曲序播放。恢复原版中文菜单布局、黄色箭头、车手与赛道说明、点歌、按键展示、音量面板和部分赛后页面。按住选项预览，松开确认；轻点背景返回，长按背景打开移动版辅助。\r\n\r\n非完整复刻，未在实体 iPhone 试听或逐屏验收。动态文字和混音仍有差异。存读档、改名、键位重映射、联机、视频、车辆交易等未完整实现。\r\n\r\nSHA256: 30166421d3a8d0c40cacf65a47388a4a1c7f2377295b46341c7f1ca24e1d6442",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.1-b6/RoadRash-iOS-0.3.1-b6-unsigned.ipa",
+          "size": 164231286,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.3.0",
           "buildVersion": "5",
           "date": "2026-12-16",
