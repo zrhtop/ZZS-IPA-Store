@@ -98,6 +98,15 @@
       },
       "versions": [
         {
+          "version": "1.0.2",
+          "buildVersion": "26",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名，供真机验证。\r\n\r\n- 修复变胖、木乃伊、猴子和僵尸等部分形态下无敌失效；修正《4》《5》部分载具开启无敌后耐久超过原值。\r\n- 修复街机单机读档后自动轮换异常和未锁定时覆盖存档武器的问题，修复《7》读档后第一栏残留换枪请求。\r\n- 修复联机刚建立时切后台可能漏收暂停消息，以及校验异常后同一刷新周期继续推进的问题。\r\n\r\n升级前请先结束旧联机，双方升级到 Build 26 后重新建房，不支持跨版本续局。《7》仍为单机。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.2-b26/ArcadeRoom-1.0.2-b26.ipa",
+          "size": 206864410,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.1",
           "buildVersion": "25",
           "date": "2026-12-16",
