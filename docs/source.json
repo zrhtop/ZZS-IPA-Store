@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.0",
+          "buildVersion": "12",
+          "date": "2026-12-16",
+          "localizedDescription": "双人联机测试版 · iOS 15 及以上，未签名，需自行签名安装。\r\n\r\n双方均安装 Build 12，从网络模式进入。房主选择赛道、等级和作弊设置后创建房间，另一方输入六位配对码，核对设置后加入。建房后双方不能改规则。\r\n\r\n支持暂停、切后台联动暂停与短时断线重连。请保留应用进程，退出房间或杀掉应用需重新配对。比赛使用双人仪表台，不支持与旧 Windows 客户端直接互联。\r\n\r\n已通过双进程公网联机和 ARM64 核心回放；请重点反馈双机延迟、后台恢复及结算表现。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.0-b12/RoadRash-iOS-0.4.0-b12-unsigned.ipa",
+          "size": 332279557,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.3.4",
           "buildVersion": "11",
           "date": "2026-12-16",
