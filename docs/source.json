@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "buildVersion": "5",
+          "date": "2026-12-16",
+          "localizedDescription": "《暴力摩托2002》非官方 iOS 比赛专项测试版，需要 iOS 15 以上，未签名，需自行签名安装。\r\n\r\n- 替换旧比赛核心，使用原版赛道分段与骑手配色。练习模式一级默认粉色骑手，比赛模式可选择八名角色。\r\n- 分离拳打、脚踢、重击及棍、铁链的挥动和命中事件，接入原版警察追捕与被捕判定。辅助默认关闭。\r\n- 本次重点请测赛道、碰撞、攻击、追捕与触控。菜单、仪表、音乐和混音仍有差异，未完成真机验证。\r\n- 非完整故事模式：购车、经济、存读档、闲谈、过场和联网未完成。旧版存档不保证兼容。\r\n\r\nSHA256: b4d4ed5bfb924b88d2f642b903f09d608ec71843508b42db4f523581e3b8d36b",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.0-b5/RoadRash-iOS-0.3.0-b5-unsigned.ipa",
+          "size": 74385233,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "4",
           "date": "2026-12-16",
