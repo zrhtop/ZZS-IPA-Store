@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.3.3",
+          "buildVersion": "9",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ · ARM64 未签名测试版，安装前需自行签名。\r\n\r\n- 修复起跑指针先于表盘显示、转速表不动；补充底部排名、前后车手和距离。\r\n- 接回比赛与音效共用的随机数、跨场人物关系及不同态度的对话，保留原版警察反击条件。\r\n- 补充赛后成绩、奖金、罚款和修理费流程。声音设置支持暂停时调整、分项试听、确定保存和取消还原。\r\n\r\n仍需真机验证音色比例、界面和长期比赛表现。不是完整复刻版。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.3-b9/RoadRash-iOS-0.3.3-b9-unsigned.ipa",
+          "size": 331490188,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.3.2",
           "buildVersion": "8",
           "date": "2026-12-16",
