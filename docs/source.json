@@ -7,48 +7,6 @@
   "tintColor": "#6559E8",
   "apps": [
     {
-      "name": "十四方阵",
-      "bundleIdentifier": "dev.zrhtop.Fourteen2000",
-      "developerName": "ZZS",
-      "subtitle": "在 ZZS IPA Store 发布",
-      "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
-      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-app-icon.png",
-      "category": "utilities",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "versions": [
-        {
-          "version": "0.1.2",
-          "buildVersion": "3",
-          "date": "2026-12-15",
-          "localizedDescription": "玩家管理、清除成绩和排行榜等提示改为经典 Windows 风格；只剩一名玩家时仅提示，删除其他玩家及清除数据需明确确认。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.2-b3/Fourteen2000-0.1.2-b3-unsigned.ipa",
-          "size": 297103176,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.1",
-          "buildVersion": "2",
-          "date": "2026-12-12",
-          "localizedDescription": "切回游戏后保留牌局和胜利动画的剩余时间，不补算后台时长。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.1-b2/Fourteen2000-0.1.1-b2-unsigned.ipa",
-          "size": 297080786,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-12",
-          "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-0.1.0-b1-unsigned.ipa",
-          "size": 297075454,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
       "name": "棋牌大师",
       "bundleIdentifier": "dev.zrhtop.ChessMaster2000",
       "developerName": "ZZS",
@@ -61,6 +19,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "0.1.16",
+          "buildVersion": "17",
+          "date": "2026-12-16",
+          "localizedDescription": "围棋现在会记住电脑级别和「显示思考过程」。与原版一致，首次默认 1 级并显示思考过程；退出后重进围棋，黑白双方仍从人对人开始。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.16-b17/ChessMaster2000-0.1.16-b17-unsigned.ipa",
+          "size": 149258959,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.1.15",
           "buildVersion": "16",
@@ -185,6 +152,48 @@
           "localizedDescription": "《棋牌大师》五款合一的首个真机验证版本。在选棋页进入国际象棋、中国象棋、围棋、五子棋或桥牌，退出后可返回选棋页。需要 iOS 17 或更新版本；IPA 未签名，请自行签名安装。",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.0-b1/ChessMaster2000-0.1.0-b1-unsigned.ipa",
           "size": 147180369,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "十四方阵",
+      "bundleIdentifier": "dev.zrhtop.Fourteen2000",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-app-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-15",
+          "localizedDescription": "玩家管理、清除成绩和排行榜等提示改为经典 Windows 风格；只剩一名玩家时仅提示，删除其他玩家及清除数据需明确确认。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.2-b3/Fourteen2000-0.1.2-b3-unsigned.ipa",
+          "size": 297103176,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-12",
+          "localizedDescription": "切回游戏后保留牌局和胜利动画的剩余时间，不补算后台时长。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.1-b2/Fourteen2000-0.1.1-b2-unsigned.ipa",
+          "size": 297080786,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-12",
+          "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-0.1.0-b1-unsigned.ipa",
+          "size": 297075454,
           "minOSVersion": "17.0"
         }
       ]
