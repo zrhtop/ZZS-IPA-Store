@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-16",
+          "localizedDescription": "菜单栏和下拉面板改用与五子棋一致的经典 Windows 样式，保留原快捷键、命令提示和滑动选择。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.4-b5/Fourteen2000-0.1.4-b5-unsigned.ipa",
+          "size": 297125092,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.3",
           "buildVersion": "4",
           "date": "2026-12-16",
