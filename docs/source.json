@@ -116,6 +116,15 @@
       },
       "versions": [
         {
+          "version": "1.0.4",
+          "buildVersion": "28",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。\r\n\r\n- 《7》读档后，在恢复游戏前更改第一武器栏锁定，以最后一次设置为准。\r\n- 改善反复进入《7》时的内存释放，修复模拟器框架未卸载时再次进入可能崩溃的问题。\r\n- 降低双人联机时因异常信令误断线的风险，修复控制消息发送失败后未触发恢复的问题。\r\n\r\n建议双方先结束旧对局，升级到同一版本后联机。《7》仍为单机。重签请同时签署内嵌的 DeSmuME 框架。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.4-b28/ArcadeRoom-1.0.4-b28.ipa",
+          "size": 206866650,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.3",
           "buildVersion": "27",
           "date": "2026-12-16",
