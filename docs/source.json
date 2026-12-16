@@ -12,13 +12,22 @@
       "developerName": "ZZS",
       "subtitle": "在 ZZS IPA Store 发布",
       "localizedDescription": "《暴力摩托2002》非官方 iOS 原生移植测试版，支持 iOS 15.0 及以上。\r\n\r\n- 横屏双侧触控，含五条赛道、15 款车型和单人比赛。\r\n- 修正骑手配色和道路贴图，加入追捕、被捕与车辆报废判定。\r\n- 可选撞车不掉车、氮气锁定和金钱锁定。开启防摔仍会减速、受损。\r\n\r\n本版未签名，需通过 AltStore 等工具签名安装。尚未完成真机验证，未包含联机功能。",
-      "iconURL": "https://avatars.githubusercontent.com/u/101614537?v=4",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.2-b8/RoadRash-icon.png",
       "category": "utilities",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "0.3.2",
+          "buildVersion": "8",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ 横屏真机测试版，未签名，安装前请自行签名。\r\n\r\n恢复按赛道和等级抽取前方警察点与后方追击，修正警笛距离、起跑 3/2/1、转弯打滑声和引擎声。比赛音乐用原版 MIDI 事件在 Windows 直接合成，不录音。更新高清图标、菜单、影片、车店及本机存档。\r\n\r\n主菜单或暂停 → 键位调整 / 作弊菜单。撞车保护立即生效；关闭社会车辆和装备在重新起跑后生效。警察按原版条件触发，并非每局必遇。\r\n\r\n已对照原版 x86 和 IPA 内 ARM64 核心，尚未完成真机声音与触控验收。联网未接入，结算流程、部分对话框和混音仍有差异。\r\n\r\nSHA256: 6ac904687c9935729bcad59d348c069205cad358c2fc18c22a9e29d1691954b5",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.2-b8/RoadRash-iOS-0.3.2-b8-unsigned.ipa",
+          "size": 330780819,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.3.1",
           "buildVersion": "6",
