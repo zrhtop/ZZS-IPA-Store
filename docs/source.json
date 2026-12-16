@@ -7,6 +7,30 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "Arcade Room",
+      "bundleIdentifier": "jp.zrh.arcaderoom",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "修复首次启动时第 4、5、7 代资源清单遗漏导致的“内置资源校验失败”。如遇文件缺失或复制失败，现在会显示具体文件并可重试。\r\n\r\n内置 1、2、3、4、5、X、7，打开先选游戏。Neo Geo 六款可联机，Nintendo DS 版 7 仅单机。此版本供真机验收，尚未完成真机进关、辅助功能和跨网络双机验证。\r\n\r\niOS / iPadOS 17+，IPA 未签名，重签时需同时签署内嵌的 DesmumeCore.framework。\r\n\r\nSHA-256：6b2b06b5974ff60a0f46ef5fe3a52c9a957c30bdaffee33ff69cee198bdcbecb",
+      "iconURL": "https://avatars.githubusercontent.com/u/101614537?v=4",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "9",
+          "date": "2026-12-16",
+          "localizedDescription": "修复首次启动时第 4、5、7 代资源清单遗漏导致的“内置资源校验失败”。如遇文件缺失或复制失败，现在会显示具体文件并可重试。\r\n\r\n内置 1、2、3、4、5、X、7，打开先选游戏。Neo Geo 六款可联机，Nintendo DS 版 7 仅单机。此版本供真机验收，尚未完成真机进关、辅助功能和跨网络双机验证。\r\n\r\niOS / iPadOS 17+，IPA 未签名，重签时需同时签署内嵌的 DesmumeCore.framework。\r\n\r\nSHA-256：6b2b06b5974ff60a0f46ef5fe3a52c9a957c30bdaffee33ff69cee198bdcbecb",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.0-b9/ArcadeRoom-0.1.0-b9.ipa",
+          "size": 206589122,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "十四方阵",
       "bundleIdentifier": "dev.zrhtop.Fourteen2000",
       "developerName": "ZZS",
