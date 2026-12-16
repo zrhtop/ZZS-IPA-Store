@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.2",
+          "buildVersion": "14",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。联机建议双方都更新到 Build 14。\r\n\r\n- 单人比赛按原版流程补齐领奖台成绩，调整晋级与最终胜利影片。\r\n- 设置按钮点一次选中、再点一次确认；修复灰色项误返回。房主调整规则时不再反复关闭菜单。\r\n- 修复联机轻点攻击容易漏传、暂停与结算同时发生时可能卡住的问题。静止踢中不横移是原版表现。\r\n- 校正周车、警笛左右声向；赛道音乐试听跟随交换声道设置。\r\n\r\n已知限制：移动中双方命中判定仍可能不同步；当前房间一方结束即收房，不比较双方用时。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.2-b14/RoadRash-iOS-0.4.2-b14-unsigned.ipa",
+          "size": 332286534,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.1",
           "buildVersion": "13",
           "date": "2026-12-16",
