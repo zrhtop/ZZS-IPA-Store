@@ -71,6 +71,15 @@
       },
       "versions": [
         {
+          "version": "1.0.0",
+          "buildVersion": "19",
+          "date": "2026-12-16",
+          "localizedDescription": "1.0.0 正式版。收录五子棋、中国象棋、国际象棋、围棋和桥牌，沿用已验收版本的玩法与经典菜单。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v1.0.0-b19/ChessMaster2000-1.0.0-b19-unsigned.ipa",
+          "size": 149257561,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.17",
           "buildVersion": "18",
           "date": "2026-12-16",
