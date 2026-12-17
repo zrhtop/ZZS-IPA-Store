@@ -125,7 +125,7 @@
       "bundleIdentifier": "jp.zrh.arcaderoom",
       "developerName": "ZZS",
       "subtitle": "在 ZZS IPA Store 发布",
-      "localizedDescription": "修复首次启动时第 4、5、7 代资源清单遗漏导致的“内置资源校验失败”。如遇文件缺失或复制失败，现在会显示具体文件并可重试。\r\n\r\n内置 1、2、3、4、5、X、7，打开先选游戏。Neo Geo 六款可联机，Nintendo DS 版 7 仅单机。此版本供真机验收，尚未完成真机进关、辅助功能和跨网络双机验证。\r\n\r\niOS / iPadOS 17+，IPA 未签名，重签时需同时签署内嵌的 DesmumeCore.framework。\r\n\r\nSHA-256：6b2b06b5974ff60a0f46ef5fe3a52c9a957c30bdaffee33ff69cee198bdcbecb",
+      "localizedDescription": "修复首次启动时第 4、5、7 代资源清单遗漏导致的“内置资源校验失败”。如遇文件缺失或复制失败，现在会显示具体文件并可重试。\n\n内置 1、2、3、4、5、X、7，打开先选游戏。Neo Geo 六款可联机，Nintendo DS 版 7 仅单机。此版本供真机验收，尚未完成真机进关、辅助功能和跨网络双机验证。\n\niOS / iPadOS 17+，IPA 未签名，重签时需同时签署内嵌的 DesmumeCore.framework。",
       "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.2-b13/MetalSlugCollection-AppIcon-1024.png",
       "category": "utilities",
       "appPermissions": {
@@ -236,7 +236,7 @@
           "version": "0.1.2",
           "buildVersion": "13",
           "date": "2026-12-16",
-          "localizedDescription": "- 六款街机版：在「联机」里直接创建房间，无需输入或导入建房凭据。好友选择同一款游戏，粘贴邀请加入。第 7 代为 NDS 单机版。\r\n- 横屏等比例放大画面，按键不再挤占画面高度。D 键默认隐藏，可在编辑键位时开启。\r\n- 更新桌面名称和图标；静音开关开启时也可播放游戏音效，请注意媒体音量。\r\n\r\n适用于 iOS / iPadOS 17+。七款游戏已内置。IPA 未签名，重签请包含 DesmumeCore.framework。双真机公网联机和设备体验待验证。\r\n\r\nSHA-256：`874d3c7bf5c328f27bac19b7cda4f4eb8142bdee29af43439df54ba6181b002a`",
+          "localizedDescription": "- 六款街机版：在「联机」里直接创建房间，无需输入或导入建房凭据。好友选择同一款游戏，粘贴邀请加入。第 7 代为 NDS 单机版。\n- 横屏等比例放大画面，按键不再挤占画面高度。D 键默认隐藏，可在编辑键位时开启。\n- 更新桌面名称和图标；静音开关开启时也可播放游戏音效，请注意媒体音量。\n\n适用于 iOS / iPadOS 17+。七款游戏已内置。IPA 未签名，重签请包含 DesmumeCore.framework。双真机公网联机和设备体验待验证。",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.2-b13/ArcadeRoom-0.1.2-b13.ipa",
           "size": 206825562,
           "minOSVersion": "17.0"
@@ -245,7 +245,7 @@
           "version": "0.1.1",
           "buildVersion": "11",
           "date": "2026-12-16",
-          "localizedDescription": "横屏双向显示，按原比例居中显示游戏，左右分区操作。单机点「辅助」暂停画面与声音，进入作弊、存读档和键位菜单，点「继续游戏」再恢复。\r\n\r\n「辅助 → 编辑键位」可拖动方向组和按键、调整尺寸、切换方向键或八向摇杆，支持保存、取消与重置。街机和 NDS 布局分开保存。\r\n\r\n联机服务已固定。建房前由房主设置双方辅助，入房后锁定；房间显示当前线路及最近一致帧。联机不做单端暂停。第 7 代仅单机。\r\n\r\niOS / iPadOS 17+，未签名，需同时签署内嵌的 DesmumeCore.framework。新操作和公网双机仍待真机验证。\r\n\r\nSHA-256：a3b612a8786276beb5946ef164650d0efd62ee8af5820c333fb5bc4fb50fbace",
+          "localizedDescription": "横屏双向显示，按原比例居中显示游戏，左右分区操作。单机点「辅助」暂停画面与声音，进入作弊、存读档和键位菜单，点「继续游戏」再恢复。\n\n「辅助 → 编辑键位」可拖动方向组和按键、调整尺寸、切换方向键或八向摇杆，支持保存、取消与重置。街机和 NDS 布局分开保存。\n\n联机服务已固定。建房前由房主设置双方辅助，入房后锁定；房间显示当前线路及最近一致帧。联机不做单端暂停。第 7 代仅单机。\n\niOS / iPadOS 17+，未签名，需同时签署内嵌的 DesmumeCore.framework。新操作和公网双机仍待真机验证。",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.1-b11/ArcadeRoom-0.1.1-b11.ipa",
           "size": 206598319,
           "minOSVersion": "17.0"
@@ -254,7 +254,7 @@
           "version": "0.1.0",
           "buildVersion": "9",
           "date": "2026-12-16",
-          "localizedDescription": "修复首次启动时第 4、5、7 代资源清单遗漏导致的“内置资源校验失败”。如遇文件缺失或复制失败，现在会显示具体文件并可重试。\r\n\r\n内置 1、2、3、4、5、X、7，打开先选游戏。Neo Geo 六款可联机，Nintendo DS 版 7 仅单机。此版本供真机验收，尚未完成真机进关、辅助功能和跨网络双机验证。\r\n\r\niOS / iPadOS 17+，IPA 未签名，重签时需同时签署内嵌的 DesmumeCore.framework。\r\n\r\nSHA-256：6b2b06b5974ff60a0f46ef5fe3a52c9a957c30bdaffee33ff69cee198bdcbecb",
+          "localizedDescription": "修复首次启动时第 4、5、7 代资源清单遗漏导致的“内置资源校验失败”。如遇文件缺失或复制失败，现在会显示具体文件并可重试。\n\n内置 1、2、3、4、5、X、7，打开先选游戏。Neo Geo 六款可联机，Nintendo DS 版 7 仅单机。此版本供真机验收，尚未完成真机进关、辅助功能和跨网络双机验证。\n\niOS / iPadOS 17+，IPA 未签名，重签时需同时签署内嵌的 DesmumeCore.framework。",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.0-b9/ArcadeRoom-0.1.0-b9.ipa",
           "size": 206589122,
           "minOSVersion": "17.0"
@@ -1341,6 +1341,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "4.2.1",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa",
+          "size": 136008597,
+          "buildVersion": "306",
+          "minOSVersion": "15.0",
+          "localizedDescription": "### Features\n\n- Ship **two IPAs**, **Apollo Reborn** and **Apollo Reborn No Extensions**, in place of six: they're the former GLASS builds under new names and install on the same iOS versions as before (#1878: @IllIIllIllIllII)\n  - Every source you already use, including Standard, No Extensions and GLASS Icons, now installs the matching build and updates it in place\n  - Updating from the Standard build on iOS 26 or 27 turns Liquid Glass on; switch back to the classic look under Settings → Apollo Reborn → Interface → Appearance. Below iOS 26 nothing changes, and the iPhone Duo always uses Liquid Glass\n- Add **Holiday extras** under Settings → Apollo Reborn → Interface → Special, all off by default: **Snowfall** across the app, **Snow on Tab Bar**, and **Holiday Tab Icons** (a gift for Posts, a stocking for Inbox, a snowman for the profile, a candy-cane magnifier for Search and a wreath for Settings) (#1896: @IllIIllIllIllII)\n  - Feed Shortcuts gets a **Holiday** Icon Style: a gingerbread house for Home, a shooting star for Popular, stacked presents for All and a checked list for Moderator\n  - Taps go straight through the snow, and it pauses for fullscreen media, Low Power Mode and Reduce Motion\n- Add eight **Christmas app icons**: 8-Bit Noel, Frostbite and Silent Night in Helios, and Fossil Noel, Sleigh Ride, Polar Lights, North Pole and Special Delivery in Apollo Classics, with new covers for both packs (#1893: @IllIIllIllIllII)\n  - All eight join the Christmas Daily Spotlight, which now has 15 icons\n- Add a **What's New** row to Settings, above Wallpapers, that reopens this version's highlights any time, and a **Release Notes** link on the sheet that shows the version's full changelog (#1875: @IllIIllIllIllII)\n- Mark **new settings** with a blue dot, along with every row on the way to them, until you tap the row once (#1888: @IllIIllIllIllII)\n  - This release marks What's New, the holiday settings, the eight Christmas icons and the iPhone Duo's Landscape Layout and Link Posts. A new install starts without dots\n- Offer to turn on **Polls** the first time you tap an open poll with Polls off, so you vote right in Apollo instead of in the in-app browser, which isn't signed in to Reddit and showed \"Page not found\" for polls in private subreddits (#1863: @IllIIllIllIllII)\n  - **Open in Browser** keeps the old flow and stops asking. You aren't asked if you've already set Polls yourself, when signed out, or on a poll that's ended or that you've voted in"
+        },
+        {
           "version": "4.2.0",
           "date": "2026-12-04",
           "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS.ipa",
@@ -1402,6 +1411,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "0.1.1014",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "size": 240701010,
+          "minOSVersion": "18.0",
+          "buildVersion": "1014",
+          "localizedDescription": "# BCD 0.1.1014 (Beta)\n\nThis update covers the changes since **0.1.1012**. It adds an in-app aspect ratio mod installer, improves Steam Cloud save handling, and updates the game profiles and runtime paths used by Football Manager 27, Hades, NINJA GAIDEN Σ2, WARRIORS OROCHI 3 Ultimate, and other games.\n\n## Aspect ratio mods\n\n- Open **Mods › Aspect Ratio Mod** on a supported Steam game installed on the device. For entries that support automatic installation, BCD downloads the selected files on demand and verifies their SHA-256 checksums. The catalog contains 208 hosted entries and one external author download.\n- Use **Sync** on supported mods to apply changes to the game's configured resolution. **Remove** restores the files BCD backed up and removes the DLL overrides it added for that mod. Manual entries link to the relevant mod page.\n- BCD checks for conflicting files and DLL settings before applying a mod. Close the game and Steam for Windows and let downloads or file operations finish before installing, syncing, or removing one.\n\n## Arcade, controllers, and settings\n\n- On the iPhone Duo outer screen in portrait, the Arcade side rail docks in the vertical system strip below the clock and status controls. The rail scrolls when space is tight, and the current page stays in place when the rail moves.\n- Added a per-game **SDL2 controller fix (disable raw input)** under **Controls**. This lets affected SDL2 games such as Hades use XInput when their raw-input path ignores the controller.\n- The optional early XInput connection now reserves **player 1** even when the touch controller is assigned to another player. Touch input still goes to its selected player.\n- The **Smaller JIT pool** setting explains that a pool size explicitly set in **All Settings** takes priority. Fixed-address launch logs now distinguish the image size BCD measured from the address range the launch actually reserved.\n- Clarified the Direct3D capability warning on GPUs that lack Metal Tier 2 argument buffers. The Windows Desktop remains available for compatible 2D programs, launchers, and installers.\n\n## Steam Dock and Steam Cloud\n\n- Launching an installed game from Steam settings now applies its saved Dock profile through the same launch path as the Library. This covers settings that could be skipped when starting games such as **Grand Theft Auto V** and **Grand Theft Auto IV** from Steam settings."
+        },
         {
           "version": "0.1.1009",
           "date": "2026-12-10",
@@ -2086,6 +2104,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "2.1.0",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+          "size": 326348407,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Added PS2 support\n  · RetroAchievements\n  · Advanced core settings\n  · Online Cheat Codes, resolution, and Save States\n- Added PSV support\n  · JIT support\n  · Advanced core settings\n  · Online Cheat Codes, patches, mods, and trophies\n- Integrated the PokeDaisy core\n  · A creative, powerful core with a built-in game companion\n  · GB, GBC, GBA, and NDS\n  · Dual-screen skins for GB, GBC, and GBA\n  · NDS adds a \"Game Companion\" settings option to switch what's shown on the secondary screen\n- Added watchOS support\n  · GB, GBA, GBC, NES, FDS, SNES, SG-1000, GG, MS, MD, and NGP/NGPC\n  · Game Save sync\n  · Screenshots, Fast Forward, Save States, and volume\n  · Manage watchOS games anytime from Manic EMU on iOS\n- Added tvOS support\n  · Nearly the same experience as Manic EMU on iOS\n  · Same platforms as iOS, except WebKit cores such as J2ME and Flash\n  · Two Library modes\n  · Transfer mode uses your iPhone or iPad as external storage: data is read from the device and written back to iOS in real time\n  · Local mode stores data on Apple TV\n  · Global navigation with Siri Remote and external controllers\n  · Top Shelf shortcuts for history and the Library\n  · Use the iOS Remote app trackpad as a pointer on 3DS, NDS, Wii, PokeDaisy, DOS, and Symbian\n  · Hold Select in a game to enter pointer mode and tap the screen\n  · Dual-screen layout like the 3DS/NDS, with an option to add a main/sub-screen layout, allowing flexible configuration of the position and size of the main and sub screens\n- Improved navigation with external controllers\n- More accurate, faster cover matching\n- BlastEm core for MD, 32X, MCD, MS, GG, and SG-1000\n- Bismuth core for NES\n- RomM supports hosts on Tailscale\n- RetroAchievements now includes built-in sounds, and you can upload your own\n- Delta duo skin compatible\n- Wii adds a simulated shaking feature\n- Fix the issue where Azahar save states fail\n- Fix crashes in the NGC/Wii JIT environment\n- Fix crashes caused by NGC rotation\n- Fix screen corruption in NDS (DeSmuME core) at higher resolutions\n- Fix input errors when multiple controllers are connected and used for gameplay at the same time\n- Fix LAN connection failures\n- Fix the issue where Flex skins fail to adjust the screen layout on iPhone Duo",
+          "buildVersion": "9"
+        },
+        {
           "version": "2.0.2",
           "date": "2026-11-02",
           "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
@@ -2601,6 +2628,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "minOSVersion": "17.4",
+          "localizedDescription": "* Yet another loopback VPN migration\n* Proper Apple TV support\n* Misc fixes, including #507\n\n## What's Changed\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\n\n## New Contributors\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+          "buildVersion": "1"
+        },
         {
           "version": "3.3.0",
           "date": "2026-12-10",
@@ -4067,12 +4103,12 @@
       "category": "other",
       "versions": [
         {
-          "version": "12.51",
-          "date": "2026-12-10",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.51.+.NFB.v7.4.0.ipa",
-          "size": 295368323,
-          "localizedDescription": "• X updated to v12.51",
-          "buildVersion": "29",
+          "version": "12.52",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.52.+.NFB.v7.4.2.ipa",
+          "size": 297162978,
+          "localizedDescription": "• X updated to v12.52",
+          "buildVersion": "19",
           "minOSVersion": "15.4"
         }
       ],
@@ -4461,12 +4497,12 @@
       "category": "other",
       "versions": [
         {
-          "version": "9.2.1",
-          "date": "2026-12-07",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.2.1.+.NexaSC-b5.ipa",
-          "size": 166904495,
-          "localizedDescription": "• SoundCloud updated to v9.2.1",
-          "buildVersion": "1263136",
+          "version": "9.3.0",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.3.0.+.NexaSC-b5.ipa",
+          "size": 168471821,
+          "localizedDescription": "• SoundCloud updated to v9.3.0",
+          "buildVersion": "1263155",
           "minOSVersion": "18.5"
         },
         {
@@ -4780,6 +4816,15 @@
       "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/JP0Fncv.png",
       "category": "other",
       "versions": [
+        {
+          "version": "20000.1.0",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "size": 20507061,
+          "localizedDescription": "• PPSSPP updated to v2.0.1",
+          "buildVersion": "20000.1.0",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "20000.0.0",
           "date": "2026-12-09",
@@ -5196,6 +5241,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.11",
+          "buildVersion": "36",
+          "date": "2026-12-16",
+          "localizedDescription": "Erosion-CN 1.0.11 (build 36)",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.9",
           "buildVersion": "34",
           "date": "2026-12-12",
@@ -5264,6 +5318,15 @@
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.73",
+          "buildVersion": "139",
+          "date": "2026-12-16",
+          "localizedDescription": "WQ Files 0.9.73 (build 139)",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles.ipa",
+          "size": 4012249,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.63",
           "buildVersion": "135",
@@ -5387,6 +5450,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.25",
+          "buildVersion": "40",
+          "date": "2026-12-15",
+          "localizedDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
+          "size": 32118834,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.24",
           "buildVersion": "39",
@@ -5680,13 +5752,13 @@
       },
       "versions": [
         {
-          "version": "2026.49.0",
-          "buildVersion": "685723",
-          "date": "2026-12-08",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
-          "size": 149192595,
+          "version": "2026.50.0",
+          "buildVersion": "688210",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.50.0.+.RedditFilter.ipa",
+          "size": 150392824,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Reddit updated to v2026.49.0"
+          "localizedDescription": "• Reddit updated to v2026.50.0"
         }
       ]
     },
@@ -5837,6 +5909,15 @@
       },
       "versions": [
         {
+          "version": "1.5.31",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+          "size": 41666992,
+          "minOSVersion": "12.0",
+          "localizedDescription": "AniCh 1.5.31 (build 1)"
+        },
+        {
           "version": "1.5.29",
           "buildVersion": "1",
           "date": "2026-12-03",
@@ -5980,6 +6061,15 @@
         }
       },
       "versions": [
+        {
+          "version": "3.1.4",
+          "buildVersion": "2227",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.4]\n\n### 功能更新\n\n- 新增「搜索订阅」功能：可在搜索结果页右下角菜单中点击「订阅此搜索」，并在追更页的「搜索订阅」标签页中统一管理与检测更新，支持更新通知与云同步；也可在外观设置中通过「显示搜索订阅」开关随时隐藏或开启\n- 追更、搜索订阅、下载任务与搜索书签页新增列表内搜索功能，方便快速查找条目 by [wCSnDb](https://github.com/wCSnDb)\n- 下载任务页新增已完成记录保留、按漫画分组查看、排序与清理功能，并可在内容与网络设置中通过「保留下载历史」开关控制是否在下载完成后自动清理记录 by [wCSnDb](https://github.com/wCSnDb)\n- 阅读设置新增「图片解码模式」，提供「智能高清」「屏幕像素」「原图分辨率」三种选择；默认的「智能高清」会在放大图片时自动切换为原图分辨率，兼顾清晰度与内存占用\n- 阅读设置新增「条漫滑动」限速选项，支持开启「限制条漫滑动速度」并调节滑动惯性强度（仅本机生效）\n- 外观设置新增「使用旧版底部导航栏」开关，开启后可恢复原有的贴底导航栏样式\n- 漫画编辑（本地与已下载漫画）支持从系统相册选取图片、删除章节以及弹窗编辑标题 by [wCSnDb](https://github.com/wCSnDb)\n- 鸿蒙端新增后台持续下载支持（支持在实况窗显示下载进度），并适配平板设备\n- 安卓端首次开始下载时新增电池优化设置引导，减少后台下载被系统中断的概率；同时新增适配系统主题图标的桌面图标 by [wCSnDb](https://github.com/wCSnDb)\n- iOS 端在应用行为设置中新增「iOS 后台保活（实验性）」开关，用于尽量维持后台下载不被系统挂起\n- 关于页面新增 Matrix 交流群组入口（与 Telegram 群组消息互通）\n\n### 修复\n\n- 修复进出漫画详情页时封面转场动画闪烁、遮挡、列表滚动后位置错位、多层连续跳转返回异常及 iOS 侧滑返回显示异常的问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复书架多选操作栏在移动端被悬浮底部导航栏遮挡的问题\n- 修复桌面端搜索框文字位置与字距显示异常的问题\n- 修复鼠标悬停与透明色过渡动画中界面短暂发灰的问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 切换条漫/翻页阅读模式及单双页时保持当前阅读进度，并优化条漫列模式定位与放大切换原图时的画面衔接\n- 优化漫画编辑流程，操作即时保存并改善选图体验\n- 为 Windows、macOS、Linux 桌面端列表与弹窗添加鼠标滚轮平滑滚动，并改善无极滚轮的滚动流畅度 by [wCSnDb](https://github.com/wCSnDb)\n- 优化追更页在大量记录下的加载流畅度，减少打开和刷新时的界面卡顿\n\n### ui调整\n\n- 移动端底部导航栏升级为悬浮胶囊样式，优化跨页切换动画与墨水屏适配，并为底栏与桌面端侧栏添加图标动效及按压反馈 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.4.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/windows-installer-v3.1.4.exe) |\n| **macOS** | [Breeze-macOS-v3.1.4.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-macOS-v3.1.4.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.4.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/app-arm64-v8a-release-v3.1.4.apk) |\n| **iOS** | [Breeze-iOS-v3.1.4.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa) |\n| **Linux** | [breeze-v3.1.4.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/breeze-v3.1.4.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.4_amd64-v3.1.4.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/breeze_3.1.4_amd64-v3.1.4.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.4.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-ohos-arm64-v3.1.4.hap) |\n\n> 💡 **不知道该下载哪个文件？**"
+        },
         {
           "version": "3.1.3",
           "buildVersion": "2226",
@@ -6231,6 +6321,15 @@
         }
       },
       "versions": [
+        {
+          "version": "3.2.0",
+          "buildVersion": "30200",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+          "size": 20629713,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### 新增\n\n- Bangumi 加速拆成三项独立选线路：番剧条目（直连 / kazumi.fyi / agm.lat / chii.sarl）、时间表与榜单（直连 / kazumi.fyi）、搜索（直连 / agm.lat / chii.sarl），展开菜单显示各线路延迟。搜索、收藏榜与综合排名现在可以走公益镜像，默认 agm.lat；评论、开启 NSFW 后的搜索、受限条目与收藏同步仍直连官方\n- 强调色新增 11 种 iOS 系统配色（系统蓝、系统绿、系统靛蓝等）\n\n### 优化\n\n- 推荐页缓存跨线路兜底：换镜像或镜像拉不到时先用已有缓存顶上，不再整行消失；拉取失败时顶部横幅报错并可重新加载，提示更换镜像或检查网络\n- 加速菜单 60 秒内重复展开复用上次延迟结果，不再每次都发探测请求\n- 引导的欢迎与完成两屏重排为 iOS 原生欢迎页样式\n- 配色卡片三块改成实际在用的颜色：深色外观强调色、强调色淡底、浅色外观强调色\n\n### 修复\n\n- 修复菜单式按钮（如应用主题）切深浅色不实时变色、要退出重进才变\n- 修复深色模式下多处按钮白字盖浅色背景看不清\n- Bangumi 返回 403 时显示服务端给出的具体原因（如邮箱未验证），不再一律提示令牌被拒绝\n- 弹幕时钟硬对齐阈值随播放倍速缩放，倍速播放时弹幕不再频繁跳变对齐\n- 远程 m3u8 清单预取兼容 brotli / zstd 压缩，清单被压缩的站点也能正常起播\n- 规则站点的 Set-Cookie 正确回存，cookie 过期与删除按响应处理，登录态不再莫名丢失\n- 离线播放进度条的缓冲段直接画满\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>"
+        },
         {
           "version": "3.1.10",
           "buildVersion": "30110",
@@ -6667,6 +6766,15 @@
       },
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "107",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/nightly/OpenScreenSharing.ipa",
+          "size": 12169552,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Updated to v1.1.1."
+        },
+        {
           "version": "1.0.13",
           "buildVersion": "101",
           "date": "2026-12-12",
@@ -7010,6 +7118,15 @@
         }
       },
       "versions": [
+        {
+          "version": "1.3.7",
+          "buildVersion": "28",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## WQGuard v1.3.7 (Build 28)\n\n### Highlights / 更新摘要\n\n#### 1. Fix Preinstalled Official Apple `iTunes Store` & Stock App Registry False Positive (Issue #3)\nResolved a false positive reported in [Issue #3](https://github.com/Kianuni/WQGuard/issues/3) on unmodified HK iPhone 17 `pymobiledevice3 apps list` JSON exports where Apple's preinstalled removable **iTunes Store** (`com.apple.MobileStore`) was flagged as high risk, while further strengthening spoofing defenses against third-party `com.apple.*` impersonation:\n- **Canonical Removable Apple Stock Inventory Expansion**: Added `com.apple.MobileStore` (`\"iTunes Store\"`) and 14 additional official Apple iOS/iPadOS first-party apps from Apple's Deployment Guide (`com.apple.rsvp` + internal group prefix `group.rsvp.`, `com.apple.music.classical`, `com.apple.visionproapp`, `com.apple.musicapps.remote`, `com.apple.FinalCutApp`, `com.apple.FinalCutApp.companion`, `com.apple.mobilelogic`, `com.apple.AppStoreConnect`, `com.apple.Research`, `com.apple.classroom`, `com.apple.schoolwork.ClassKitApp`, `com.apple.business-essentials`, `com.apple.ios.configurator`, `com.apple.iCloudDriveApp`) to `InstalledAppRegistryScanner.canonicalRemovableAppleStockBundleIds` and `CSStore2Parser.builtInChineseNames`.\n- **Anti-Spoofing Hardening in `InstalledAppRegistryScanner.isAppleSystemOrFirstPartyApp`**:\n  - Moved third-party App Group, sideload-infrastructure, wallet/messenger impersonation, bare `*` keychain wildcard, and explicit non-Apple/wildcard `application-identifier` checks ahead of early Apple signer (`Apple iPhone OS Application Signing` / `Software Signing`) and non-`com.apple.` first-party checks.\n  - Required any unlisted explicit `Entitlements[\"com.apple.developer.team-identifier\"]` on staged canonical removable stock bundles to carry a matching dot-qualified `<TEAM>.com.apple.<BundleID>` identifier even when `no-sandbox` is absent — ensuring personal/enterprise/ad-hoc/TrollStore `com.apple.MobileStore` imitations continue to trigger `HIGH_RISK`.\n\n---\n\n### Verification & Checksums / 验证与校验\n\n- **XCTest Suite (`-strict-concurrency=complete`)**: **50 suites / 1,022 tests passed**, 0 failures, 0 skipped, **0 warnings in `Sources/WQGuardCore`**\n- **CLI Self-Audit**: `wqguard-cli --ipa WQGuard_v1.3.7.ipa --format json` → `\"riskTier\" : \"KNOWN_TOOL\"`, exit code `0`\n- **`WQGuard_v1.3.7.ipa`** (`2,790,172` bytes / `2.7M`)\n  - **SHA-256**: `6c06e737535171ab0ae7d6c5ff18bfd814bf01db9d28cf4c3e097c086a8a1e20`"
+        },
         {
           "version": "1.3.6",
           "buildVersion": "27",
@@ -12654,11 +12771,11 @@
       },
       "versions": [
         {
-          "version": "9.49.2",
-          "buildVersion": "9.49.2",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.49.2.ipa",
-          "size": 119623071,
+          "version": "9.50.2",
+          "buildVersion": "9.50.2",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.50.2.+.YTMACE.v0.1.4.ipa",
+          "size": 120265413,
           "minOSVersion": "17.0"
         },
         {
@@ -13253,6 +13370,15 @@
       },
       "versions": [
         {
+          "version": "1.3.2",
+          "buildVersion": "8",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+          "size": 4678509,
+          "minOSVersion": "16.0",
+          "localizedDescription": "- Bug fixes & improvements"
+        },
+        {
           "version": "1.3.1",
           "buildVersion": "7",
           "date": "2026-09-18",
@@ -13450,6 +13576,15 @@
       },
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "20",
+          "date": "2026-12-15",
+          "localizedDescription": "### What's new\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\n- **Security patch**: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\n- **Clipboard**: send text you copy on this device to Android's clipboard with one tap.\n- **Port forwarding**: reach a server running in Android from this device, or from other devices if you allow it, under Settings > Developer > Port forwarding. Up to 16 TCP or UDP forwards per profile; no Local Network permission is needed.\n- **Text to speech**: Android can now speak with this device's voices. Choose \"iOS voices\" in Android's text-to-speech settings (it is not chosen automatically); languages this device has no voice for fall back to Android's built-in engine (eSpeak NG).\n- **Apple Pencil**: on iPad, Apple Pencil works in Android as a stylus, with touch, hover, pressure, tilt, squeeze as the barrel button and double tap as the eraser.\n- **Spanish (Spain)**: Andarium is now also in Spanish.\n- **Screen readers**: Andarium follows the screen reader Android used last, not only TalkBack, and Settings switches it on and off.\n- **Text messages**: \"Send text message…\" accepts sender names that use the GSM 7-bit alphabet, up to 11 characters (some symbols, such as €, count as two).\n- **JIT** (builds with JIT only): Stats shows whether Android runs on JIT. If you turned JIT on and it is not ready, Andarium asks before it starts without JIT.\n- Fixes and improvements:\n  - Fixed apps and files added just before iOS closed Andarium sometimes being lost; Android now saves changes within about two seconds, and installs and imports wait for the save to finish\n  - Sound no longer restarts after a short stall\n  - With JIT: if StikDebug disconnects while JIT is being prepared, Andarium no longer gets stuck, and you can turn JIT on again from Home without relaunching",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "size": 1274099672,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2",
           "buildVersion": "19",
           "date": "2026-12-01",
@@ -13524,6 +13659,15 @@
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.2.5",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.1.8",
           "buildVersion": "1",
