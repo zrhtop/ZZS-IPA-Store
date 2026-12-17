@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.4",
+          "buildVersion": "16",
+          "date": "2026-12-17",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n- 新增的作弊菜单、键位调整、暂停面板、房主设置和配对操作改为单击。暂停面板里的重新开始和退出也会立即执行。\r\n- 原版菜单仍然点一次选中，再点同一项确认，包括选人物、选车、购买及单人和联机选图。\r\n- 保留单人结算逻辑、存档格式与房间协议。\r\n\r\n已知限制：联机移动时的命中判定仍可能不同步，当前一方结束即收房。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.4-b16/RoadRash-iOS-0.4.4-b16-unsigned.ipa",
+          "size": 332290803,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.3",
           "buildVersion": "15",
           "date": "2026-12-17",
