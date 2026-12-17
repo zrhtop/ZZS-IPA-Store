@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.3",
+          "buildVersion": "15",
+          "date": "2026-12-17",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n- 菜单点一次选中，再点同一项确认。覆盖游戏模式、选人、销售中心、全部 15 款车、购买、存读档、暂停和联机菜单。首次点购买不会扣款。\r\n- 普通模式与暂停中的作弊菜单改为分组选项，确认后原地更新，不再关闭重开。单人设置不影响房主规则。\r\n- 比赛操控和音量拖动仍即时响应。保留 Build 14 的单人结算与 AI 成绩逻辑。\r\n\r\n已知限制：移动中双方命中判定仍可能不同步；当前房间一方结束即收房，不比较双方用时。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.3-b15/RoadRash-iOS-0.4.3-b15-unsigned.ipa",
+          "size": 332290013,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.2",
           "buildVersion": "14",
           "date": "2026-12-16",
