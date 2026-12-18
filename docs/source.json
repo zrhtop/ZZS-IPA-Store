@@ -143,6 +143,15 @@
       },
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "33",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。\n\n- 修复《合金弹头 3》第二关拾取乌云后锁定武器失效的问题。开启锁定优先换回自选武器，关闭锁定可使用原版乌云。\n- 包含 1.0.6 的《7》菜单退出修复。\n\n联机规则已更新，请先结束旧对局，双方一起升级。《7》仍为单机。重签时请同时签署内嵌的 DeSmuME 框架。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.7-b33/ArcadeRoom-1.0.7-b33.ipa",
+          "size": 206868620,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "32",
           "date": "2026-12-18",
