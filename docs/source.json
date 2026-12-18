@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.9",
+          "buildVersion": "24",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS 15+ 未签名测试版，需要自行签名安装。\n\n- 修复联机时同一辆社会车辆在不同设备上车型、车道不一致的问题，保留原版车流规则。\n- 恢复多人联机出警，同步警车位置、追逐和撤离。\n- 请同房车手全部升级至 0.4.9。混用旧版时沿用旧版联机方式。\n\n已知限制：移动中的攻击命中仍可能不同步，八人公网长期稳定性有待真机验证。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.9-b24/RoadRash-iOS-0.4.9-b24-unsigned.ipa",
+          "size": 337898528,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.8",
           "buildVersion": "23",
           "date": "2026-12-18",
