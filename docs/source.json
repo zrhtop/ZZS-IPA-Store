@@ -143,6 +143,15 @@
       },
       "versions": [
         {
+          "version": "1.0.6",
+          "buildVersion": "32",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。\n\n- 修复《合金弹头 7》结束游戏返回选游戏界面时，旧按键布局可能引起的闪退。\n- 调整 NDS 内核退出流程，保留双屏布局和自选武器换关恢复。\n\n联机兼容 1.0.5。《7》仍为单机。重签时请同时签署内嵌的 DeSmuME 框架。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.6-b32/ArcadeRoom-1.0.6-b32.ipa",
+          "size": 206868390,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.5",
           "buildVersion": "31",
           "date": "2026-12-18",
@@ -275,6 +284,138 @@
           "localizedDescription": "修复首次启动时第 4、5、7 代资源清单遗漏导致的“内置资源校验失败”。如遇文件缺失或复制失败，现在会显示具体文件并可重试。\n\n内置 1、2、3、4、5、X、7，打开先选游戏。Neo Geo 六款可联机，Nintendo DS 版 7 仅单机。此版本供真机验收，尚未完成真机进关、辅助功能和跨网络双机验证。\n\niOS / iPadOS 17+，IPA 未签名，重签时需同时签署内嵌的 DesmumeCore.framework。",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.0-b9/ArcadeRoom-0.1.0-b9.ipa",
           "size": 206589122,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "挖金子",
+      "bundleIdentifier": "dev.zrhtop.GameHouseMobile",
+      "developerName": "zrhtop",
+      "subtitle": "原版移植 · 横屏",
+      "localizedDescription": "《挖金子2000》独立 iPhone / iPad 移植。采用原图片、关卡、规则与音频，保留640×480和800×600画布，默认横屏、画布外可调触控，无敌与无限生命独立且默认关闭。音频听感已获用户确认。最低iOS17，未签名，需要自行签名。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b4/AppIcon-1024.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "14",
+          "date": "2026-12-18",
+          "localizedDescription": "修复进入小地图或移动时，画面留白处可能残留主菜单的问题。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.4-b14/GameHouseMobile-1.0.4-b14-unsigned.ipa",
+          "size": 149398415,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.3",
+          "buildVersion": "13",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n本次将性能优化和手机操作改进合并交付：\r\n- 优化现代第七关大地图的批内像素写入，减少重复整图复制；保留原怪物、子弹、规则、AI、游戏速度与音乐音效。\r\n- 编辑键位时直接显示前台工具栏，可选键、调大小、保存、取消和重置；运行中的游戏先进入原暂停，退出编辑后可用原“继续”恢复。\r\n- 设置新增方向按键／四向摇杆切换；保留独立尺寸、拖动布局和原按键输入语义，默认仍为按键模式。\r\n- 保留横屏大画面、六个常驻游戏键及菜单入口；正式构建不显示调试功能。\r\n\r\n已完成本地相关测试、真实 iPhoneOS Release 编译及 IPA 文件核验；离线原关卡对照不是手机 FPS。新版第七关流畅度和操作体验仍需实际安装反馈。\r\n\r\nBundle ID：dev.zrhtop.GameHouseMobile\r\n最低 iOS：17.0；iPhone／iPad 横屏。未签名 IPA，由用户自行签名安装。\r\nIPA SHA256：e1433cb7ce386f5a32d02c5780cf7f86e1780a65c6a1fe6dcee2a780cc0d9c8b",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.3-b13/Digger-v1.0.3-b13-iPhone.ipa",
+          "size": 148859175,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "10",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》1.0.1 (10) 正式界面整理。\r\n\r\n移除移植端本地性能诊断等调试入口；取消两条常驻底栏，原版 F5／Tab／亮度快捷键默认直接显示。无敌、无限生命和按键布局编辑收进一个外置“辅助”按钮弹窗，编辑工具也不再挤压游戏画布。两项辅助独立，进入新会话默认关闭。\r\n\r\n极窄或软键盘状态保留紧凑输入，部分快捷键仍可从辅助弹窗操作。原版 Tab 帧率功能保留；没有改动已验收的玩法、AI、速度、音频、原素材或图标。\r\n\r\n沿用 dev.zrhtop.GameHouseMobile 原条目，署名 zrhtop。iPhone／iPad 横屏、iOS 17+；未签名 IPA，需自行签名安装。源码与 Windows 原件保持私有。\r\n\r\n大小：148782764 字节\r\nSHA256：b56563eb760dfa0f455c8476f535ceed8948f5f546af3fa7406efab23a44767c",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.1-b10/Digger-v1.0.1-b10-iPhone.ipa",
+          "size": 148782764,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.2",
+          "buildVersion": "11",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》1.0.2 (11) · 六键常驻与更大画面。\r\n\r\n正常游戏只保留上下左右、Space、Pause，另一个外置菜单入口。Ctrl、Esc、Enter、文字工具、系统键盘、F5、Tab和亮度等收进菜单；不再为隐藏按键预留大块区域，原640×480／800×600画面保持比例、不裁切。\r\n\r\n保留当前按钮大小及每键44…88点调整、拖动、保存／取消逻辑。旧位置与新画面冲突时只修编辑草稿，保存前不覆盖原数据。极小或键盘压缩窗口采用同尺寸菜单备用，收起键盘恢复正常游戏键，不偷偷缩小按钮。\r\n\r\n沿用原App条目、Bundle ID dev.zrhtop.GameHouseMobile、署名zrhtop及已采用图标。玩法、AI、速度和音乐音效未改；无敌／无限生命独立且新会话默认关闭，正式版无开发诊断入口。\r\n\r\niPhone／iPad 横屏，iOS 17+。IPA未签名，需自行签名安装；本版新界面体验待真机确认。源码与Windows原件保持私有。\r\n\r\n大小：148806692 字节\r\nSHA256：b7edf61c882310f9904372f20d0b9a6c29c56406c2c414fcfd1de614b456f2bd",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.2-b11/Digger-v1.0.2-b11-iPhone.ipa",
+          "size": 148806692,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "9",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》1.0.0 (9) 正式版。基于已由用户真机验收的游戏代码生成；此次仅更新版本标识，不再调整玩法、AI、节奏、触控、素材或音频。\r\n\r\n保留原版现代／经典玩法、640×480 与 800×600、原 UI 及音乐音效。iPhone／iPad 横屏；可调触控，无敌与无限生命默认关闭。钱袋落入单条矿道时会按原版自动打开下一格。\r\n\r\n沿用 dev.zrhtop.GameHouseMobile 原条目及已采用图标，源码保持私有。iOS 17+；IPA 未签名，需自行签名安装。\r\n\r\n大小：148774067 字节\r\nSHA256：be35e6697788898ded6e64b2608958f3705491c24b1d9b2cb61381989e5fd4a6",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.0-b9/Digger-v1.0.0-b9-iPhone.ipa",
+          "size": 148774067,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "8",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》0.1.0 (8) 钱袋开格修复。沿用 dev.zrhtop.GameHouseMobile 原条目；iOS 17+，iPhone/iPad 横屏，未签名，需自行签名安装。\r\n\r\n修正钱袋下落跨过单条矿道时检查了错误行的问题，恢复原版自动打开下一格通道，让金币堆落在正确的矿道内。没有通过盖黑土或改图掩盖问题，也不改变下落速度、原落地位置、金币透明规则。\r\n\r\n保留 b7 的原生显示链路、实时输入和布局修复；其他 AI、游戏速度、音乐音效、原素材与已批准图标不变。\r\n\r\n先实际复现旧版失败，再验证修复；12项重点 Swift、6项重点 Python，以及现代/经典、640/800、相机偏移、金币帧的实际状态与原图像素回归通过。完整 Core 1143项（1跳过）、Python 1152项（6跳过）均零失败，真实 Release arm64 iPhoneOS 编译、最终 IPA/资源逐字节核验及额外副本恢复通过；定向项与完整集重叠，不相加。这些不代替手机验收，Mac 未启动游戏/AV/模拟器或播放录音。\r\n\r\n请重点确认：钱袋落到下方只有单条矿道时，会正确多开一格，金币堆不再嵌在土里。\r\n\r\n大小：148774062 字节\r\nSHA256：3c0d81676478dd8f8d6da130d721aad173a1ed61a652333cbda894f9a3946204",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b8/Digger-v0.1.0-b8-iPhone.ipa",
+          "size": 148774062,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "7",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》0.1.0 (7)，沿用原条目 dev.zrhtop.GameHouseMobile。最低 iOS 17，横屏，支持 iPhone/iPad；未签名，需自行签名安装。\r\n\r\n### 本轮调整\r\n- 原生 Swift 画面在主线程直接逐条送 UIKit，不再依赖每帧 SwiftUI 状态刷新；保留原死亡/复活绘制顺序，条件允许时尝试同步 CPU 提交（不等于屏幕显示确认）。\r\n- 原查询点使用独立实时输入状态，完善松手、取消、后台和硬件按键隔离；不改原 AI、游戏速度、规则或已确认的音乐音效。\r\n- 保留逐按钮大小/布局保存取消修复与推荐十字布局。旧自定义不会被自动覆盖：逐按钮编辑→选键菜单→使用推荐十字布局，保存后才生效。\r\n- 默认关闭的本地诊断增加准入、实际图像应用和绘制身份统计，便于继续定位；不是屏幕 FPS/GPU 计时，不录音、不存画面、不自动上传。\r\n\r\nCore 1131 项（1130 通过、1 可选性能项跳过）、Python 1146 项（1140 通过、6 明确跳过），零失败；真实 Release arm64 iPhoneOS 编译、最终 IPA/资源逐字节及额外副本恢复验证通过。Mac 未启动游戏/AV/模拟器或播放录音；这些不是手机验收。\r\n\r\n请重点比较开局、死亡复活、持续移动及经典模式追踪，并检查按钮加减、保存后重启。辅助默认关闭，建议先在无敌/无限生命均关闭时比较。若仍卡顿，可按原入口开始并停止本地诊断，再复制报告反馈。原 640×480/800×600 画布、批准图标及已确认音频保留；当前仅《挖金子》，其余八款待本款验收后独立 App 推进。\r\n\r\n大小：148774121 字节\r\nSHA256：3041ea6dc346fa809cce390031b15c92c0f0f30535d60cab43b2657d380c92d6",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b7/Digger-v0.1.0-b7-iPhone.ipa",
+          "size": 148774121,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "6",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n同一条目 dev.zrhtop.GameHouseMobile，0.1.0 (6)，最低iOS17，未签名，由用户自行签名和真机验收。当前仅《挖金子》。\r\n\r\n### 推荐布局\r\n旧自定义仍保留，不自动覆盖。进入“手机操作与辅助选项→逐按钮编辑→左侧选键菜单→使用推荐十字布局（保存后替换两方向）”，保存后采用左十字、右动作键；只改草稿，取消恢复原布局/大小/快捷键状态，重置仍仅本方向。继承b5尺寸回跳与连续加减保存修复。\r\n\r\n### 本地性能诊断（默认关闭）\r\n选项→本地性能诊断→开始记录并返回游戏。玩到开局、死亡/复活或持续卡顿后，再打开选项→停止性能记录并查看报告→复制报告反馈。\r\n\r\n只在内存保存有界metadata，不录音、不存画面、不自动上传。记录真实发布到主线程入口、UIImage/draw、原整批updateCount/wall及已接owner异步/MIDI ACK耗时。停止先取快照再关诊断；真实清理后自动关闭，新会话默认关闭，无周期UI采样任务。\r\n\r\n注意：不是屏幕FPS/GPU计时；整批wall含原等待，不是CPU时间；pending不含开启前积压且容量溢出非精确；并非全部PCM逐voice等待。诊断本身有开销。未根据猜测丢帧/删tick/改速度、AI、规则、输入FIFO或已确认的音频字节。持续卡顿与追人犹豫仍待证据，不声称本次已解决。\r\n\r\n完整Core1028（1027通过、1项可选性能测试跳过）、Python1114（1108通过、6项外部/历史条件跳过），零失败；真实Release arm64 iPhoneOS编译、170 Swift/433工程对象、680文件IPA与资源校验，以及额外副本恢复验证通过。Mac未启动游戏/AV/模拟器，未播放录音；源码测试/编译不是手机验收。原640×480/800×600画布和批准图标/音乐音效保留，源码、Windows原件和交接包保持私有。\r\n\r\n大小：148703290 字节\r\nSHA256：1dd82c1dc7bcc85a8f667269c0cea37a77bc11fc53435d98067cac3f7468e9f5",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b6/Digger-v0.1.0-b6-iPhone.ipa",
+          "size": 148703290,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "5",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n同一条目 dev.zrhtop.GameHouseMobile，0.1.0 (5)，最低iOS17。未签名，由用户自行签名；当前仅《挖金子》。\r\n\r\n### 本轮：按钮大小与布局\r\n- 修正编辑中点击+后被旧布局刷新覆盖的源码分支；连续+/-使用实际当前大小，保存等待最新候选确认后写入，取消/重置/旋转/离开不会接受过期回调。\r\n- 新默认横屏布局为左真十字、右动作键，尺寸44…88点可逐键调整；640×480/800×600原画布等比保留，按钮在画布外，非文字时不显示重复光标左右键。\r\n- 已有自定义布局保持兼容、不自动覆盖；旧自定义尚无一键切换新推荐布局入口，后续补齐，不需要卸载或删除数据。\r\n- 沿用已批准的原素材图标；原音乐音效字节、规则/AI/输入FIFO/时钟均未改。用户已确认音频Windows听感还原，卡顿与经典追人犹豫仍在排查，不声称本次已解决。\r\n\r\n### 实际验证与待验收\r\n完整Core974项（973通过、1项可选性能测试跳过）、Python1103项（1097通过、6项外部/历史条件跳过），零失败。真实Release arm64 iPhoneOS编译与680文件IPA校验通过；额外副本恢复验证保留。Mac未启动游戏/AV/模拟器、未播放或录音。\r\n\r\n请在手机检查：快速连续调整大小→保存→重启仍保留；取消不改变旧布局、重置可用；移动+动作多指组合、横屏安全区与舒适度。上述源码/受控测试与编译不等于UIKit点击或真机验收。\r\n\r\n大小：148628467 字节\r\nSHA256：dabfb1f59129674f06c3856becffdef5edd29ef26cfc85e7b0ade4af25f6b933",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b5/Digger-v0.1.0-b5-iPhone.ipa",
+          "size": 148628467,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "4",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n同一 Bundle ID dev.zrhtop.GameHouseMobile，0.1.0 (4)，最低 iOS 17.0；未签名，由用户自行签名。当前条目改为独立《挖金子》，其余游戏以后分别提供独立 App。\r\n\r\n本轮根据 iPhone 16 Pro Max / iOS 27.0.1 的反馈：\r\n- 默认横屏，直接进入原游戏；不再先开游戏屋/素材浏览器。加入取材于原角色与金币袋的新图标，不改游戏内画面。\r\n- 默认只保留一套游戏方向键；文字光标键按输入场景显示。横屏优先两侧布局，大小可调，新安装默认56点，旧保存布局保留。\r\n- 优化真实640/800呈现的逐像素数组改写，并缓存同一实帧的图片/几何，避免无关UI元数据反复重建；不改规则、GameSpeed、原绘制次数或RNG。受控三轮288帧的像素、完整状态与RNG摘要一致；Mac present段由2.08–3.65ms降至0.09–0.29ms，不等于iPhone实测帧率。\r\n- 音乐/音效沿用已由用户确认听感还原Windows的原字节，不盲改音频格式或音色。无敌与无限生命独立、默认关闭。\r\n\r\n实际本地：Core959项（958通过、1项性能测试需显式启用而跳过；另有Release性能专项），Python1097项（1091通过、6项外部/历史条件跳过），零失败；真实arm64 iPhoneOS编译与680文件IPA校验通过。Mac未启动游戏/AV/模拟器，未播放或录音。\r\n\r\n仍请真机复测：开局、死亡/复活、持续游玩的卡顿与键位舒适度。怪物抓人前犹豫仍在核查，未擅改原AI或难度；能抓人/作弊恢复的Core回归不代表完整追踪等价。源码/Windows原件继续私有。\r\n\r\n大小：148583995 字节\r\nSHA256：aebd773972685ff6940a3e55b6fa5deceac3a85af9c15b6d56d7c71e3307991d",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b4/Digger-v0.1.0-b4-iPhone.ipa",
+          "size": 148583995,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "3",
+          "date": "2026-11-01",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n应用版本：dev.zrhtop.GameHouseMobile，0.1.0 (3)，最低 iOS 17.0。未签名 IPA，由用户自行签名和真机验收。当前只推进《挖金子》；其他八款尚未完成，不能把素材检查入口当作移植完成。\r\n\r\n### 本轮接线\r\n- 接入真实原生 Session、原关卡/规则/AI、原菜单与原图片/字体/动画模块；保留原 640×480 和 800×600 画布，不重画或近似改写玩法。\r\n- 画布外按钮可逐键拖动、独立调整 44–88 点大小；横竖方向布局、保存/取消/重置及重启恢复源码已接。无敌与无限生命独立、默认关闭，不随布局保存。\r\n- 使用收到的 Windows 微软音源离线 WAV 和原音效，不用 iOS 默认 MIDI/通用 SoundFont 替代，不包含 gm.dls 或系统 DLL。WinMM/wdmaud 整波形、硬件电平和自然时序抖动完全一致仍未证明。\r\n- 音乐设备中断/配置变化使用同 ticket、已知精确位置和回调代隔离；这是源码及纯/fake 测试通过，不是硬件恢复验收。\r\n\r\n### 实际本地验证\r\n- 完整 Core：914 项通过。完整 Python：1087 项，其中 1081 通过、6 项因历史/外部参考条件明确跳过，零失败。\r\n- 原 C JPEG 桥专项 7 项通过，实际验证 9 张原 JPEG 和两种预览尺寸。真实 iPhoneOS arm64 编译、628 项安全原资源、43 个音乐文件及 IPA 字节/CRC 校验通过。\r\n- Mac 全程静音，未启动游戏、模拟器或 AV 音频输出；没有真机安装/视听结果。\r\n\r\n### 首轮请验收\r\n原菜单→新游戏/接关→移动/射击→暂停/死亡/换关→返回/退出；640/800、逐键布局重启、声音和切后台/来电恢复。部分原窗口回调、键盘/字符集、16 位显示等价仍有待验证边界。请反馈具体路径、设备/iOS 和异常画面；签名不需要把证书或密码发来。\r\n\r\n完整 UI、声音和整局尚未真机验收，不称整款完成或 100%。源码、Windows 原件和交接包继续私有。\r\n\r\n大小：143443989 字节\r\nSHA256：fe2ccffdb89c5094504ca42deca880a1b937f62e64143d2c0f64de9224bfc57a",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b3/CreativeGameHouse-v0.1.0-b3-iPhone.ipa",
+          "size": 143443989,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "2",
+          "date": "2026-10-29",
+          "localizedDescription": "开发者：zrhtop\r\n\r\n应用版本：dev.zrhtop.GameHouseMobile，0.1.0 (2)，最低 iOS 17.0。未签名 IPA，由用户自行签名并真机验证。\r\n\r\n本轮：恢复原接关输入面板、原字体/光标和密码编解码；原 PCM 音频读取/准备/起停移到后台串行队列，避免加载阻塞界面。保留全部原图片、音乐和音效字节，不改游戏内 UI，不使用替代 MIDI 音源。\r\n\r\n81 项 Python 测试、35 项 Swift 测试及 iPhoneOS arm64 编译通过；626 项原资源逐一校验。源码提交 caa7a308716c6b82b9881e77ec670b0fe580f357。\r\n\r\n重要：此版本用于检查原素材和引擎恢复，并非完整可玩移植。合法密码目前仅解码并显示原 checkpoint，尚未接通完整世界启动；怪物、射击、完整游戏循环及 MIDI 微软音源仍在恢复。iPhone 安装、触控、声音和帧率待用户实测；未运行模拟器。\r\n\r\n大小：37,247,107 字节\r\nSHA256：f595922217ddc83052dbddc65463eb0f4d5dca72ffea1af55a36ff99c8fcce5f",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b2/CreativeGameHouse-v0.1.0-b2-iPhone.ipa",
+          "size": 37247107,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-10-29",
+          "localizedDescription": "创想游戏屋 iPhone / iPad 原素材与关卡检查，由 zrhtop 开发维护。\r\n\r\n- Phase 1：查看九款游戏原素材、挖金子 38 个原关卡及原精灵图；不是可玩复刻版。\r\n- 保留原图片、音乐、音效文件；本次逐项校验 626 项安全原资源 SHA256。MIDI 音色、循环与全部历史音效解码仍待恢复。\r\n- 真实 iPhoneOS / arm64 编译，最低 iOS 17.0；版本 0.1.0，build 1。\r\n- 未签名 IPA，需要用户自行签名安装；真机安装和运行尚未验证。\r\n\r\nIPA：37,074,341 字节\r\nSHA256：11c62ec6f2cb4a8d9ecad0d6106db4919a9aa0936a58e52b7e427a5c5db6234c\r\n\r\n原素材保留原有版权与授权说明。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b1/CreativeGameHouse-iPhone.ipa",
+          "size": 37074341,
           "minOSVersion": "17.0"
         }
       ]
@@ -442,75 +583,6 @@
       ]
     },
     {
-      "name": "十四方阵",
-      "bundleIdentifier": "dev.zrhtop.Fourteen2000",
-      "developerName": "ZZS",
-      "subtitle": "在 ZZS IPA Store 发布",
-      "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
-      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-app-icon.png",
-      "category": "utilities",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "buildVersion": "6",
-          "date": "2026-12-16",
-          "localizedDescription": "1.0.0 正式版。沿用已验收版本的经典菜单、玩法和音乐。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v1.0.0-b6/Fourteen2000-1.0.0-b6-unsigned.ipa",
-          "size": 297125095,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.4",
-          "buildVersion": "5",
-          "date": "2026-12-16",
-          "localizedDescription": "菜单栏和下拉面板改用与五子棋一致的经典 Windows 样式，保留原快捷键、命令提示和滑动选择。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.4-b5/Fourteen2000-0.1.4-b5-unsigned.ipa",
-          "size": 297125092,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.3",
-          "buildVersion": "4",
-          "date": "2026-12-16",
-          "localizedDescription": "菜单按下即可展开，手指滑到命令上松开即可选中。保留点开再点选，滑过时显示命令提示。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.3-b4/Fourteen2000-0.1.3-b4-unsigned.ipa",
-          "size": 297107761,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.2",
-          "buildVersion": "3",
-          "date": "2026-12-15",
-          "localizedDescription": "玩家管理、清除成绩和排行榜等提示改为经典 Windows 风格；只剩一名玩家时仅提示，删除其他玩家及清除数据需明确确认。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.2-b3/Fourteen2000-0.1.2-b3-unsigned.ipa",
-          "size": 297103176,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.1",
-          "buildVersion": "2",
-          "date": "2026-12-12",
-          "localizedDescription": "切回游戏后保留牌局和胜利动画的剩余时间，不补算后台时长。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.1-b2/Fourteen2000-0.1.1-b2-unsigned.ipa",
-          "size": 297080786,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-12",
-          "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-0.1.0-b1-unsigned.ipa",
-          "size": 297075454,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
       "name": "棋牌大师",
       "bundleIdentifier": "dev.zrhtop.ChessMaster2000",
       "developerName": "ZZS",
@@ -523,6 +595,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "20",
+          "date": "2026-12-18",
+          "localizedDescription": "修复中国象棋拖到棋盘外松手后无法继续拿子的问题。国际象棋打开菜单时暂缓电脑落子，方便切回双人对弈。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v1.0.1-b20/ChessMaster2000-1.0.1-b20-unsigned.ipa",
+          "size": 149366741,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "19",
@@ -674,6 +755,75 @@
           "localizedDescription": "《棋牌大师》五款合一的首个真机验证版本。在选棋页进入国际象棋、中国象棋、围棋、五子棋或桥牌，退出后可返回选棋页。需要 iOS 17 或更新版本；IPA 未签名，请自行签名安装。",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.ChessMaster2000-v0.1.0-b1/ChessMaster2000-0.1.0-b1-unsigned.ipa",
           "size": 147180369,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "十四方阵",
+      "bundleIdentifier": "dev.zrhtop.Fourteen2000",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-app-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "6",
+          "date": "2026-12-16",
+          "localizedDescription": "1.0.0 正式版。沿用已验收版本的经典菜单、玩法和音乐。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v1.0.0-b6/Fourteen2000-1.0.0-b6-unsigned.ipa",
+          "size": 297125095,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-16",
+          "localizedDescription": "菜单栏和下拉面板改用与五子棋一致的经典 Windows 样式，保留原快捷键、命令提示和滑动选择。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.4-b5/Fourteen2000-0.1.4-b5-unsigned.ipa",
+          "size": 297125092,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-16",
+          "localizedDescription": "菜单按下即可展开，手指滑到命令上松开即可选中。保留点开再点选，滑过时显示命令提示。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.3-b4/Fourteen2000-0.1.3-b4-unsigned.ipa",
+          "size": 297107761,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-15",
+          "localizedDescription": "玩家管理、清除成绩和排行榜等提示改为经典 Windows 风格；只剩一名玩家时仅提示，删除其他玩家及清除数据需明确确认。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.2-b3/Fourteen2000-0.1.2-b3-unsigned.ipa",
+          "size": 297103176,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-12",
+          "localizedDescription": "切回游戏后保留牌局和胜利动画的剩余时间，不补算后台时长。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.1-b2/Fourteen2000-0.1.1-b2-unsigned.ipa",
+          "size": 297080786,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-12",
+          "localizedDescription": "在牌桌上配对消牌，可更换桌布、保存牌局并查看成绩和帮助。内含 50 张桌布、22 首音乐和 11 个音效。原作版权 © 2000 北京创想天地计算机技术有限公司。适用于 iOS 17 或更新版本的 iPhone 和 iPad，IPA 未签名。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.Fourteen2000-v0.1.0-b1/Fourteen2000-0.1.0-b1-unsigned.ipa",
+          "size": 297075454,
           "minOSVersion": "17.0"
         }
       ]
@@ -848,129 +998,6 @@
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.wardwords-v1.0-b1/WardWords-1.0.ipa",
           "size": 239979,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "挖金子",
-      "bundleIdentifier": "dev.zrhtop.GameHouseMobile",
-      "developerName": "zrhtop",
-      "subtitle": "原版移植 · 横屏",
-      "localizedDescription": "《挖金子2000》独立 iPhone / iPad 移植。采用原图片、关卡、规则与音频，保留640×480和800×600画布，默认横屏、画布外可调触控，无敌与无限生命独立且默认关闭。音频听感已获用户确认。最低iOS17，未签名，需要自行签名。",
-      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b4/AppIcon-1024.png",
-      "category": "utilities",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "versions": [
-        {
-          "version": "1.0.3",
-          "buildVersion": "13",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n本次将性能优化和手机操作改进合并交付：\r\n- 优化现代第七关大地图的批内像素写入，减少重复整图复制；保留原怪物、子弹、规则、AI、游戏速度与音乐音效。\r\n- 编辑键位时直接显示前台工具栏，可选键、调大小、保存、取消和重置；运行中的游戏先进入原暂停，退出编辑后可用原“继续”恢复。\r\n- 设置新增方向按键／四向摇杆切换；保留独立尺寸、拖动布局和原按键输入语义，默认仍为按键模式。\r\n- 保留横屏大画面、六个常驻游戏键及菜单入口；正式构建不显示调试功能。\r\n\r\n已完成本地相关测试、真实 iPhoneOS Release 编译及 IPA 文件核验；离线原关卡对照不是手机 FPS。新版第七关流畅度和操作体验仍需实际安装反馈。\r\n\r\nBundle ID：dev.zrhtop.GameHouseMobile\r\n最低 iOS：17.0；iPhone／iPad 横屏。未签名 IPA，由用户自行签名安装。\r\nIPA SHA256：e1433cb7ce386f5a32d02c5780cf7f86e1780a65c6a1fe6dcee2a780cc0d9c8b",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.3-b13/Digger-v1.0.3-b13-iPhone.ipa",
-          "size": 148859175,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.1",
-          "buildVersion": "10",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》1.0.1 (10) 正式界面整理。\r\n\r\n移除移植端本地性能诊断等调试入口；取消两条常驻底栏，原版 F5／Tab／亮度快捷键默认直接显示。无敌、无限生命和按键布局编辑收进一个外置“辅助”按钮弹窗，编辑工具也不再挤压游戏画布。两项辅助独立，进入新会话默认关闭。\r\n\r\n极窄或软键盘状态保留紧凑输入，部分快捷键仍可从辅助弹窗操作。原版 Tab 帧率功能保留；没有改动已验收的玩法、AI、速度、音频、原素材或图标。\r\n\r\n沿用 dev.zrhtop.GameHouseMobile 原条目，署名 zrhtop。iPhone／iPad 横屏、iOS 17+；未签名 IPA，需自行签名安装。源码与 Windows 原件保持私有。\r\n\r\n大小：148782764 字节\r\nSHA256：b56563eb760dfa0f455c8476f535ceed8948f5f546af3fa7406efab23a44767c",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.1-b10/Digger-v1.0.1-b10-iPhone.ipa",
-          "size": 148782764,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.2",
-          "buildVersion": "11",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》1.0.2 (11) · 六键常驻与更大画面。\r\n\r\n正常游戏只保留上下左右、Space、Pause，另一个外置菜单入口。Ctrl、Esc、Enter、文字工具、系统键盘、F5、Tab和亮度等收进菜单；不再为隐藏按键预留大块区域，原640×480／800×600画面保持比例、不裁切。\r\n\r\n保留当前按钮大小及每键44…88点调整、拖动、保存／取消逻辑。旧位置与新画面冲突时只修编辑草稿，保存前不覆盖原数据。极小或键盘压缩窗口采用同尺寸菜单备用，收起键盘恢复正常游戏键，不偷偷缩小按钮。\r\n\r\n沿用原App条目、Bundle ID dev.zrhtop.GameHouseMobile、署名zrhtop及已采用图标。玩法、AI、速度和音乐音效未改；无敌／无限生命独立且新会话默认关闭，正式版无开发诊断入口。\r\n\r\niPhone／iPad 横屏，iOS 17+。IPA未签名，需自行签名安装；本版新界面体验待真机确认。源码与Windows原件保持私有。\r\n\r\n大小：148806692 字节\r\nSHA256：b7edf61c882310f9904372f20d0b9a6c29c56406c2c414fcfd1de614b456f2bd",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.2-b11/Digger-v1.0.2-b11-iPhone.ipa",
-          "size": 148806692,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "9",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》1.0.0 (9) 正式版。基于已由用户真机验收的游戏代码生成；此次仅更新版本标识，不再调整玩法、AI、节奏、触控、素材或音频。\r\n\r\n保留原版现代／经典玩法、640×480 与 800×600、原 UI 及音乐音效。iPhone／iPad 横屏；可调触控，无敌与无限生命默认关闭。钱袋落入单条矿道时会按原版自动打开下一格。\r\n\r\n沿用 dev.zrhtop.GameHouseMobile 原条目及已采用图标，源码保持私有。iOS 17+；IPA 未签名，需自行签名安装。\r\n\r\n大小：148774067 字节\r\nSHA256：be35e6697788898ded6e64b2608958f3705491c24b1d9b2cb61381989e5fd4a6",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v1.0.0-b9/Digger-v1.0.0-b9-iPhone.ipa",
-          "size": 148774067,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "8",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》0.1.0 (8) 钱袋开格修复。沿用 dev.zrhtop.GameHouseMobile 原条目；iOS 17+，iPhone/iPad 横屏，未签名，需自行签名安装。\r\n\r\n修正钱袋下落跨过单条矿道时检查了错误行的问题，恢复原版自动打开下一格通道，让金币堆落在正确的矿道内。没有通过盖黑土或改图掩盖问题，也不改变下落速度、原落地位置、金币透明规则。\r\n\r\n保留 b7 的原生显示链路、实时输入和布局修复；其他 AI、游戏速度、音乐音效、原素材与已批准图标不变。\r\n\r\n先实际复现旧版失败，再验证修复；12项重点 Swift、6项重点 Python，以及现代/经典、640/800、相机偏移、金币帧的实际状态与原图像素回归通过。完整 Core 1143项（1跳过）、Python 1152项（6跳过）均零失败，真实 Release arm64 iPhoneOS 编译、最终 IPA/资源逐字节核验及额外副本恢复通过；定向项与完整集重叠，不相加。这些不代替手机验收，Mac 未启动游戏/AV/模拟器或播放录音。\r\n\r\n请重点确认：钱袋落到下方只有单条矿道时，会正确多开一格，金币堆不再嵌在土里。\r\n\r\n大小：148774062 字节\r\nSHA256：3c0d81676478dd8f8d6da130d721aad173a1ed61a652333cbda894f9a3946204",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b8/Digger-v0.1.0-b8-iPhone.ipa",
-          "size": 148774062,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "7",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n《挖金子》0.1.0 (7)，沿用原条目 dev.zrhtop.GameHouseMobile。最低 iOS 17，横屏，支持 iPhone/iPad；未签名，需自行签名安装。\r\n\r\n### 本轮调整\r\n- 原生 Swift 画面在主线程直接逐条送 UIKit，不再依赖每帧 SwiftUI 状态刷新；保留原死亡/复活绘制顺序，条件允许时尝试同步 CPU 提交（不等于屏幕显示确认）。\r\n- 原查询点使用独立实时输入状态，完善松手、取消、后台和硬件按键隔离；不改原 AI、游戏速度、规则或已确认的音乐音效。\r\n- 保留逐按钮大小/布局保存取消修复与推荐十字布局。旧自定义不会被自动覆盖：逐按钮编辑→选键菜单→使用推荐十字布局，保存后才生效。\r\n- 默认关闭的本地诊断增加准入、实际图像应用和绘制身份统计，便于继续定位；不是屏幕 FPS/GPU 计时，不录音、不存画面、不自动上传。\r\n\r\nCore 1131 项（1130 通过、1 可选性能项跳过）、Python 1146 项（1140 通过、6 明确跳过），零失败；真实 Release arm64 iPhoneOS 编译、最终 IPA/资源逐字节及额外副本恢复验证通过。Mac 未启动游戏/AV/模拟器或播放录音；这些不是手机验收。\r\n\r\n请重点比较开局、死亡复活、持续移动及经典模式追踪，并检查按钮加减、保存后重启。辅助默认关闭，建议先在无敌/无限生命均关闭时比较。若仍卡顿，可按原入口开始并停止本地诊断，再复制报告反馈。原 640×480/800×600 画布、批准图标及已确认音频保留；当前仅《挖金子》，其余八款待本款验收后独立 App 推进。\r\n\r\n大小：148774121 字节\r\nSHA256：3041ea6dc346fa809cce390031b15c92c0f0f30535d60cab43b2657d380c92d6",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b7/Digger-v0.1.0-b7-iPhone.ipa",
-          "size": 148774121,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "6",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n同一条目 dev.zrhtop.GameHouseMobile，0.1.0 (6)，最低iOS17，未签名，由用户自行签名和真机验收。当前仅《挖金子》。\r\n\r\n### 推荐布局\r\n旧自定义仍保留，不自动覆盖。进入“手机操作与辅助选项→逐按钮编辑→左侧选键菜单→使用推荐十字布局（保存后替换两方向）”，保存后采用左十字、右动作键；只改草稿，取消恢复原布局/大小/快捷键状态，重置仍仅本方向。继承b5尺寸回跳与连续加减保存修复。\r\n\r\n### 本地性能诊断（默认关闭）\r\n选项→本地性能诊断→开始记录并返回游戏。玩到开局、死亡/复活或持续卡顿后，再打开选项→停止性能记录并查看报告→复制报告反馈。\r\n\r\n只在内存保存有界metadata，不录音、不存画面、不自动上传。记录真实发布到主线程入口、UIImage/draw、原整批updateCount/wall及已接owner异步/MIDI ACK耗时。停止先取快照再关诊断；真实清理后自动关闭，新会话默认关闭，无周期UI采样任务。\r\n\r\n注意：不是屏幕FPS/GPU计时；整批wall含原等待，不是CPU时间；pending不含开启前积压且容量溢出非精确；并非全部PCM逐voice等待。诊断本身有开销。未根据猜测丢帧/删tick/改速度、AI、规则、输入FIFO或已确认的音频字节。持续卡顿与追人犹豫仍待证据，不声称本次已解决。\r\n\r\n完整Core1028（1027通过、1项可选性能测试跳过）、Python1114（1108通过、6项外部/历史条件跳过），零失败；真实Release arm64 iPhoneOS编译、170 Swift/433工程对象、680文件IPA与资源校验，以及额外副本恢复验证通过。Mac未启动游戏/AV/模拟器，未播放录音；源码测试/编译不是手机验收。原640×480/800×600画布和批准图标/音乐音效保留，源码、Windows原件和交接包保持私有。\r\n\r\n大小：148703290 字节\r\nSHA256：1dd82c1dc7bcc85a8f667269c0cea37a77bc11fc53435d98067cac3f7468e9f5",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b6/Digger-v0.1.0-b6-iPhone.ipa",
-          "size": 148703290,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "5",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n同一条目 dev.zrhtop.GameHouseMobile，0.1.0 (5)，最低iOS17。未签名，由用户自行签名；当前仅《挖金子》。\r\n\r\n### 本轮：按钮大小与布局\r\n- 修正编辑中点击+后被旧布局刷新覆盖的源码分支；连续+/-使用实际当前大小，保存等待最新候选确认后写入，取消/重置/旋转/离开不会接受过期回调。\r\n- 新默认横屏布局为左真十字、右动作键，尺寸44…88点可逐键调整；640×480/800×600原画布等比保留，按钮在画布外，非文字时不显示重复光标左右键。\r\n- 已有自定义布局保持兼容、不自动覆盖；旧自定义尚无一键切换新推荐布局入口，后续补齐，不需要卸载或删除数据。\r\n- 沿用已批准的原素材图标；原音乐音效字节、规则/AI/输入FIFO/时钟均未改。用户已确认音频Windows听感还原，卡顿与经典追人犹豫仍在排查，不声称本次已解决。\r\n\r\n### 实际验证与待验收\r\n完整Core974项（973通过、1项可选性能测试跳过）、Python1103项（1097通过、6项外部/历史条件跳过），零失败。真实Release arm64 iPhoneOS编译与680文件IPA校验通过；额外副本恢复验证保留。Mac未启动游戏/AV/模拟器、未播放或录音。\r\n\r\n请在手机检查：快速连续调整大小→保存→重启仍保留；取消不改变旧布局、重置可用；移动+动作多指组合、横屏安全区与舒适度。上述源码/受控测试与编译不等于UIKit点击或真机验收。\r\n\r\n大小：148628467 字节\r\nSHA256：dabfb1f59129674f06c3856becffdef5edd29ef26cfc85e7b0ade4af25f6b933",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b5/Digger-v0.1.0-b5-iPhone.ipa",
-          "size": 148628467,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "4",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n同一 Bundle ID dev.zrhtop.GameHouseMobile，0.1.0 (4)，最低 iOS 17.0；未签名，由用户自行签名。当前条目改为独立《挖金子》，其余游戏以后分别提供独立 App。\r\n\r\n本轮根据 iPhone 16 Pro Max / iOS 27.0.1 的反馈：\r\n- 默认横屏，直接进入原游戏；不再先开游戏屋/素材浏览器。加入取材于原角色与金币袋的新图标，不改游戏内画面。\r\n- 默认只保留一套游戏方向键；文字光标键按输入场景显示。横屏优先两侧布局，大小可调，新安装默认56点，旧保存布局保留。\r\n- 优化真实640/800呈现的逐像素数组改写，并缓存同一实帧的图片/几何，避免无关UI元数据反复重建；不改规则、GameSpeed、原绘制次数或RNG。受控三轮288帧的像素、完整状态与RNG摘要一致；Mac present段由2.08–3.65ms降至0.09–0.29ms，不等于iPhone实测帧率。\r\n- 音乐/音效沿用已由用户确认听感还原Windows的原字节，不盲改音频格式或音色。无敌与无限生命独立、默认关闭。\r\n\r\n实际本地：Core959项（958通过、1项性能测试需显式启用而跳过；另有Release性能专项），Python1097项（1091通过、6项外部/历史条件跳过），零失败；真实arm64 iPhoneOS编译与680文件IPA校验通过。Mac未启动游戏/AV/模拟器，未播放或录音。\r\n\r\n仍请真机复测：开局、死亡/复活、持续游玩的卡顿与键位舒适度。怪物抓人前犹豫仍在核查，未擅改原AI或难度；能抓人/作弊恢复的Core回归不代表完整追踪等价。源码/Windows原件继续私有。\r\n\r\n大小：148583995 字节\r\nSHA256：aebd773972685ff6940a3e55b6fa5deceac3a85af9c15b6d56d7c71e3307991d",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b4/Digger-v0.1.0-b4-iPhone.ipa",
-          "size": 148583995,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "3",
-          "date": "2026-11-01",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n应用版本：dev.zrhtop.GameHouseMobile，0.1.0 (3)，最低 iOS 17.0。未签名 IPA，由用户自行签名和真机验收。当前只推进《挖金子》；其他八款尚未完成，不能把素材检查入口当作移植完成。\r\n\r\n### 本轮接线\r\n- 接入真实原生 Session、原关卡/规则/AI、原菜单与原图片/字体/动画模块；保留原 640×480 和 800×600 画布，不重画或近似改写玩法。\r\n- 画布外按钮可逐键拖动、独立调整 44–88 点大小；横竖方向布局、保存/取消/重置及重启恢复源码已接。无敌与无限生命独立、默认关闭，不随布局保存。\r\n- 使用收到的 Windows 微软音源离线 WAV 和原音效，不用 iOS 默认 MIDI/通用 SoundFont 替代，不包含 gm.dls 或系统 DLL。WinMM/wdmaud 整波形、硬件电平和自然时序抖动完全一致仍未证明。\r\n- 音乐设备中断/配置变化使用同 ticket、已知精确位置和回调代隔离；这是源码及纯/fake 测试通过，不是硬件恢复验收。\r\n\r\n### 实际本地验证\r\n- 完整 Core：914 项通过。完整 Python：1087 项，其中 1081 通过、6 项因历史/外部参考条件明确跳过，零失败。\r\n- 原 C JPEG 桥专项 7 项通过，实际验证 9 张原 JPEG 和两种预览尺寸。真实 iPhoneOS arm64 编译、628 项安全原资源、43 个音乐文件及 IPA 字节/CRC 校验通过。\r\n- Mac 全程静音，未启动游戏、模拟器或 AV 音频输出；没有真机安装/视听结果。\r\n\r\n### 首轮请验收\r\n原菜单→新游戏/接关→移动/射击→暂停/死亡/换关→返回/退出；640/800、逐键布局重启、声音和切后台/来电恢复。部分原窗口回调、键盘/字符集、16 位显示等价仍有待验证边界。请反馈具体路径、设备/iOS 和异常画面；签名不需要把证书或密码发来。\r\n\r\n完整 UI、声音和整局尚未真机验收，不称整款完成或 100%。源码、Windows 原件和交接包继续私有。\r\n\r\n大小：143443989 字节\r\nSHA256：fe2ccffdb89c5094504ca42deca880a1b937f62e64143d2c0f64de9224bfc57a",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b3/CreativeGameHouse-v0.1.0-b3-iPhone.ipa",
-          "size": 143443989,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "2",
-          "date": "2026-10-29",
-          "localizedDescription": "开发者：zrhtop\r\n\r\n应用版本：dev.zrhtop.GameHouseMobile，0.1.0 (2)，最低 iOS 17.0。未签名 IPA，由用户自行签名并真机验证。\r\n\r\n本轮：恢复原接关输入面板、原字体/光标和密码编解码；原 PCM 音频读取/准备/起停移到后台串行队列，避免加载阻塞界面。保留全部原图片、音乐和音效字节，不改游戏内 UI，不使用替代 MIDI 音源。\r\n\r\n81 项 Python 测试、35 项 Swift 测试及 iPhoneOS arm64 编译通过；626 项原资源逐一校验。源码提交 caa7a308716c6b82b9881e77ec670b0fe580f357。\r\n\r\n重要：此版本用于检查原素材和引擎恢复，并非完整可玩移植。合法密码目前仅解码并显示原 checkpoint，尚未接通完整世界启动；怪物、射击、完整游戏循环及 MIDI 微软音源仍在恢复。iPhone 安装、触控、声音和帧率待用户实测；未运行模拟器。\r\n\r\n大小：37,247,107 字节\r\nSHA256：f595922217ddc83052dbddc65463eb0f4d5dca72ffea1af55a36ff99c8fcce5f",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b2/CreativeGameHouse-v0.1.0-b2-iPhone.ipa",
-          "size": 37247107,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-10-29",
-          "localizedDescription": "创想游戏屋 iPhone / iPad 原素材与关卡检查，由 zrhtop 开发维护。\r\n\r\n- Phase 1：查看九款游戏原素材、挖金子 38 个原关卡及原精灵图；不是可玩复刻版。\r\n- 保留原图片、音乐、音效文件；本次逐项校验 626 项安全原资源 SHA256。MIDI 音色、循环与全部历史音效解码仍待恢复。\r\n- 真实 iPhoneOS / arm64 编译，最低 iOS 17.0；版本 0.1.0，build 1。\r\n- 未签名 IPA，需要用户自行签名安装；真机安装和运行尚未验证。\r\n\r\nIPA：37,074,341 字节\r\nSHA256：11c62ec6f2cb4a8d9ecad0d6106db4919a9aa0936a58e52b7e427a5c5db6234c\r\n\r\n原素材保留原有版权与授权说明。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/dev.zrhtop.GameHouseMobile-v0.1.0-b1/CreativeGameHouse-iPhone.ipa",
-          "size": 37074341,
-          "minOSVersion": "17.0"
         }
       ]
     },
