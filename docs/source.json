@@ -152,6 +152,15 @@
       },
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "35",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。\n\n- 联机时在顶部按钮显示玩家位置和实时往返延迟（ms），支持直连与中继。\n- 双方都更新后即可看到读数。等待测量、暂时无响应或对方为旧版时显示 -- ms。\n\n兼容 1.0.7 的联机规则。《7》仍为单机。重签时请同时签署内嵌的 DeSmuME 框架。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.8-b35/ArcadeRoom-1.0.8-b35.ipa",
+          "size": 206869450,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "33",
           "date": "2026-12-18",
