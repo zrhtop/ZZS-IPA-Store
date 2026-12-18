@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.10",
+          "buildVersion": "26",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS 15+ 未签名版，需要自行签名安装。\n\n- 修复多人骑行时攻击方收到命中反馈、对方却未扣血的问题。请同房车手全部升级至 0.4.10 以启用新同步机制。\n- 修复关闭社会车辆后部分房间可能断线的问题。\n- 联机被捕或车辆损毁时保留约 3 秒退场画面和声音，沿用单人模式的动画和原版提示。\n- 两次点击确认提示后，可等待其他车手或退出房间。动画期间收到的总成绩会保留至确认后显示。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.10-b26/RoadRash-iOS-0.4.10-b26-unsigned.ipa",
+          "size": 337899465,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.9",
           "buildVersion": "24",
           "date": "2026-12-18",
