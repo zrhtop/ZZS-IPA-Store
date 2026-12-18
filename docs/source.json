@@ -161,6 +161,15 @@
       },
       "versions": [
         {
+          "version": "1.0.9",
+          "buildVersion": "36",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。\n\n- 修复联机延迟刷新时按钮闪烁、数字位数变化导致文字左右跳动的问题。测速频率不变。\n\n兼容 1.0.8，双方均使用 1.0.8 或以上版本即可显示延迟。《7》仍为单机。重签时请同时签署内嵌的 DeSmuME 框架。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.9-b36/ArcadeRoom-1.0.9-b36.ipa",
+          "size": 206869787,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.8",
           "buildVersion": "35",
           "date": "2026-12-18",
