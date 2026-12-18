@@ -7,120 +7,6 @@
   "tintColor": "#6559E8",
   "apps": [
     {
-      "name": "暴力摩托2002",
-      "bundleIdentifier": "jp.zrh.roadrash",
-      "developerName": "ZZS",
-      "subtitle": "在 ZZS IPA Store 发布",
-      "localizedDescription": "《暴力摩托2002》非官方 iOS 原生移植测试版，支持 iOS 15.0 及以上。\r\n\r\n- 横屏双侧触控，含五条赛道、15 款车型和单人比赛。\r\n- 修正骑手配色和道路贴图，加入追捕、被捕与车辆报废判定。\r\n- 可选撞车不掉车、氮气锁定和金钱锁定。开启防摔仍会减速、受损。\r\n\r\n本版未签名，需通过 AltStore 等工具签名安装。尚未完成真机验证，未包含联机功能。",
-      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.2-b8/RoadRash-icon.png",
-      "category": "utilities",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "versions": [
-        {
-          "version": "0.4.4",
-          "buildVersion": "16",
-          "date": "2026-12-17",
-          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n- 新增的作弊菜单、键位调整、暂停面板、房主设置和配对操作改为单击。暂停面板里的重新开始和退出也会立即执行。\r\n- 原版菜单仍然点一次选中，再点同一项确认，包括选人物、选车、购买及单人和联机选图。\r\n- 保留单人结算逻辑、存档格式与房间协议。\r\n\r\n已知限制：联机移动时的命中判定仍可能不同步，当前一方结束即收房。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.4-b16/RoadRash-iOS-0.4.4-b16-unsigned.ipa",
-          "size": 332290803,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.3",
-          "buildVersion": "15",
-          "date": "2026-12-17",
-          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n- 菜单点一次选中，再点同一项确认。覆盖游戏模式、选人、销售中心、全部 15 款车、购买、存读档、暂停和联机菜单。首次点购买不会扣款。\r\n- 普通模式与暂停中的作弊菜单改为分组选项，确认后原地更新，不再关闭重开。单人设置不影响房主规则。\r\n- 比赛操控和音量拖动仍即时响应。保留 Build 14 的单人结算与 AI 成绩逻辑。\r\n\r\n已知限制：移动中双方命中判定仍可能不同步；当前房间一方结束即收房，不比较双方用时。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.3-b15/RoadRash-iOS-0.4.3-b15-unsigned.ipa",
-          "size": 332290013,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.2",
-          "buildVersion": "14",
-          "date": "2026-12-16",
-          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。联机建议双方都更新到 Build 14。\r\n\r\n- 单人比赛按原版流程补齐领奖台成绩，调整晋级与最终胜利影片。\r\n- 设置按钮点一次选中、再点一次确认；修复灰色项误返回。房主调整规则时不再反复关闭菜单。\r\n- 修复联机轻点攻击容易漏传、暂停与结算同时发生时可能卡住的问题。静止踢中不横移是原版表现。\r\n- 校正周车、警笛左右声向；赛道音乐试听跟随交换声道设置。\r\n\r\n已知限制：移动中双方命中判定仍可能不同步；当前房间一方结束即收房，不比较双方用时。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.2-b14/RoadRash-iOS-0.4.2-b14-unsigned.ipa",
-          "size": 332286534,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.1",
-          "buildVersion": "13",
-          "date": "2026-12-16",
-          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n• 前台播放不再受 iPhone 响铃静音开关影响，仍遵循媒体音量及游戏内音量设置。\r\n• 练习和比赛模式第一次点赛道只选中并预览，再点同一赛道才开始；换图重新确认，无需快速双击。\r\n• 联机房主先设置等级和规则，再进入选图页。第二次点同一赛道才建房；客人仍输入六位配对码加入。\r\n\r\n欢迎真机反馈静音开关、切后台恢复以及选图体验。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.1-b13/RoadRash-iOS-0.4.1-b13-unsigned.ipa",
-          "size": 332281427,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.0",
-          "buildVersion": "12",
-          "date": "2026-12-16",
-          "localizedDescription": "双人联机测试版 · iOS 15 及以上，未签名，需自行签名安装。\r\n\r\n双方均安装 Build 12，从网络模式进入。房主选择赛道、等级和作弊设置后创建房间，另一方输入六位配对码，核对设置后加入。建房后双方不能改规则。\r\n\r\n支持暂停、切后台联动暂停与短时断线重连。请保留应用进程，退出房间或杀掉应用需重新配对。比赛使用双人仪表台，不支持与旧 Windows 客户端直接互联。\r\n\r\n已通过双进程公网联机和 ARM64 核心回放；请重点反馈双机延迟、后台恢复及结算表现。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.0-b12/RoadRash-iOS-0.4.0-b12-unsigned.ipa",
-          "size": 332279557,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.3.4",
-          "buildVersion": "11",
-          "date": "2026-12-16",
-          "localizedDescription": "iOS 15+ · ARM64 未签名测试包，需自行签名。移除悬浮排名窗，恢复仪表台内的名次、里程、双方姓名、方向箭头和三位小数差距。按车型切换表盘，修正双指针与起跑倒计时。请在真机上检查超车时的目标切换和虚拟按键是否挡住仪表。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.4-b11/RoadRash-iOS-0.3.4-b11-unsigned.ipa",
-          "size": 331976447,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.3.3",
-          "buildVersion": "9",
-          "date": "2026-12-16",
-          "localizedDescription": "iOS 15+ · ARM64 未签名测试版，安装前需自行签名。\r\n\r\n- 修复起跑指针先于表盘显示、转速表不动；补充底部排名、前后车手和距离。\r\n- 接回比赛与音效共用的随机数、跨场人物关系及不同态度的对话，保留原版警察反击条件。\r\n- 补充赛后成绩、奖金、罚款和修理费流程。声音设置支持暂停时调整、分项试听、确定保存和取消还原。\r\n\r\n仍需真机验证音色比例、界面和长期比赛表现。不是完整复刻版。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.3-b9/RoadRash-iOS-0.3.3-b9-unsigned.ipa",
-          "size": 331490188,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.3.2",
-          "buildVersion": "8",
-          "date": "2026-12-16",
-          "localizedDescription": "iOS 15+ 横屏真机测试版，未签名，安装前请自行签名。\r\n\r\n恢复按赛道和等级抽取前方警察点与后方追击，修正警笛距离、起跑 3/2/1、转弯打滑声和引擎声。比赛音乐用原版 MIDI 事件在 Windows 直接合成，不录音。更新高清图标、菜单、影片、车店及本机存档。\r\n\r\n主菜单或暂停 → 键位调整 / 作弊菜单。撞车保护立即生效；关闭社会车辆和装备在重新起跑后生效。警察按原版条件触发，并非每局必遇。\r\n\r\n已对照原版 x86 和 IPA 内 ARM64 核心，尚未完成真机声音与触控验收。联网未接入，结算流程、部分对话框和混音仍有差异。\r\n\r\nSHA256: 6ac904687c9935729bcad59d348c069205cad358c2fc18c22a9e29d1691954b5",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.2-b8/RoadRash-iOS-0.3.2-b8-unsigned.ipa",
-          "size": 330780819,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.3.1",
-          "buildVersion": "6",
-          "date": "2026-12-16",
-          "localizedDescription": "iOS 15+ 横屏真机测试版，未签名。\r\n\r\n比赛音乐改为使用 Windows DirectMusic 和系统 GM 音色离线渲染的五首原曲。菜单从 Hammerbox《Trip》开始，按 PC 曲序播放。恢复原版中文菜单布局、黄色箭头、车手与赛道说明、点歌、按键展示、音量面板和部分赛后页面。按住选项预览，松开确认；轻点背景返回，长按背景打开移动版辅助。\r\n\r\n非完整复刻，未在实体 iPhone 试听或逐屏验收。动态文字和混音仍有差异。存读档、改名、键位重映射、联机、视频、车辆交易等未完整实现。\r\n\r\nSHA256: 30166421d3a8d0c40cacf65a47388a4a1c7f2377295b46341c7f1ca24e1d6442",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.1-b6/RoadRash-iOS-0.3.1-b6-unsigned.ipa",
-          "size": 164231286,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.3.0",
-          "buildVersion": "5",
-          "date": "2026-12-16",
-          "localizedDescription": "《暴力摩托2002》非官方 iOS 比赛专项测试版，需要 iOS 15 以上，未签名，需自行签名安装。\r\n\r\n- 替换旧比赛核心，使用原版赛道分段与骑手配色。练习模式一级默认粉色骑手，比赛模式可选择八名角色。\r\n- 分离拳打、脚踢、重击及棍、铁链的挥动和命中事件，接入原版警察追捕与被捕判定。辅助默认关闭。\r\n- 本次重点请测赛道、碰撞、攻击、追捕与触控。菜单、仪表、音乐和混音仍有差异，未完成真机验证。\r\n- 非完整故事模式：购车、经济、存读档、闲谈、过场和联网未完成。旧版存档不保证兼容。\r\n\r\nSHA256: b4d4ed5bfb924b88d2f642b903f09d608ec71843508b42db4f523581e3b8d36b",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.0-b5/RoadRash-iOS-0.3.0-b5-unsigned.ipa",
-          "size": 74385233,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "4",
-          "date": "2026-12-16",
-          "localizedDescription": "《暴力摩托2002》非官方 iOS 原生移植测试版，支持 iOS 15.0 及以上。\r\n\r\n- 横屏双侧触控，含五条赛道、15 款车型和单人比赛。\r\n- 修正骑手配色和道路贴图，加入追捕、被捕与车辆报废判定。\r\n- 可选撞车不掉车、氮气锁定和金钱锁定。开启防摔仍会减速、受损。\r\n\r\n本版未签名，需通过 AltStore 等工具签名安装。尚未完成真机验证，未包含联机功能。",
-          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.2.0-b4/RoadRash-iOS-0.2.0-b4-unsigned.ipa",
-          "size": 3817141,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
       "name": "合金弹头合集",
       "bundleIdentifier": "jp.zrh.arcaderoom",
       "developerName": "ZZS",
@@ -133,6 +19,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "31",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。\n\n- 修复七款游戏从第一关进入第二关后丢失自选武器的问题。街机双人模式按各自的选择恢复。\n- 《7》调整双屏显示区域，减少虚拟按键遮挡；换关后恢复第一栏，手动按 R 可接管。\n\n本版更新了联机兼容标识。请双方先结束旧对局，再一起升级。旧版无法与本版联机。《7》仍为单机。重签时请同时签署内嵌的 DeSmuME 框架。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.5-b31/ArcadeRoom-1.0.5-b31.ipa",
+          "size": 206867482,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.4",
           "buildVersion": "28",
@@ -258,6 +153,120 @@
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v0.1.0-b9/ArcadeRoom-0.1.0-b9.ipa",
           "size": 206589122,
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "暴力摩托2002",
+      "bundleIdentifier": "jp.zrh.roadrash",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "《暴力摩托2002》非官方 iOS 原生移植测试版，支持 iOS 15.0 及以上。\r\n\r\n- 横屏双侧触控，含五条赛道、15 款车型和单人比赛。\r\n- 修正骑手配色和道路贴图，加入追捕、被捕与车辆报废判定。\r\n- 可选撞车不掉车、氮气锁定和金钱锁定。开启防摔仍会减速、受损。\r\n\r\n本版未签名，需通过 AltStore 等工具签名安装。尚未完成真机验证，未包含联机功能。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.2-b8/RoadRash-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.4",
+          "buildVersion": "16",
+          "date": "2026-12-17",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n- 新增的作弊菜单、键位调整、暂停面板、房主设置和配对操作改为单击。暂停面板里的重新开始和退出也会立即执行。\r\n- 原版菜单仍然点一次选中，再点同一项确认，包括选人物、选车、购买及单人和联机选图。\r\n- 保留单人结算逻辑、存档格式与房间协议。\r\n\r\n已知限制：联机移动时的命中判定仍可能不同步，当前一方结束即收房。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.4-b16/RoadRash-iOS-0.4.4-b16-unsigned.ipa",
+          "size": 332290803,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.3",
+          "buildVersion": "15",
+          "date": "2026-12-17",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n- 菜单点一次选中，再点同一项确认。覆盖游戏模式、选人、销售中心、全部 15 款车、购买、存读档、暂停和联机菜单。首次点购买不会扣款。\r\n- 普通模式与暂停中的作弊菜单改为分组选项，确认后原地更新，不再关闭重开。单人设置不影响房主规则。\r\n- 比赛操控和音量拖动仍即时响应。保留 Build 14 的单人结算与 AI 成绩逻辑。\r\n\r\n已知限制：移动中双方命中判定仍可能不同步；当前房间一方结束即收房，不比较双方用时。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.3-b15/RoadRash-iOS-0.4.3-b15-unsigned.ipa",
+          "size": 332290013,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.2",
+          "buildVersion": "14",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。联机建议双方都更新到 Build 14。\r\n\r\n- 单人比赛按原版流程补齐领奖台成绩，调整晋级与最终胜利影片。\r\n- 设置按钮点一次选中、再点一次确认；修复灰色项误返回。房主调整规则时不再反复关闭菜单。\r\n- 修复联机轻点攻击容易漏传、暂停与结算同时发生时可能卡住的问题。静止踢中不横移是原版表现。\r\n- 校正周车、警笛左右声向；赛道音乐试听跟随交换声道设置。\r\n\r\n已知限制：移动中双方命中判定仍可能不同步；当前房间一方结束即收房，不比较双方用时。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.2-b14/RoadRash-iOS-0.4.2-b14-unsigned.ipa",
+          "size": 332286534,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.1",
+          "buildVersion": "13",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\r\n\r\n• 前台播放不再受 iPhone 响铃静音开关影响，仍遵循媒体音量及游戏内音量设置。\r\n• 练习和比赛模式第一次点赛道只选中并预览，再点同一赛道才开始；换图重新确认，无需快速双击。\r\n• 联机房主先设置等级和规则，再进入选图页。第二次点同一赛道才建房；客人仍输入六位配对码加入。\r\n\r\n欢迎真机反馈静音开关、切后台恢复以及选图体验。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.1-b13/RoadRash-iOS-0.4.1-b13-unsigned.ipa",
+          "size": 332281427,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.0",
+          "buildVersion": "12",
+          "date": "2026-12-16",
+          "localizedDescription": "双人联机测试版 · iOS 15 及以上，未签名，需自行签名安装。\r\n\r\n双方均安装 Build 12，从网络模式进入。房主选择赛道、等级和作弊设置后创建房间，另一方输入六位配对码，核对设置后加入。建房后双方不能改规则。\r\n\r\n支持暂停、切后台联动暂停与短时断线重连。请保留应用进程，退出房间或杀掉应用需重新配对。比赛使用双人仪表台，不支持与旧 Windows 客户端直接互联。\r\n\r\n已通过双进程公网联机和 ARM64 核心回放；请重点反馈双机延迟、后台恢复及结算表现。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.0-b12/RoadRash-iOS-0.4.0-b12-unsigned.ipa",
+          "size": 332279557,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.3.4",
+          "buildVersion": "11",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ · ARM64 未签名测试包，需自行签名。移除悬浮排名窗，恢复仪表台内的名次、里程、双方姓名、方向箭头和三位小数差距。按车型切换表盘，修正双指针与起跑倒计时。请在真机上检查超车时的目标切换和虚拟按键是否挡住仪表。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.4-b11/RoadRash-iOS-0.3.4-b11-unsigned.ipa",
+          "size": 331976447,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.3.3",
+          "buildVersion": "9",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ · ARM64 未签名测试版，安装前需自行签名。\r\n\r\n- 修复起跑指针先于表盘显示、转速表不动；补充底部排名、前后车手和距离。\r\n- 接回比赛与音效共用的随机数、跨场人物关系及不同态度的对话，保留原版警察反击条件。\r\n- 补充赛后成绩、奖金、罚款和修理费流程。声音设置支持暂停时调整、分项试听、确定保存和取消还原。\r\n\r\n仍需真机验证音色比例、界面和长期比赛表现。不是完整复刻版。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.3-b9/RoadRash-iOS-0.3.3-b9-unsigned.ipa",
+          "size": 331490188,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.3.2",
+          "buildVersion": "8",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ 横屏真机测试版，未签名，安装前请自行签名。\r\n\r\n恢复按赛道和等级抽取前方警察点与后方追击，修正警笛距离、起跑 3/2/1、转弯打滑声和引擎声。比赛音乐用原版 MIDI 事件在 Windows 直接合成，不录音。更新高清图标、菜单、影片、车店及本机存档。\r\n\r\n主菜单或暂停 → 键位调整 / 作弊菜单。撞车保护立即生效；关闭社会车辆和装备在重新起跑后生效。警察按原版条件触发，并非每局必遇。\r\n\r\n已对照原版 x86 和 IPA 内 ARM64 核心，尚未完成真机声音与触控验收。联网未接入，结算流程、部分对话框和混音仍有差异。\r\n\r\nSHA256: 6ac904687c9935729bcad59d348c069205cad358c2fc18c22a9e29d1691954b5",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.2-b8/RoadRash-iOS-0.3.2-b8-unsigned.ipa",
+          "size": 330780819,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.3.1",
+          "buildVersion": "6",
+          "date": "2026-12-16",
+          "localizedDescription": "iOS 15+ 横屏真机测试版，未签名。\r\n\r\n比赛音乐改为使用 Windows DirectMusic 和系统 GM 音色离线渲染的五首原曲。菜单从 Hammerbox《Trip》开始，按 PC 曲序播放。恢复原版中文菜单布局、黄色箭头、车手与赛道说明、点歌、按键展示、音量面板和部分赛后页面。按住选项预览，松开确认；轻点背景返回，长按背景打开移动版辅助。\r\n\r\n非完整复刻，未在实体 iPhone 试听或逐屏验收。动态文字和混音仍有差异。存读档、改名、键位重映射、联机、视频、车辆交易等未完整实现。\r\n\r\nSHA256: 30166421d3a8d0c40cacf65a47388a4a1c7f2377295b46341c7f1ca24e1d6442",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.1-b6/RoadRash-iOS-0.3.1-b6-unsigned.ipa",
+          "size": 164231286,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.3.0",
+          "buildVersion": "5",
+          "date": "2026-12-16",
+          "localizedDescription": "《暴力摩托2002》非官方 iOS 比赛专项测试版，需要 iOS 15 以上，未签名，需自行签名安装。\r\n\r\n- 替换旧比赛核心，使用原版赛道分段与骑手配色。练习模式一级默认粉色骑手，比赛模式可选择八名角色。\r\n- 分离拳打、脚踢、重击及棍、铁链的挥动和命中事件，接入原版警察追捕与被捕判定。辅助默认关闭。\r\n- 本次重点请测赛道、碰撞、攻击、追捕与触控。菜单、仪表、音乐和混音仍有差异，未完成真机验证。\r\n- 非完整故事模式：购车、经济、存读档、闲谈、过场和联网未完成。旧版存档不保证兼容。\r\n\r\nSHA256: b4d4ed5bfb924b88d2f642b903f09d608ec71843508b42db4f523581e3b8d36b",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.3.0-b5/RoadRash-iOS-0.3.0-b5-unsigned.ipa",
+          "size": 74385233,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-16",
+          "localizedDescription": "《暴力摩托2002》非官方 iOS 原生移植测试版，支持 iOS 15.0 及以上。\r\n\r\n- 横屏双侧触控，含五条赛道、15 款车型和单人比赛。\r\n- 修正骑手配色和道路贴图，加入追捕、被捕与车辆报废判定。\r\n- 可选撞车不掉车、氮气锁定和金钱锁定。开启防摔仍会减速、受损。\r\n\r\n本版未签名，需通过 AltStore 等工具签名安装。尚未完成真机验证，未包含联机功能。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.2.0-b4/RoadRash-iOS-0.2.0-b4-unsigned.ipa",
+          "size": 3817141,
+          "minOSVersion": "15.0"
         }
       ]
     },
