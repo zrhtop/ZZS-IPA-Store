@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.7",
+          "buildVersion": "22",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\n\n- 统一使用 2～8 人联机入口，移除“双人兼容”。左上角显示本机与联机服务器的往返延迟（毫秒）。\n- 房主主动退出时通知其他车手房间已结束。开赛后房主和客机断线均有 60 秒重连时间，等待期间可单击退出。首位冲线后仍最多等待 30 秒。\n- 聊天输入弹窗的保存、发送和取消改为单击，原版快捷聊天按键仍需二次确认。\n- 单人比赛每次开赛使用新的随机起点，保留原版 AI 攻击和伤害规则。\n\n已知限制：联机车手以 P1～P8 标识，移动中的攻击命中仍可能不同步。八人公网真机稳定性待验证。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.7-b22/RoadRash-iOS-0.4.7-b22-unsigned.ipa",
+          "size": 337887461,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.6",
           "buildVersion": "18",
           "date": "2026-12-18",
