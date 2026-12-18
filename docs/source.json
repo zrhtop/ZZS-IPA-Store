@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.8",
+          "buildVersion": "23",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS 15+ 未签名测试版，需自行签名安装。\n\n- 修复联机时其他车手已经向前行驶，画面却仍显示单脚撑地的问题。起步、骑行、停车时会同步普通骑行姿势。\n- 建议所有车手更新到 0.4.8。遇到旧版队友时，新客户端会根据位移估算骑行姿势。\n- 联机服务已调整赛道投票：最高票并列时，从并列赛道中等概率随机选出一条。两人投不同赛道时各有一半机会。\n\n已知限制：联机车手以 P1～P8 标识，移动中的攻击命中仍可能不同步。八人公网真机稳定性待验证。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.8-b23/RoadRash-iOS-0.4.8-b23-unsigned.ipa",
+          "size": 337887821,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.7",
           "buildVersion": "22",
           "date": "2026-12-18",
