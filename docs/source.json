@@ -161,6 +161,15 @@
       },
       "versions": [
         {
+          "version": "1.0.10",
+          "buildVersion": "37",
+          "date": "2026-12-18",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。\n\n- 联机延迟只更新数字。玩家编号、分隔点、ms 和底色保持固定，取消读数切换动画。\n\n兼容 1.0.8 和 1.0.9，测速频率不变。《7》仍为单机。重签时请同时签署内嵌的 DeSmuME 框架。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.10-b37/ArcadeRoom-1.0.10-b37.ipa",
+          "size": 206870932,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.9",
           "buildVersion": "36",
           "date": "2026-12-18",
