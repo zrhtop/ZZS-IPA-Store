@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.12",
+          "buildVersion": "29",
+          "date": "2026-12-19",
+          "localizedDescription": "iOS 15 及以上，未签名，请自行签名安装。\n\n- 调整五张地图的巡警出场和主动挥棍，单人比赛中附近车手会更主动地挑战对手。\n- 联机沿用原有警察调度和主控移交机制，改进跨路段追捕、挥棍和命中同步。建议同房玩家都升级到本版。\n- 修复部分场景缺失的画面绘制分支。保留原有社会车辆及房间开关。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.12-b29/RoadRash-iOS-0.4.12-b29-unsigned.ipa",
+          "size": 353298529,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.11",
           "buildVersion": "28",
           "date": "2026-12-19",
