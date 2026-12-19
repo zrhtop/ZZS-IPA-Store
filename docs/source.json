@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "1.0.0",
+          "buildVersion": "30",
+          "date": "2026-12-19",
+          "localizedDescription": "暴力摩托2002 1.0.0 正式版 · iOS 15 及以上，未签名，请自行签名安装。\n\n- 故事模式作弊菜单新增「无限金钱」，开启后余额锁定为 $99999，买车不扣钱，免除罚款和维修费。关闭后恢复原余额，已购车辆保留。\n- 沿用 0.4.12 的车手对抗、警察追捕和社会车辆逻辑。\n- 支持 2～8 人联机，保留现有 Grid 2 房间兼容性及故事模式存档。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v1.0.0-b30/RoadRash-iOS-1.0.0-b30-unsigned.ipa",
+          "size": 353299483,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.12",
           "buildVersion": "29",
           "date": "2026-12-19",
