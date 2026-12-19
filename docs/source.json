@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "31",
+          "date": "2026-12-19",
+          "localizedDescription": "暴力摩托2002 1.0.1 · iOS 15 及以上，未签名，请自行签名安装。\n\n- 修复故事模式换车后氮气失效，恢复原版购车结果画面。\n- 自定义昵称和金额变化沿用原版字形，移除自定义昵称背后的额外黑条。\n- 新增骑手血量锁定和氮气次数锁定。仅原配氮气车型可用，单次加速和回充规则不变。\n- 修复联机血量显示偏差。联机锁定由房主统一设置，开启锁定需全员更新；普通房兼容旧版 Grid 2。\n- 保留原版伤害、原有 AI 和警察难度、故事存档及无限金钱功能。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v1.0.1-b31/RoadRash-iOS-1.0.1-b31-unsigned.ipa",
+          "size": 366639814,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "30",
           "date": "2026-12-19",
