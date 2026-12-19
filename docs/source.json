@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.4.11",
+          "buildVersion": "28",
+          "date": "2026-12-19",
+          "localizedDescription": "iOS 15 及以上，未签名，请自行签名安装。\n\n- 版本号更新为 0.4.11，方便识别更新。游戏内容与 0.4.10（Build 27）相同，两版可以一起联机。\n- 按 Windows 原版重建五条赛道的开局、车手速度和攻击判定，保留车手之间的关系。\n- 修正快速比赛和生涯结算。快速比赛被捕、车毁或确认中途退出、重赛会清空当前等级的通关记录。\n- 改进联机警察追捕、倒地、重新上车和夺械同步。Build 26 及更早版本与新版分房。\n- 补齐原版特殊昵称对应的隐藏音乐。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.11-b28/RoadRash-iOS-0.4.11-b28-unsigned.ipa",
+          "size": 353285267,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.10",
           "buildVersion": "27",
           "date": "2026-12-19",
