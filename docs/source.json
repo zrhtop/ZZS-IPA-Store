@@ -21,6 +21,15 @@
       "versions": [
         {
           "version": "0.4.10",
+          "buildVersion": "27",
+          "date": "2026-12-19",
+          "localizedDescription": "iOS 15 及以上，未签名，请自行签名安装。\n\n- 按 Windows 原版重建五条赛道的开局、车手速度和攻击判定，保留车手之间的关系。\n- 修正快速比赛和生涯结算。快速比赛被捕、车毁或确认中途退出、重赛会清空当前等级的通关记录。\n- 改进联机警察追捕、倒地、重新上车和夺械同步。新旧版本分房，请同房车手一起更新。\n- 补齐原版特殊昵称对应的隐藏音乐。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v0.4.10-b27/RoadRash-iOS-0.4.10-b27-unsigned.ipa",
+          "size": 353285268,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.10",
           "buildVersion": "26",
           "date": "2026-12-18",
           "localizedDescription": "iOS 15+ 未签名版，需要自行签名安装。\n\n- 修复多人骑行时攻击方收到命中反馈、对方却未扣血的问题。请同房车手全部升级至 0.4.10 以启用新同步机制。\n- 修复关闭社会车辆后部分房间可能断线的问题。\n- 联机被捕或车辆损毁时保留约 3 秒退场画面和声音，沿用单人模式的动画和原版提示。\n- 两次点击确认提示后，可等待其他车手或退出房间。动画期间收到的总成绩会保留至确认后显示。",
