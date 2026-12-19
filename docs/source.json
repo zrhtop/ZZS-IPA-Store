@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "33",
+          "date": "2026-12-19",
+          "localizedDescription": "暴力摩托2002 1.0.3 · iOS 15 及以上，未签名，请自行签名安装。\n\n- 血量锁定同时保护骑手和车辆，比赛中开启立即补满，撞车不掉车仍可单独设置。\n- 新增氮气冷却开关。开启后可连续使用原配氮气，每次加速时长不变，次数锁定可单独选择。\n- 练习和故事模式可暂停修改，联机由房主统一设置。开启人车血量锁定或无冷却时，请全员更新。\n- 按原版恢复菜单和赛后画面的半透明背景条。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v1.0.3-b33/RoadRash-iOS-1.0.3-b33-unsigned.ipa",
+          "size": 366650770,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "32",
           "date": "2026-12-19",
