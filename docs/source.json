@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "1.0.2",
+          "buildVersion": "32",
+          "date": "2026-12-19",
+          "localizedDescription": "暴力摩托2002 1.0.2 · iOS 15 及以上，未签名，请自行签名安装。\n\n- 修复玩家名称弹窗需要重复点击的问题：“确定”和“取消”均单击生效，留空仍可恢复默认名称。\n- 原版菜单保留第一次选中、第二次确认；作弊和房主工具仍为单击。\n- 保留 1.0.1 的购车、氮气、骑手血量同步和昵称背景修复。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v1.0.2-b32/RoadRash-iOS-1.0.2-b32-unsigned.ipa",
+          "size": 366639812,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.1",
           "buildVersion": "31",
           "date": "2026-12-19",
