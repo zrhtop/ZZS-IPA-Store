@@ -1610,6 +1610,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "0.1.1023",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+          "size": 266956739,
+          "minOSVersion": "18.0",
+          "buildVersion": "1023",
+          "localizedDescription": "# BCD 0.1.1023 (Beta)\n\n> **Updating from an earlier build:** Your installed games (local, Steam, Epic, GOG, itch.io, EA), `Documents`, saves, and per-game settings carry over automatically—no reinstall or prefix reset is required. If you previously added manual tweaks for a game that failed on an older build, try **Reset to Recommended** with **Auto-tune** enabled. **LocalDevVPN** remains the primary JIT method; WireGuard stays available if you do not have LocalDevVPN.\n\nThis update covers the changes since **0.1.1014**. It upgrades BCD's runtime to **Wine 12.0-rc2**, **FEX 2612.1**, and **Metal Shader Converter 4.0 beta 4** as a single unified engine, adds Direct3D 12 and ARM64EC stability fixes, and improves Steam local network transfers.\n\n## Runtime upgrade (Wine 12.0-rc2, FEX 2612.1, Metal Shader Converter 4.0 beta 4)\n\n- **Wine 12.0-rc2** replaces Wine 11.4 as BCD's sole runtime, bringing updated Windows system libraries, networking/TLS (`winhttp` / `schannel` / `crypt32`), and broader API coverage. Online services that previously failed TLS handshakes, such as **Fallout 4** Creation Club, can now connect normally.\n- **FEX 2612.1** replaces FEX 2607 across ARM64EC and WoW64 (`xtajit64` / `xtajit`), adding JIT generation race guards, accurate iOS host core count reporting, and translation/locking improvements that improve frame rates in CPU-heavy titles.\n- **Metal Shader Converter 4.0 beta 4** replaces 4.0 beta 2 for Direct3D 12 shader translation on iOS ARM64.\n- **Automatic prefix upgrade.** On first launch after updating from Wine 11.4, BCD refreshes the Windows system files and registry automatically while keeping your existing games, saves, `Documents`, and per-game settings intact.\n\n## Direct3D 12, Metal, and graphics\n\n- **Cross-queue Direct3D 12 fence ordering.** Fixed a race where a queue waiting on another queue and signaling a fence without its own command buffer could advance the fence early. This resolved a Metal argument-validation crash (`0x80000101`) observed during gameplay in **Ghost of Tsushima DIRECTOR'S CUT**.\n- **Thread-safe Metal residency sets.** Serialized concurrent `MTLResidencySet` updates in `winemetal` to prevent `AGXMetal` crashes under multi-threaded resource streaming."
+        },
+        {
           "version": "0.1.1014",
           "date": "2026-12-16",
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
@@ -2197,6 +2206,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "3.8.16",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22029601,
+          "minOSVersion": "15.0",
+          "localizedDescription": "**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "buildVersion": "3.8.16"
+        },
+        {
           "version": "3.8.15",
           "date": "2026-12-05",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
@@ -2542,6 +2560,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.13.0",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
+          "minOSVersion": "12.0",
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size ([#131](https://github.com/verback2308/Opaline/issues/131)). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles ([#133](https://github.com/verback2308/Opaline/issues/133)). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left ([#132](https://github.com/verback2308/Opaline/issues/132)). If you speak it and something reads wrong, please open an issue.\n\n**Fixes**\n\n- The picture no longer freezes while the sound plays on ([#111](https://github.com/verback2308/Opaline/issues/111)). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds ([#127](https://github.com/verback2308/Opaline/issues/127)). Playback goes first, and likes and comments load after it.",
+          "buildVersion": "639"
+        },
         {
           "version": "1.12.0",
           "date": "2026-09-10",
@@ -3052,6 +3079,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.20.2",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
+          "size": 22168163,
+          "buildVersion": "259",
+          "minOSVersion": "14.0",
+          "localizedDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。"
+        },
         {
           "version": "1.20.0",
           "date": "2026-12-11",
@@ -4301,12 +4337,12 @@
       "category": "other",
       "versions": [
         {
-          "version": "12.52",
-          "date": "2026-12-15",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.52.+.NFB.v7.4.2.ipa",
-          "size": 297162978,
-          "localizedDescription": "• X updated to v12.52",
-          "buildVersion": "19",
+          "version": "12.53",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.53.+.NFB.v7.5.0.ipa",
+          "size": 307207635,
+          "localizedDescription": "• X updated to v12.53",
+          "buildVersion": "29",
           "minOSVersion": "15.4"
         }
       ],
@@ -4357,12 +4393,12 @@
       "category": "other",
       "versions": [
         {
-          "version": "590.1.0",
-          "date": "2026-12-10",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.1.0.+.iQFace.v1.2.ipa",
-          "size": 268295707,
-          "localizedDescription": "• Facebook updated to v590.1.0",
-          "buildVersion": "1136033637",
+          "version": "591.0.0",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v591.0.0.+.iQFace.v1.2.ipa",
+          "size": 269009155,
+          "localizedDescription": "• Facebook updated to v591.0.0",
+          "buildVersion": "1141149777",
           "minOSVersion": "15.1"
         },
         {
@@ -5517,12 +5553,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.73",
-          "buildVersion": "139",
-          "date": "2026-12-16",
-          "localizedDescription": "WQ Files 0.9.73 (build 139)",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles.ipa",
-          "size": 4012249,
+          "version": "0.9.75",
+          "buildVersion": "141",
+          "date": "2026-12-18",
+          "localizedDescription": "WQ Files 0.9.75 (build 141)",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+          "size": 4056626,
           "minOSVersion": "15.0"
         },
         {
@@ -5648,6 +5684,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.26",
+          "buildVersion": "41",
+          "date": "2026-12-18",
+          "localizedDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+          "size": 32155485,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.25",
           "buildVersion": "40",
@@ -5977,6 +6022,15 @@
       },
       "versions": [
         {
+          "version": "2.2.0",
+          "buildVersion": "350",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+          "size": 28376493,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• BuildBox updated to v2.2.0"
+        },
+        {
           "version": "2.1.9",
           "buildVersion": "188",
           "date": "2026-11-29",
@@ -6107,6 +6161,15 @@
       },
       "versions": [
         {
+          "version": "1.5.32",
+          "buildVersion": "1",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
+          "minOSVersion": "12.0",
+          "localizedDescription": "AniCh 1.5.32 (build 1)"
+        },
+        {
           "version": "1.5.31",
           "buildVersion": "1",
           "date": "2026-12-16",
@@ -6167,6 +6230,15 @@
         }
       },
       "versions": [
+        {
+          "version": "2.8.1",
+          "buildVersion": "2.8.1",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+          "size": 40083240,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 更新内容\n\n# 2.8.1 更新\n\n## 新增\n\n- Mpv、ExoPlayer(android)、AVPlayer(ios/macos)播放器新增更多挡位的超分辨率选择\n- 播放页数据源弹窗站点列表支持鼠标滚轮滑动 #148 #68\n- 弹幕显示区域调节支持更细挡位 #145\n- 优化数据源获取成功率 #145\n- 播放器添加屏幕锁定按钮 #145\n- 支持导入本地字体 #143\n- 新增制作人列表页面 #140\n- 播放页数据源弹窗支持别名搜索 #140\n\n## 优化\n\n- 优化主页底部导航栏样式并支持拖动切换\n- 重新设计播放页剧集列表布局样式\n\n## 修复\n\n- 修复播放页简介区域部分设备滑动ui时的动画异常问题"
+        },
         {
           "version": "2.8.0",
           "buildVersion": "2.8.0",
@@ -6851,6 +6923,15 @@
         }
       },
       "versions": [
+        {
+          "version": "5.5.5",
+          "buildVersion": "183",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
+          "size": 39977719,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## What's New\n\n### Added\n\n- **Automatic backups to a folder you choose**: Turn on *Back up automatically* on the Backup page and pick a folder. Mornye saves a backup there daily or weekly when you open the app, keeps the newest 3 and leaves every other file in the folder alone. A folder outside the app keeps your backups when the app is removed or reinstalled. The page shows when the last backup was saved, or why it failed.\n- **Transcripts for podcasts and audiobooks**: Episodes and books now have a *Transcript* in the player, where songs have lyrics. Mornye uses the subtitles a show publishes in its feed or an SRT, VTT or LRC file beside the audio, and *Import Subtitles* opens one of your own. When there are none, *Transcribe on Device* writes them with the Whisper speech model, an optional 60 MB download, and the audio stays on your device. Timed lines light up as they are spoken, and your AI translation service can translate a transcript and show it beside the original. The round button over the text, where the lyrics options sit for songs, holds translation, chapters, text size and timing.\n- **Speed and pitch for each song**: Turn on *Remember for this song* in Speed and pitch and that song plays at its own speed and pitch every time it starts, while other songs keep the usual ones. A pin beside the speed in the player shows a song that has its own. Podcasts and audiobooks get the same switch for a whole show or book.\n- **Albums play straight through with AutoMix**: When the next song is the next track of the same album, AutoMix leaves it unmixed and it follows the way the album was made, without a gap when *Gapless playback* is on. Other songs still mix. Turn off *Play albums straight through* in the AutoMix settings to mix albums too.\n- **See a cover up close**: Tap the cover on an album, playlist or song page, or choose *View Cover* in the playing song's menu, to see the artwork full screen at the largest size Mornye can get. Pinch, double-tap or use the mouse wheel to zoom in, drag to look around, and save or share the picture. Swipe down on a phone, or press Esc or click beside the picture on a computer, to close it.\n- **Search your Library by lyrics**: Type a line you remember in the Library's search and the songs whose saved lyrics contain it show up with the other results. The first search reads every song's lyrics once, which can take a while."
+        },
         {
           "version": "5.5.1",
           "buildVersion": "182",
@@ -13290,13 +13371,13 @@
       },
       "versions": [
         {
-          "version": "32.4",
-          "buildVersion": "263380538299241667",
-          "date": "2026-12-07",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.4.+.TwitchAdBlock.v0.1.31.ipa",
-          "size": 199109112,
+          "version": "32.5",
+          "buildVersion": "263450423512954076",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.5.+.TwitchAdBlock.v0.1.35.ipa",
+          "size": 199795441,
           "minOSVersion": "16.4",
-          "localizedDescription": "• Twitch updated to v32.4"
+          "localizedDescription": "• Twitch updated to v32.5"
         },
         {
           "version": "9.3.1",
