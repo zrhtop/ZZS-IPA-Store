@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "1.0.4",
+          "buildVersion": "34",
+          "date": "2026-12-20",
+          "localizedDescription": "暴力摩托2002 1.0.4 · iOS 15 及以上，未签名，请自行签名安装。\n\n- 联机投票后可改票，显示剩余时间，双击“断开”退出；加入前显示房主规则。\n- 大厅收到聊天时保留当前选择，完善断线重连与成绩补交。\n- 比赛暂停时同步暂停完赛倒计时，已交成绩的房主离开后其余车手可继续比赛。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.roadrash-v1.0.4-b34/RoadRash-iOS-1.0.4-b34-unsigned.ipa",
+          "size": 366651151,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.3",
           "buildVersion": "33",
           "date": "2026-12-19",
