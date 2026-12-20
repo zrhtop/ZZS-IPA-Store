@@ -1,0 +1,76 @@
+name: Sync decrypt.stream Mirror
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  # Needed only to re-dispatch publish.yml after a mirror commit:
+  # pushes made with GITHUB_TOKEN do not trigger other workflows,
+  # while workflow_dispatch is exempt from that rule (same relay
+  # pattern publish.yml itself uses for release events).
+  actions: write
+
+concurrency:
+  group: decrypt-mirror-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and validate upstream feather.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 300 'https://decrypt.stream/feather.json' -o /tmp/feather-upstream.json
+          python3 - <<'PY'
+          import json, sys
+          try:
+              with open('/tmp/feather-upstream.json', encoding='utf-8') as f:
+                  data = json.load(f)
+          except Exception as e:
+              print(f'::error::Upstream is not valid JSON: {e}')
+              sys.exit(1)
+          apps = data.get('apps')
+          if not isinstance(apps, list):
+              print('::error::Upstream JSON has no apps array; skipping this sync round.')
+              sys.exit(1)
+          if len(apps) < 1000:
+              print(f'::error::Upstream apps count {len(apps)} is below the safety floor of 1000; skipping this sync round.')
+              sys.exit(1)
+          print(f'Upstream validated: {len(apps)} apps')
+          PY
+
+      - name: Compare with current mirror
+        id: mirror
+        shell: bash
+        run: |
+          if [ -f docs/decrypt-mirror.json ] && cmp -s /tmp/feather-upstream.json docs/decrypt-mirror.json; then
+            echo 'Mirror is already identical to upstream; nothing to do.'
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            cp /tmp/feather-upstream.json docs/decrypt-mirror.json
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit updated mirror
+        if: steps.mirror.outputs.changed == 'true'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/decrypt-mirror.json
+          git commit -m "Sync decrypt.stream mirror from upstream feather.json [skip ci]"
+          git push origin HEAD:main
+
+      - name: Trigger Pages publish
+        if: steps.mirror.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run publish.yml --repo ${{ github.repository }} --ref main
