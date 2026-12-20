@@ -14012,6 +14012,31 @@
           "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
         }
       }
+    },
+    {
+      "name": "decrypt.stream",
+      "bundleIdentifier": "stream.decrypt.app",
+      "developerName": "decrypt.stream",
+      "localizedDescription": "Browse apps, follow requests, and manage your downloads from the native decrypt.stream app. Requires iOS 16 or later. Includes one-time first-launch counting with a random installation ID and version, not account or hardware identifiers. This IPA is unsigned and must be signed in Feather before installation.",
+      "iconURL": "https://decrypt.stream/static/releases/decrypt-stream-icon-1.1.3.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "buildVersion": "32",
+          "date": "2026-12-15",
+          "localizedDescription": "Share a listing with its platform, paste a link into Browse, or use Open in app on the website. Keep the Share extension when signing to preview App Store links and copy them into Browse. Sign the IPA with Feather to install on iPhone or iPad.",
+          "downloadURL": "https://decrypt.stream/api/v1/native-app/download/32.ipa",
+          "size": 3295672,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "subtitle": "The native decrypt.stream app",
+      "tintColor": "FFDA45"
     }
   ],
   "news": [],
