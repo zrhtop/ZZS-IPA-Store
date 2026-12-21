@@ -76,6 +76,15 @@
       },
       "versions": [
         {
+          "version": "1.0.12",
+          "buildVersion": "39",
+          "date": "2026-12-21",
+          "localizedDescription": "iOS / iPadOS 17+，内置七款，未签名。重签时请同时签署内嵌的 DeSmuME 框架。\n\n- 修复《3》《4》《5》开局前选好武器、正式入场却变回手枪的问题，无需同时开启无限生命。\n- 街机版入场时持续下蹲或蹲射也能领到自选武器。\n- 修复《2》《X》《3》骑骆驼时无敌失效的问题。人物无敌或载具无敌开启任一项即可保护骑手，仍可主动下骆驼。\n\n联机双方请先结束旧对局，再升级至 iOS 1.0.12 或 Android 0.1.9。新旧版不能互联。《7》仍为单机。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.arcaderoom-v1.0.12-b39/ArcadeRoom-1.0.12-b39.ipa",
+          "size": 206874754,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.11",
           "buildVersion": "38",
           "date": "2026-12-21",
