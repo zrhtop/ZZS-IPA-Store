@@ -19,13 +19,20 @@
           "com.apple.security.application-groups"
         ],
         "privacy": {
-          "NSCameraUsageDescription": "允许在你选择的 Piik 房间内分享摄像头画面。",
-          "NSMicrophoneUsageDescription": "允许在 Piik 房间内进行语音通话。",
           "NSLocalNetworkUsageDescription": "用于在局域网创建和加入 Piik 频道，连接房间内的设备。",
-          "NSPhotoLibraryUsageDescription": "用于在你选择分享时读取所选图片或视频。"
+          "NSMicrophoneUsageDescription": "允许在 Piik 房间内进行语音通话。"
         }
       },
       "versions": [
+        {
+          "version": "3.2.1",
+          "buildVersion": "4",
+          "date": "2026-12-21",
+          "localizedDescription": "Piik 非官方 iOS 原生真机测试版（Build 4），原作 TNTcraft and Piik contributors。最低 iOS 26.0，默认连接 https://tocast.zrh.jp/ 。SwiftUI 房间、聊天、语音、WebRTC 播放、跨 App 屏幕广播、可选设备声音及 Cloudflare 临时隧道。跨 App 共享请独立签名安装，保留 Broadcast.appex，并给主应用和扩展同时授权 group.jp.zrh.piik.ios。LiveContainer 不适用于此项。请在房间内启动系统广播；切到其他应用后画面和声音能否持续仍需真机验证。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.piik.ios-v3.2.1-b4/Piik-3.2.1-b4.ipa",
+          "size": 46746927,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.2.1",
           "buildVersion": "1",
