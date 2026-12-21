@@ -7,6 +7,37 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "Piik",
+      "bundleIdentifier": "jp.zrh.piik.ios",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "Piik 非官方 iOS 移植测试版，原作 TNTcraft and Piik contributors。适用于 iOS 16 及以上，默认连接 https://tocast.zrh.jp/ 。可在 LiveContainer 中尝试入房、聊天和通话。LiveContainer 不支持广播扩展；跨应用共享与设备声音需单独安装，给主应用与广播扩展签名并保留同一 App Group。真机效果待验证。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.piik.ios-v3.2.1-b1/Piik-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "允许在你选择的 Piik 房间内分享摄像头画面。",
+          "NSMicrophoneUsageDescription": "允许在 Piik 房间内进行语音通话。",
+          "NSLocalNetworkUsageDescription": "用于在局域网创建和加入 Piik 频道，连接房间内的设备。",
+          "NSPhotoLibraryUsageDescription": "用于在你选择分享时读取所选图片或视频。"
+        }
+      },
+      "versions": [
+        {
+          "version": "3.2.1",
+          "buildVersion": "1",
+          "date": "2026-12-21",
+          "localizedDescription": "Piik 非官方 iOS 移植测试版，原作 TNTcraft and Piik contributors。适用于 iOS 16 及以上，默认连接 https://tocast.zrh.jp/ 。可在 LiveContainer 中尝试入房、聊天和通话。LiveContainer 不支持广播扩展；跨应用共享与设备声音需单独安装，给主应用与广播扩展签名并保留同一 App Group。真机效果待验证。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.piik.ios-v3.2.1-b1/Piik-3.2.1-b1.ipa",
+          "size": 38420354,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "暴力摩托2002",
       "bundleIdentifier": "jp.zrh.roadrash",
       "developerName": "ZZS",
