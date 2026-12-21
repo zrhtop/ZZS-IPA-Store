@@ -28,7 +28,21 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 --max-time 300 'https://decrypt.stream/feather.json' -o /tmp/feather-upstream.json
+          # decrypt.stream rejects the default curl User-Agent from
+          # GitHub runner IPs (HTTP 4xx, curl exit 22 on the first two
+          # scheduled runs, 2026-12-20). Present a browser User-Agent
+          # and log the HTTP status so a future block is diagnosable
+          # from the run annotations alone.
+          status=$(curl -sSL --retry 3 --max-time 300 \
+            -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' \
+            -H 'Accept: application/json, text/plain, */*' \
+            -o /tmp/feather-upstream.json -w '%{http_code}' \
+            'https://decrypt.stream/feather.json')
+          echo "Upstream HTTP status: $status"
+          if [ "$status" != "200" ]; then
+            echo "::error::Upstream fetch returned HTTP $status; skipping this sync round."
+            exit 1
+          fi
           python3 - <<'PY'
           import json, sys
           try:
