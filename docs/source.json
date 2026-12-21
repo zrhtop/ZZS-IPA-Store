@@ -26,6 +26,15 @@
       "versions": [
         {
           "version": "3.2.1",
+          "buildVersion": "5",
+          "date": "2026-12-21",
+          "localizedDescription": "Piik 非官方 iOS 原生真机测试版（Build 5），原作 TNTcraft and Piik contributors。iOS 27 优先使用系统屏幕共享面板，选择整个屏幕；此路径不依赖 App Group。iOS 26 使用广播扩展，需独立签名并保留扩展与共享组。修复共享失败时要返回首页才看到错误的问题。默认连接 https://tocast.zrh.jp/ 。系统授权、跨应用画面与设备声音待真机确认。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.piik.ios-v3.2.1-b5/Piik-3.2.1-b5.ipa",
+          "size": 46796452,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.2.1",
           "buildVersion": "4",
           "date": "2026-12-21",
           "localizedDescription": "Piik 非官方 iOS 原生真机测试版（Build 4），原作 TNTcraft and Piik contributors。最低 iOS 26.0，默认连接 https://tocast.zrh.jp/ 。SwiftUI 房间、聊天、语音、WebRTC 播放、跨 App 屏幕广播、可选设备声音及 Cloudflare 临时隧道。跨 App 共享请独立签名安装，保留 Broadcast.appex，并给主应用和扩展同时授权 group.jp.zrh.piik.ios。LiveContainer 不适用于此项。请在房间内启动系统广播；切到其他应用后画面和声音能否持续仍需真机验证。",
