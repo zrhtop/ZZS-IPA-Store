@@ -2142,6 +2142,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "2.5.1",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Updated to v2.5.1.",
+          "buildVersion": "20501"
+        },
+        {
           "version": "2.5.0",
           "date": "2026-12-13",
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
@@ -2759,6 +2768,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "0.17.2",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+          "size": 13402745,
+          "minOSVersion": "17.0",
+          "localizedDescription": "此版本仅涉及 macOS 的两个问题修正，iOS 用户可以跳过。\n\n修复：\n- 插画详情页和预览窗口画质不一致时的崩溃\n- 预览窗口加载进度圆环和图片信息重叠的问题\n\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\n\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.1...v0.17.2",
+          "buildVersion": "1"
+        },
+        {
           "version": "0.16.3",
           "date": "2026-10-19",
           "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
@@ -3171,6 +3189,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.21.0",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+          "size": 22276471,
+          "buildVersion": "260",
+          "minOSVersion": "14.0",
+          "localizedDescription": "## v1.21.0\n\n### 修复\n\n- 阅读时网络短暂中断，停在原页也能自动重试加载图片（#301）。\n- 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（#296）。\n- 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n### 新增\n\n- 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（#301）。\n- 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（#295）。\n- 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（#163、#283）。\n- WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（#279、#280）。\n- 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（#222）。\n- 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（#300）。\n- 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n### 改进\n\n- 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（#301、#309）。\n- 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（#297）。\n- 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（#285）。\n- 网络收藏可点击整行添加或移除漫画（#281）。\n- 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n- Windows 安装程序和主程序显示一致的完整版本号。\n\n### Windows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\n## Windows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)"
+        },
         {
           "version": "1.20.2",
           "date": "2026-12-18",
@@ -5143,6 +5170,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "20000.2.0",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "size": 20556282,
+          "localizedDescription": "• PPSSPP updated to v2.0.2",
+          "buildVersion": "20000.2.0",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "20000.1.0",
           "date": "2026-12-16",
           "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
@@ -5534,6 +5570,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "date": "2026-12-22",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "11140102",
           "date": "2026-11-13",
@@ -5644,6 +5689,15 @@
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22",
+          "localizedDescription": "WQ Files 0.9.90 (build 144)",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.75",
           "buildVersion": "141",
@@ -5867,6 +5921,15 @@
         }
       },
       "versions": [
+        {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "localizedDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "size": 13030842,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.5.0",
           "buildVersion": "1",
@@ -6684,6 +6747,15 @@
       },
       "versions": [
         {
+          "version": "3.2.1",
+          "buildVersion": "30201",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+          "size": 21056800,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### 优化\n\n- 播放内核 MPVKit 升到 1.1.1（mpv 0.42 / FFmpeg n9.1）\n- 控制层隐藏时双击快进、横拖进度、长按倍速直接生效，不用先点一下唤出控制层\n- 详情页滚动、播放缓冲、搜索与热门列表、推荐轮播等多处性能优化，减少整页重算\n- 以图搜番请求改走标准数据通道，搜索时旧请求及时取消\n- 历史记录里「清空」与「选择」互换位置，清空确认弹窗锚定清空按钮\n\n### 修复\n\n- 修复冷启动闪退：动态强调色在后台线程解析时触发隔离断言\n- 时间表触感双触发、横幅关闭按钮命中区太小\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了"
+        },
+        {
           "version": "3.2.0",
           "buildVersion": "30200",
           "date": "2026-12-16",
@@ -7220,6 +7292,15 @@
       "versions": [
         {
           "version": "2.0.0",
+          "buildVersion": "330",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
+          "size": 2025347,
+          "minOSVersion": "15.0",
+          "localizedDescription": "OpenParsec nightly build 330."
+        },
+        {
+          "version": "2.0.0",
           "buildVersion": "320",
           "date": "2026-12-09",
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
@@ -7408,6 +7489,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "114",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 65666672,
+          "minOSVersion": "16.4",
+          "localizedDescription": "Swipt nightly build 114."
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "113",
           "date": "2026-12-12",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
@@ -7458,6 +7548,15 @@
       },
       "versions": [
         {
+          "version": "1.1.7",
+          "buildVersion": "12",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.7/VRCM-v1.1.7.ipa",
+          "size": 27135355,
+          "minOSVersion": "15.3",
+          "localizedDescription": "## 新增\n\n- 支持通过 Steam、Meta、Google、Apple 或 Discord 登录，也可以在另一台已登录的设备上扫码确认。\n- 首页新增群组房间标签，好友动态可以同时筛选多种活动。\n- 支持展示和编辑 VRChat 勋章，发送或回复戳一戳时可选择库存表情和自定义表情。\n- 可检查并选择领取商店免费道具和 VRC+ 礼包。\n\n## 优化\n\n- 大屏搜索支持并排查看结果和详情，剪贴板可以识别分享文案中的 VRChat 链接和内容 ID。\n- 世界标签按类别编辑，世界详情显示 AI 使用声明。收藏分组支持横向切换和长按管理。\n- Windows 启动更快，macOS 使用原生窗口控件。Android 选图支持系统照片选择器。\n- Android 和 iOS 新增用户体验改进计划。使用统计可在“隐私与数据”中关闭，崩溃和错误报告仍会发送。\n\n## 修复\n\n- 修复取消添加账号时退出当前会话，以及部分模型切换记录缺失的问题。\n- 修复 VRC+ 额外世界收藏夹未显示，以及收藏列表与编辑结果不同步的问题。\n- 修复桌面端首页滚动回跳和 macOS 窗口最小化后 Dock 缩略图缺失的问题。\n\n****************\n\n## New Features\n\n- Sign in with Steam, Meta, Google, Apple, or Discord, or scan a QR code with a device where you’re already signed in.\n- Find group instances in a dedicated Home tab and combine multiple filters in the friend activity feed.\n- Display and edit VRChat badges, and choose inventory or custom emoji when sending or replying to a Boop.\n- Check for free store items and VRC+ bundles and choose which ones to claim.\n\n## Optimizations\n\n- View search results and details side by side on large screens. Clipboard detection recognizes VRChat links and content IDs embedded in shared text.\n- Edit world tags by category, see AI usage disclosures on world pages, and long-press a favorite group in the horizontal list to manage it.\n- Windows starts faster, macOS uses native window controls, and Android supports the system photo picker.\n- Android and iOS now include a User Experience Improvement Program. You can turn off usage analytics in Privacy & Data. Crash and error reporting stays on.\n\n## Bug Fixes\n\n- Canceling an account addition keeps the current session active. Avatar changes that went missing now appear in the activity feed.\n- Fixed missing extra VRC+ world favorite groups and lists that did not reflect saved changes.\n- Fixed scrolling jumps on the desktop Home page and missing Dock thumbnails for minimized windows on macOS.\n\n详情 / Details: <https://github.com/vrcm-team/VRCM/tree/main/docs/releases/1.1.7.md>"
+        },
+        {
           "version": "1.1.6",
           "buildVersion": "11",
           "date": "2026-11-16",
@@ -7489,6 +7588,15 @@
         }
       },
       "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "29",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
+          "size": 2952060,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## WQGuard v1.4.0 (Build 29)\n\n### 🇨🇳 核心更新与新增检测能力\n\n1. **SQLite B-Tree / WAL 漏洞载荷与 `MobileBackup` 备份逃逸深度扫描（`CVE-2026-145459` / `BookRestore:WeaponizedSQLiteSeed`）**\n   - 内置纯 Swift 零外部依赖的 **SQLite 3 B-Tree 叶子页、索引页、多页溢出链（Overflow Chain）与 `-wal` / `-journal` 叠加页重组器**（支持 UTF-8、UTF-16LE、UTF-16BE 全编码与最高 `1 GB` 分页对齐流式扫描，全程严守 `O_RDONLY | O_NOFOLLOW` 物理只读不变量）。\n   - 精准检出二进制双参数 `fts3_tokenizer(...)` 指针劫持、`load_extension(...)` 动态扩展加载、跨沙盒 `ATTACH DATABASE` 越界挂载、篡改 `MobileGestalt` 或 `CloudConfigurationDetails.plist` 的恶意 SQL 触发器、包内/容器内伪装 `Manifest.db` 越界域与路径穿越载荷，以及 `<BackupDir>/<2-hex>/<40-hex>` SHA-1 哈希备份目录中的 `BookRestore`（`ZBLDOWNLOADINFO` / `ZBKLIBRARYASSET`）越界覆写种子，对正常 Finder / iTunes 整机备份保持零误报。\n   - 新增私有 `MobileBackup.framework`、`MBManager`、`com.apple.backupd` / `com.apple.mobilebackupd` XPC 服务及 `com.apple.private.mobilebackup*` / `com.apple.private.backupd*` 越权权限静态与注册表审计。\n2. **私有 `TCC.framework` 篡改接口与 `tccd` 竞态绕过检测（`CVE-2026-132413`）**\n   - 覆盖 `PrivateFrameworks/TCC.framework` 静态链接与 `dlopen` / `NSBundle` 动态加载、私有授权写入 SPI（`TCCAccessSetForBundleId`、`TCCAccessSetForPath`、`TCCAccessOverride`、`TCCAccessReset`，含 `dlsym` 运行时解析提取）、`com.apple.tccd` / `com.apple.tccd.system` Mach 服务引用及非官方应用持有的 `com.apple.private.tcc.*` 越权签名声明。\n3. **2026 固件 CVE 暴露评估雷达扩展至 19 项（覆盖至 iOS 27.3 / 27.3.1、26.7.4 / 26.7.5 与 18.7.13）**\n   - 新增 **`CVE-2026-145459`**（SQLite 内存破坏与备份逃逸）、**`CVE-2026-114015`**（WebKit 零点击内存破坏 0day）、**`CVE-2026-145443`**（内核 `IOMobileFrameBuffer` 提权）、**`CVE-2026-132413`**（`tccd` 竞态隐私绕过）、**`CVE-2026-132466`**（ImageIO EXR/TIFF 越界写）与 **`CVE-2026-113928`**（CFNetwork HTTP/3 `Alt-Svc` 内存破坏）多分支精确版本判定与免升级缓解建议。\n4. **双槽 `CSBlob` 跨类型防遮蔽、容器 `O_NOFOLLOW` 遍历与全量回归验证**\n   - 强化 Slot 5 XML 与 Slot 7 CoreEntitlements DER 跨类型占位符防遮蔽合并、`devicectl` 注册表快照签名身份核验、`.ipa` 内隐藏扩展与纯资源 `.bundle` 审计，以及 `ScanSession` 固件态势报告序列化一致性。\n   - 全仓 **51 个 XCTest 测试套件、共计 1,028 项自动化单元与安全回归测试**在严格并发检查下 100% 通过。\n\n---\n\n### 🇺🇸 Highlights & Detection Coverage\n\n1. **SQLite B-Tree / WAL Exploit Scanner & `MobileBackup` Escape Forensics (`CVE-2026-145459` / `BookRestore:WeaponizedSQLiteSeed`)**\n   - Pure-Swift, zero-dependency SQLite 3 B-Tree table/index leaf, multi-page overflow chain, WAL frame, and multi-section rollback journal reconstructor (UTF-8, UTF-16LE, UTF-16BE, and page-aligned streaming up to `1 GB` under strict `O_RDONLY | O_NOFOLLOW` descriptors)."
+        },
         {
           "version": "1.3.7",
           "buildVersion": "28",
@@ -13142,11 +13250,11 @@
       },
       "versions": [
         {
-          "version": "9.50.2",
-          "buildVersion": "9.50.2",
-          "date": "2026-12-14",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.50.2.+.YTMACE.v0.1.4.ipa",
-          "size": 120265413,
+          "version": "9.51.1",
+          "buildVersion": "9.51.1",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.51.1.+.YTMACE.0.2.0.No.Plugins.ipa",
+          "size": 113539982,
           "minOSVersion": "17.0"
         },
         {
@@ -14031,6 +14139,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.5",
           "buildVersion": "1",
           "date": "2026-12-16",
@@ -14065,12 +14182,12 @@
       "category": "other",
       "versions": [
         {
-          "version": "21.50.4",
-          "buildVersion": "21.50.4",
-          "date": "2026-12-13",
-          "localizedDescription": "YouTube 21.50.4，注入 YouPro 1.3.4。完整 4K HDR 支持，支持 Liquid Glass 与 iPhone Duo；下载功能依硬件编解码情况部分可用。集成插件：YouPiP、YTweaks、YouSpeed、YouMute、YouLoop、YTABConfig、YouQuality、YouChooseQuality、YouGetCaption、YTLowContrastMode、Return YouTube Dislike、DontEatMyContent、Open in YouTube (Safari Extension)。注意：21.34.3 以上版本需要 iOS 17+；直播视频不可用。",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.50.4_1.3.4.ipa",
-          "size": 138099901,
+          "version": "21.51.1",
+          "buildVersion": "21.51.1",
+          "date": "2026-12-21",
+          "localizedDescription": "YouTube 21.51.1，注入 YouPro 1.3.4。完整 4K HDR 支持，支持 Liquid Glass 与 iPhone Duo；下载功能依硬件编解码情况部分可用。集成插件：YouPiP、YTweaks、YouSpeed、YouMute、YouLoop、YTABConfig、YouQuality、YouChooseQuality、YouGetCaption、YTLowContrastMode、Return YouTube Dislike、DontEatMyContent、Open in YouTube (Safari Extension)。注意：21.34.3 以上版本需要 iOS 17+；直播视频不可用。",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa",
+          "size": 139324719,
           "minOSVersion": "17.0"
         }
       ],
