@@ -14133,6 +14133,32 @@
       },
       "subtitle": "The native decrypt.stream app",
       "tintColor": "FFDA45"
+    },
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "me.ssus.gestaltedit1",
+      "developerName": "frs0n",
+      "localizedDescription": "A MobileGestalt utility that runs directly on iPhone and iPad.\n\nEdit com.apple.MobileGestalt.plist on-device. Capability presets, a full field editor, and backup/restore.\n\nRequirements: iOS / iPadOS 26.0 or later (on-device editing requires iOS / iPadOS 27 or later), Developer Mode enabled, and a signing tool such as iLoader. The IPA carries ad-hoc placeholder signatures with their App Group entitlements and must be re-signed before installation.",
+      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/main/docs/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0.2",
+          "buildVersion": "16",
+          "date": "2026-12-22",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/GestaltEdit/compare/v3.0.1...v3.0.2",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.2/GestaltEdit-v3.0.2-adhoc.ipa",
+          "size": 7280455,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "subtitle": "iOS 27 MobileGestalt editor"
     }
   ],
   "news": [],
