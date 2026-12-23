@@ -27,6 +27,15 @@
       "versions": [
         {
           "version": "3.2.1",
+          "buildVersion": "14",
+          "date": "2026-12-23",
+          "localizedDescription": "Piik 非官方原生 iOS 测试版（Build 14）｜原作 TNTcraft and Piik contributors。最低 iOS 26.0，默认连接 https://tocast.zrh.jp/ 。\n麦克风用于房间语音、主动试麦和分享解说。「… → 麦克风权限 → 本机试麦 · 5 秒」不保存、不发送试麦声音。进房后开启自由麦，前台 1.4 秒未收到首个输入缓冲会重试一次；安静但仍有采样不会重启。只听或重连时不会自动开麦。在「语音设置 → 通话收发」检查输入、发包与收包；请再与对方确认是否互听。\n包含临时地址重试、邀请状态更新、投视频二维码换码和网页中继回执。请独立签名并保留 Broadcast、Share 两个扩展及匹配的 App Group。未附个人证书。\niOS 26.5 模拟器与网页已用合成音视频联测，网页实时音高检查未通过。真机麦克风、蓝牙、后台广播、iOS 27 与公网临时隧道仍待验证。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.piik.ios-v3.2.1-b14/Piik-3.2.1-b14.ipa",
+          "size": 50281076,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.2.1",
           "buildVersion": "8",
           "date": "2026-12-23",
           "localizedDescription": "Piik 非官方原生 iOS 测试版（Build 8）｜原作 TNTcraft and Piik contributors。默认连接 https://tocast.zrh.jp/ ，最低 iOS 26。\n仅修订房间语音：自由麦不再等对方连接才启动本机输入。首页「… → 麦克风权限」可检查授权。房间里可看采集状态、输入电平，未收到输入时可手动重启麦克风。麦克风获准不代表已开麦，掉线重连仍默认只听。\n请双方均加入语音，区分本机采集与对方是否收到。iOS 26.5 模拟器使用测试音频回归；真机硬件、蓝牙、iOS 27 尚待验证。\n请独立签名并保留 Broadcast、Share 两个扩展及一致的 App Group。未附个人证书。不包含后续投放增强。",
