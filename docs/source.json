@@ -27,6 +27,15 @@
       "versions": [
         {
           "version": "3.2.1",
+          "buildVersion": "8",
+          "date": "2026-12-23",
+          "localizedDescription": "Piik 非官方原生 iOS 测试版（Build 8）｜原作 TNTcraft and Piik contributors。默认连接 https://tocast.zrh.jp/ ，最低 iOS 26。\n仅修订房间语音：自由麦不再等对方连接才启动本机输入。首页「… → 麦克风权限」可检查授权。房间里可看采集状态、输入电平，未收到输入时可手动重启麦克风。麦克风获准不代表已开麦，掉线重连仍默认只听。\n请双方均加入语音，区分本机采集与对方是否收到。iOS 26.5 模拟器使用测试音频回归；真机硬件、蓝牙、iOS 27 尚待验证。\n请独立签名并保留 Broadcast、Share 两个扩展及一致的 App Group。未附个人证书。不包含后续投放增强。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.piik.ios-v3.2.1-b8/Piik-3.2.1-b8.ipa",
+          "size": 50198693,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.2.1",
           "buildVersion": "7",
           "date": "2026-12-23",
           "localizedDescription": "Piik 非官方原生 iOS 真机测试版（Build 7）｜原作 TNTcraft and Piik contributors。默认连接 https://tocast.zrh.jp/ ，最低 iOS 26。\n可测试邀请链接、房间码、二维码进房、房间权限、聊天附件、语音、跨 App 共享与设备声、同步观影、网页互通及重连。\n请独立签名安装，保留 Broadcast、Share 两个扩展以及匹配的 App Group。LiveContainer 不适合验证系统广播。未包含个人证书。\n本机 iOS 26.5 模拟器已通过核心回归。真实系统广播、设备声音、相机扫码、异网和 iOS 27 仍待真机验证。不是完整移植正式版，OBS、DLNA、扫码投视频等增强功能不在本轮验收范围。",
