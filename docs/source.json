@@ -27,6 +27,15 @@
       "versions": [
         {
           "version": "3.2.1",
+          "buildVersion": "16",
+          "date": "2026-12-24",
+          "localizedDescription": "Piik 非官方原生 iOS 测试版（Build 16）｜原作 TNTcraft and Piik contributors。最低 iOS 26.0，默认连接 https://tocast.zrh.jp/ 。\n新增「语音设置 → 麦克风模式」。Build 15 没有保存模式，升级后请重新选一次「兼容」。下次主动开麦直接用兼容模式，静音、只听和断线重连不会自动打开麦克风。兼容模式可能有回声，建议戴耳机。\n初始为标准。可选「自动」：前台开启自由麦后，1.4 秒没有收到任何采样才尝试切到兼容，正常安静不会触发。首页试麦不改变房间偏好。\n请独立签名并保留 Broadcast、Share 和相同 App Group。未附个人证书。已用模拟端点和网页联测，真机验证待完成；蓝牙、iOS 27、系统广播、公网隧道和网页实时音高差异仍待核实。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.piik.ios-v3.2.1-b16/Piik-3.2.1-b16.ipa",
+          "size": 50292286,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.2.1",
           "buildVersion": "15",
           "date": "2026-12-23",
           "localizedDescription": "Piik 非官方原生 iOS 测试版（Build 15）｜原作 TNTcraft and Piik contributors。最低 iOS 26.0，默认连接 https://tocast.zrh.jp/ 。\n修订语音采集：已允许麦克风、有系统指示但没有输入时，可在房间内点「切换到兼容麦克风」，或在「语音设置 → 输入」切换并查看回调和采样块。兼容模式可能有回声，建议戴耳机；静音或退出后恢复标准模式。只听不会自动开麦。\n首页「… → 麦克风权限」可分别用标准和兼容方式试麦 5 秒。试麦不保存、不发送声音，不改变房间模式。麦克风也用于房间语音和主动开启的分享解说。\n请独立签名，保留 Broadcast、Share 两个扩展和相同 App Group。未附证书。模拟输入与网页双向联测通过，不代表手机麦克风已恢复。真机、蓝牙、iOS 27、跨应用广播、公网临时隧道仍待验证；此前网页实时音高偏差未解决。",
