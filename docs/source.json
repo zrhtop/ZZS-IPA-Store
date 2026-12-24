@@ -27,6 +27,15 @@
       "versions": [
         {
           "version": "3.2.1",
+          "buildVersion": "18",
+          "date": "2026-12-24",
+          "localizedDescription": "Piik 非官方原生 iOS 测试版（Build 18）｜原作 TNTcraft and Piik contributors。最低 iOS 26.0，默认连接 https://tocast.zrh.jp/ 。\n修复重复路由通知可能导致通话设备不断重启的问题。仅在设备或音频格式改变时按需重建，并限制无回调时的重复重建。语音设置显示路由通知和重启计数。保留自动和兼容模式选择。\n已用模拟音频端点、原生与网页联测，真实设备待确认。请选标准和自由麦尝试通话。如仍无声可切回兼容。请独立签名并保留 Broadcast、Share 与相同 App Group。未附个人证书。蓝牙、回声、iOS 27、系统广播、公网隧道和网页实时音高仍待核实。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.piik.ios-v3.2.1-b18/Piik-3.2.1-b18.ipa",
+          "size": 50298261,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.2.1",
           "buildVersion": "17",
           "date": "2026-12-24",
           "localizedDescription": "Piik 非官方原生 iOS 测试版（Build 17）｜原作 TNTcraft and Piik contributors。最低 iOS 26.0，默认连接 https://tocast.zrh.jp/ 。\n针对试麦有声但通话无输入：前台自由麦选「标准」，开麦 1.4 秒后若有播放回调却没有输入回调，尝试用同一类语音处理单元同步采集一次。保持标准偏好，未擅自切换兼容。语音设置保留本次通话恢复前的计数，不录音存档。\n升级沿用选择。请手动选标准、打开自由麦，与另一位已加入语音的用户互听。不成功仍可手动切回兼容。已用模拟音频端点与网页联测，不代表已经解决特定真机的故障。蓝牙、回声、iOS 27、系统广播、公网隧道与网页实时音高仍待实测。\n请独立签名，保留 Broadcast、Share 与相同 App Group。未附个人证书。",
