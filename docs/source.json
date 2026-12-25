@@ -1695,6 +1695,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "4.3.0",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
+          "size": 138390526,
+          "buildVersion": "307",
+          "minOSVersion": "15.0",
+          "localizedDescription": "### Features\n\n- Put the **Holiday** extras on one page under Settings → Appearance → Theme Manager → **Reborn Themes** → Holiday, with a **Holiday Theme** switch for all of them and a **Snowfall** slider for how much snow falls (#1936: @icpryde)\n  - The slider's middle is today's amount and the right end is four times that; dragging it all the way left turns Snowfall off\n  - **Subreddit List Icons** replaces the Holiday choice in Feed Shortcuts → Icon Style, and your holiday settings carry over\n- Add six more options to the **Holiday** page, all off by default: holiday art on the **Post Action Buttons**, a **Crystal Loader** snowflake for loading spinners, **Candy Cane Threads**, a **Peppermint Jump Button**, **Holly Flairs**, and **Lights & Ornaments** on the Subreddits list (#1941: @IllIIllIllIllII)\n- Show **Apollo in your iPhone's language**, or in another one you pick under Settings → Apollo Reborn → **Language**: its own screens, the Apollo Reborn settings, menus, alerts and what VoiceOver reads (#1961: @icpryde)\n  - Simplified and Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil) and Russian are included, and Google translates 34 more when you pick one\n  - Posts, comments and names stay as they are; translating posts is still under Settings → General → Translation\n- Play **YouTube** videos right in the post: Settings → General → Open in App → **YouTube** is now a choice of Off, YouTube App, Classic Player or **Play in Post**, and yours stays as it was until you change it (#1965: @icpryde)\n  - The video moves to the top of the page when you open the comments, and to the Picture in Picture card when you scroll past it there with In-App PiP on\n  - **Open in YouTube**, on the post, the card and in the fullscreen player's menu, carries on from the same second\n- Open the **Picture in Picture** card from any feed video with **In-App PiP** on: hold the video and pick Picture in Picture, or tap the PiP button in the fullscreen player, which now also shows with autoplay on and in compact feeds (#1927: @cachrisman, @icpryde)\n  - The card keeps playing while you scroll and open other posts, and goes back into its own post when you scroll to it\n  - Settings → General → Picture-in-Picture gets **Return Video to Post**, **When Another Video Gets Sound** and **Unmute When Opened**\n  - With **Enable PiP When Leaving App** on, **YouTube** videos can play in the system's PiP window too"
+        },
+        {
           "version": "4.2.1",
           "date": "2026-12-14",
           "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa",
@@ -2305,6 +2314,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "0.3.6",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
+          "minOSVersion": "18.0",
+          "buildVersion": "306",
+          "localizedDescription": "### New\n- **More stores.** Madeira has a new **GOG** section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new **EA app** section: sign in, see your library and download games without the EA app. A new **itch.io** store shows your itch.io games and free games, and downloads and installs them, .7z archives included. **Epic Games** now handles game downloads and cloud saves together.\n- **Store tabs.** With more than one store on the library page, a row of tabs at the top (All, Steam, Other, GOG, itch.io, Epic, EA) shows one store at a time. All is the page as before; the tab you pick is remembered.\n- **Steam:**\n  - DLC downloads with the game, with a switch per DLC\n  - beta branches, with beta codes\n  - a Workshop page per game\n  - achievements\n  - choosing the game's language\n  - downloading from a PC on the same network\n  - faster repairs\n  - a switch that turns Steam Cloud off\n- **A redesigned library.** Game details pages, a starting screen, and Settings split into pages. You can also turn on a zoomable grid in Settings › Appearance › New library grid.\n- **Recommended settings** for many games, with Reset to Recommended. Share Setup sends a game's setup to someone else.\n- **Get Help from Claude** on a game's page shares a fixes guide together with your log and config.\n- **Translations:** German, Spanish, Korean, Brazilian Portuguese and Russian.\n- **External drives**, save backups and Home Screen shortcuts.\n- **Games and downloads keep running** when you leave Madeira.\n- **Wine Mono and Wine Gecko** download for you, without Wine's download windows.\n- **Graphics:**\n  - MetalFX upscaling per game\n  - experimental frame generation\n  - a per-game picker for the graphics card the game sees\n  - FPS limits, including 40 FPS on 120 Hz screens\n  - an optional thermal frame cap\n- **The performance overlay** has a Column layout that you can drag anywhere on the screen.\n- **Controllers and touch controls:**\n  - rumble, adaptive triggers and the lightbar on real controllers\n  - an optional DualSense / DirectInput mode\n  - gyro aim and turbo\n  - touch control gesture zones\n  - a size slider per touch control, and the editor's panels close when you tap outside them\n  - a **Button style** for touch controls: Glass (Liquid Glass) or Solid (plain opaque buttons), in the in-game menu and in Settings › Appearance\n- **On iPad:** Command-V pastes into games, and the mouse wheel scrolls.\n- **On iPhone:** a Bluetooth or USB mouse works with AssistiveTouch on; mouse-look no longer stops at the screen edges.\n- **JIT:** Madeira offers StikDebug when the built-in helper is not available.\n\n### Fixed"
+        },
+        {
           "version": "0.2.0",
           "date": "2026-11-04",
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
@@ -2391,6 +2409,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319,
+          "minOSVersion": "17.0",
+          "buildVersion": "30",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It used to move 0.1 Wh a tap — 216 taps from 15 Wh to 36.6 Wh. (#34)\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.0...v1.7.1"
+        },
         {
           "version": "1.7.1",
           "date": "2026-12-06",
@@ -2545,6 +2572,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "0.0.12",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+          "size": 373145082,
+          "minOSVersion": "18.0",
+          "localizedDescription": "# RewindBox 0.0.12 — Build 968\n\n> [!CAUTION]\n> **IMPORTANT — BACK UP YOUR SAVES FIRST!**\n> Before updating, please copy your save files outside the RewindBox app (via the Apple **Files** app → `On My iPhone` → `RewindBox`). Recent sideloading/certificate refresh issues can reset the iOS app container and wipe in-app saves or save states.\n\nEverything since RewindBox 0.0.11 (Build 721), brought together in one major update.\n\n## ✨ New Consoles & Native Apple Metal Engines\n\n- **Switch 2 (S2Arm+) *(experimental)*:** Embedded Switch 2 engine (iPhone 16 Pro Max and newer) with `.nup` import, automatic GPU shader precompilation on import, and MetalFX Frame Interpolation.\n- **Xbox 360 (XeniOS):** Embedded Xbox 360 core (`2.4.1`) with its own playlist, JIT helper, touch controls, and in-game menu.\n- **3DS (Azahar+), PS1 (Beetle+) & DS (DeSmuME+):** Brand-new standalone native Apple Metal engines with MetalFX Spatial, Frame Interpolation (up to 120 Hz on ProMotion), cheats, HD textures, live skins, AirPlay/dual-screen layouts, and RetroAchievements.\n\n## 🎮 Major Engine Upgrades\n\n- **Switch (MeloNX+):** New native Metal renderer *(experimental)* alongside MoltenVK, major RAM/GC optimizations, and redesigned Mods / Cheats menus.\n- **GameCube & Wii (Dolphin+):** Updated core, new fast **CIR+** cached interpreter, Dual Core enabled by default, Metal 4 shader upgrades, visual controller mapper, and RetroAchievements.\n- **PS3 (RPCS3+):** Core 984 with native Metal 4 renderer *(experimental)*, crash & stability fixes, and Artemis cheats.\n- **PS2 (ARMSX2+):** Full Metal graphics settings, Vulkan (MoltenVK) backend switcher, and PS2 patch catalog.\n- **GBA & All 2D Consoles (Libretro):** Unified **Apple Metal 4** presentation pipeline (with Metal 3 fallback) across **all 2D Libretro emulators**, unlocking **MetalFX Spatial**, **Frame Interpolation** (MetalFX optical flow / VideoToolbox up to 120 Hz ProMotion with 2D sprite flicker & cut guard on iOS 26+), **16-bit OLED HDR/EDR**, built-in **HD 2D Mode** (directional xBRZ on Metal, no external packs needed), GBA MetalFX resolution selector, Libretro JIT helper, and PSP right-stick camera profiles.\n\n## 🛠️ App & Features\n\n- **RewindTranslation:** Offline real-time on-device translation across all engines.\n- **iPhone Duo Support:** Compiled with Xcode 27.1 / iOS 27.1 SDK (`UIRequiresFullScreen = false`) + hinge-aware dual-screen layouts.",
+          "buildVersion": "968"
+        },
         {
           "version": "0.0.8",
           "date": "2026-11-10",
@@ -2982,6 +3018,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa",
+          "size": 17609340,
+          "minOSVersion": "15.0",
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added **Host server** on desktop under **Connection** and in first-run setup to download and run a local Suwayomi server automatically, with **Data folder**, **Server port**, **Allow local network access** and **Server channel** controls (@aaronbamblett)\n- Added **Storage location** under **Downloads** on Android so on-device downloads can be stored on a removable **SD card** (@aaronbamblett)\n- Added new-chapter notifications on iOS (@aaronbamblett)\n- Added a **No new chapters** badge under **Display** showing how many months have passed since a series' last chapter (@aaronbamblett)\n- Added a right-click context menu on series cards in the library on desktop (@aaronbamblett)\n- Added separate **Side padding** and **Side padding with gaps** settings for **Long strip** and **Long strip with gaps** (@aaronbamblett)\n- Added **Check for updates on launch** under **About** to turn off automatic startup update checks while keeping manual **Check for updates** working (@aaronbamblett)\n- Added native self-updates on macOS so **Check for updates** downloads and installs new releases in one click (@aaronbamblett)\n\n### ⚙️ Changes\n\n- Signed and notarized the macOS app with Apple so it opens without the unidentified developer warning (@aaronbamblett)\n- Required choosing Open Anyway once when upgrading on macOS from an earlier unsigned build and **Always Allow** once per saved login to keep existing data (@aaronbamblett)\n- Changed new installs to start with **Comfortable grid** in the library (@aaronbamblett)\n- Removed the Split tall images setting because tall pages in long strip are now always split automatically (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Kept long-strip scrolling smooth on very tall pages on Android without blocking the UI (@aaronbamblett)\n- Reduced memory use on very tall long-strip pages across iOS, macOS, Linux and Windows (@aaronbamblett)\n- Reduced thumbnail memory use across History, Updates, Downloads, Search and Migration and decoded desktop long-strip pages once instead of twice (@aaronbamblett)\n- Opened **Choose a match** when migrating a single series so you can compare candidates and chapters before picking one (@aaronbamblett)\n- Kept both covers level and always showed the latest chapter on bulk migration review cards (@aaronbamblett)",
+          "buildVersion": "5009"
+        },
         {
           "version": "1.7.0",
           "date": "2026-12-09",
@@ -4379,12 +4424,12 @@
       "category": "other",
       "versions": [
         {
-          "version": "12.53",
-          "date": "2026-12-17",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.53.+.NFB.v7.5.0.ipa",
-          "size": 307207635,
-          "localizedDescription": "• X updated to v12.53",
-          "buildVersion": "29",
+          "version": "12.55",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.55.+.NFB.v7.5.0.ipa",
+          "size": 332307439,
+          "localizedDescription": "• X updated to v12.55",
+          "buildVersion": "55",
           "minOSVersion": "15.4"
         }
       ],
@@ -5535,6 +5580,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.19",
+          "buildVersion": "44",
+          "date": "2026-12-24",
+          "localizedDescription": "Erosion-CN 1.0.19 (build 44)",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.11",
           "buildVersion": "36",
           "date": "2026-12-16",
@@ -5612,6 +5666,15 @@
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.93",
+          "buildVersion": "162",
+          "date": "2026-12-25",
+          "localizedDescription": "WQ Files 0.9.93 (build 162)",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+          "size": 4409193,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.90",
           "buildVersion": "144",
@@ -5754,6 +5817,15 @@
       },
       "versions": [
         {
+          "version": "0.1.29",
+          "buildVersion": "44",
+          "date": "2026-12-25",
+          "localizedDescription": "小浣熊阅读 0.1.29（构建 44），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 优化书源解析与大列表流畅度：规则表达式、JSONPath 与 CSS 选择器新增有界 LRU 缓存，同页多字段提取复用线程亲和的已解析 HTML/XPath 文档，将正文/评论/HTTP 朗读请求构建与登录检测中的同步 JS 移出 Swift 协作线程池，复用共享网络传输配置；发现页与书源管理共用预计算索引及查询缓存，改善海量书源场景下的列表响应速度。\n- 升级换源交互并新增失效书源自动切源：换源页展示当前来源状态、实时探测进度与候选响应延迟标签，支持按书源名/分组/最新章筛选、按响应速度排序、同作者过滤、按分组探测及长按候选项快捷置顶、编辑、停用或删除书源；阅读设置新增「书源失效时自动切换可用源」（默认开启），原书源已停用、被删或目录不可读时自动匹配健康同名源并对齐章节进度。\n- 新增后台悬浮听书与边听边自由浏览：退出阅读页后朗读可在后台继续并自动跨章续播，底栏上方浮现带封面缩略图与快捷控制的迷你听书条，点击随时回到当前听书章节；听书期间在阅读页内手动翻页或滚动浏览时不再强制拉回，底部弹出「回到朗读处」与「从此处续播」双键定位条。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 913 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
+          "size": 33499879,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.26",
           "buildVersion": "41",
           "date": "2026-12-18",
@@ -5844,6 +5916,15 @@
         }
       },
       "versions": [
+        {
+          "version": "2.7.1",
+          "buildVersion": "1",
+          "date": "2026-12-25",
+          "localizedDescription": "## v2.7.1: Sign-in works again (error -20970)\n\n### Fixed\n- **Error -20970 at sign-in**, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n- **Error -29004 at sign-in** comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six.\n- **The message for -20970** no longer says the password is wrong. It asks you to check the address for a typo, and warns that too many attempts can lock the account.\n\n### Good to know\n- **The first sign-in can take a while**: about 40 seconds on average, up to two and a half minutes. The identity Apple accepts is kept for the next ones. Cancel can take over a minute to stop it.\n- **An older version that can't sign in can't update itself.** The [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has other ways to get this one.\n- Sign-in was tested with a real Apple ID on an iPhone 16. If -20970 still comes up, check the address for a typo, then tell us in [#260](https://github.com/FrizzleM/SideInstaller/issues/260).\n\nEverything is in the [changelog](https://github.com/FrizzleM/SideInstaller/blob/main/CHANGELOG.md).",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+          "size": 13495981,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.6.0",
           "buildVersion": "1",
@@ -6099,6 +6180,15 @@
         }
       },
       "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "457",
+          "date": "2026-12-25",
+          "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",
+          "size": 29566630,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• BuildBox updated to v2.2.1"
+        },
         {
           "version": "2.2.0",
           "buildVersion": "350",
@@ -6409,6 +6499,15 @@
         }
       },
       "versions": [
+        {
+          "version": "3.1.5",
+          "buildVersion": "2228",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "size": 29619872,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.5]\n\n### 功能更新\n\n- 书架新增滑动多选与批量整理功能：多选模式下支持从卡片右上角拖拽滑动连续选择，也可通过长按或右键菜单直接起手拖选；新建文件夹时支持实时预览效果并从当前目录挑选内容直接加入；同时支持「解散文件夹」功能，解散后保留内部漫画与子文件夹并移回上级目录 by [wCSnDb](https://github.com/wCSnDb)\n- 收藏与下载书架新增「文件夹排序」功能，支持拖动或置顶手动调整当前目录的文件夹顺序，也可一键恢复默认排序（支持云同步）\n- 书架目标文件夹选择弹窗支持搜索文件夹并展示文件夹封面\n- 书架筛选新增「隐藏文件夹及内部漫画」开关，开启后可同时隐藏文件夹及其内部的漫画条目\n- 新增批量取消下载功能：下载任务页顶栏新增「取消全部」按钮，漫画分组卡片新增「取消该漫画的全部任务」按钮，漫画详情页多选底栏新增「取消下载」按钮，可批量取消下载中或排队中的章节 by [StarGazer114](https://github.com/StarGazer114)\n- 漫画详情页长按收藏按钮添加未收藏漫画时，默认勾选根目录，可直接确认收藏\n\n### 修复\n\n- 修复从第一话连续阅读至最后一话（或到达首末话边界）时列表意外跳回第一页的问题\n- 修复本地导入的漫画从收藏和历史记录中无法正常打开的问题，并在收藏页隐藏本地漫画不支持的下载入口\n- 修复云同步后空书架未自动刷新、部分情况下同步异常跳过，以及云端暂无漫画数据时手动同步误报成功的问题\n- 修复快速退出或切换漫画时阅读进度偶发未保存，以及下载状态与队列调度异常的问题\n- 修复首章尚未记录时取消下载无效、取消指定任务时误取消正在下载任务，以及取消后进度回写导致任务重新出现的问题 by [StarGazer114](https://github.com/StarGazer114)\n\n### 优化\n\n- 优化下载期间的阅读性能，提升流畅度 by [StarGazer114](https://github.com/StarGazer114)\n- 优化部分界面性能与列表滑动流畅度\n- 优化书架增删与整理时的列表交互，原地更新封面与数量并伴随补位过渡动画 by [wCSnDb](https://github.com/wCSnDb)\n- 为书架进入与退出文件夹添加双向过渡动画\n\n### ui调整\n\n- 调整目标文件夹选择弹窗中「新建文件夹」入口位置，移至根目录行右侧，与子文件夹行的新建按钮样式保持一致\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.5.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/windows-installer-v3.1.5.exe) |\n| **macOS** | [Breeze-macOS-v3.1.5.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-macOS-v3.1.5.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.5.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/app-arm64-v8a-release-v3.1.5.apk) |\n| **iOS** | [Breeze-iOS-v3.1.5.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa) |\n| **Linux** | [breeze-v3.1.5.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/breeze-v3.1.5.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.5_amd64-v3.1.5.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/breeze_3.1.5_amd64-v3.1.5.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.5.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-ohos-arm64-v3.1.5.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
         {
           "version": "3.1.4",
           "buildVersion": "2227",
@@ -6958,6 +7057,15 @@
       "versions": [
         {
           "version": "2.0",
+          "buildVersion": "9110601",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa",
+          "size": 34588870,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.1`\n- Commit: `0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- Build: `199`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.1`\n- Commit：`0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- 构建编号：`199`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了播放页悬浮窗歌词按钮的显示开关，隐藏后可将投送按钮从音量条右侧移到该位置\n- 增加了悬浮窗歌词背景不透明度设置，可将歌词背景调至透明，画中画窗口的实际底色取决于系统\n- 增加了歌曲和专辑的 🅴 标志，方便在搜索、曲目列表和播放页区分露骨内容版本\n- 修复了网易云音乐登录二维码失效的问题\n- 修复了歌曲播放结束或切歌后，听歌时长未正确上报到网易云音乐的问题\n- 修复了自上传且未匹配网易云曲库的网盘歌曲无法显示内嵌歌词的问题\n- 修复了大歌单随机播放容易重复开场的问题。网易云歌曲按云端顺序播放，起点会避开最近听过的歌曲，收藏歌曲页也可直接随机播放\n- 优化了 MelismaKit 歌词的排版和滚动效果，长按歌词可直接分享选中的句子（感谢 @kmgcc）\n- iOS 默认开启 MelismaKit 歌词渲染，保留已保存的开关设置\n\n## English\n\n- Added an option to hide the Floating Lyrics button in the player and move AirPlay from the volume slider to its place\n- Added a background opacity slider for floating lyrics. The lyrics background can be fully transparent, while the system controls the Picture in Picture window backdrop\n- Added an 🅴 badge to distinguish explicit songs and albums in search results, track lists and the player\n- Fixed invalid QR codes when signing in to NetEase Cloud Music\n- Fixed listening time reporting to NetEase Cloud Music when a track finishes or is skipped\n- Fixed missing embedded lyrics for Cloud Drive uploads without a matching NetEase catalog track\n- Fixed repetitive openings when shuffling large playlists. NetEase tracks follow the cloud order, starting past recently played songs. Shuffle is also available in Liked Songs\n- Improved MelismaKit lyrics layout and scrolling. Touch and hold a line to share it (thanks to @kmgcc)\n- MelismaKit is now enabled by default on iOS. Your saved preference is preserved"
+        },
+        {
+          "version": "2.0",
           "buildVersion": "9110600",
           "date": "2026-12-05",
           "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
@@ -7010,6 +7118,15 @@
         }
       },
       "versions": [
+        {
+          "version": "5.6.0",
+          "buildVersion": "184",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
+          "size": 41835656,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## What's New\n\n### Added\n\n- **A new look for the Material style**: The Material style has been redrawn for phones, tablets and computers so that pages are less crowded. Songs, settings and actions sit in grouped boxes, the navigation bar and the mini player float over the page, the top bars let the page show through, and the colors still follow your theme. The Mornye style and Android TV keep their look.\n- **Settings you can read at a glance**: In the Material style, long Settings pages are split into shorter parts with named groups, and many options show a small drawing or a live preview of what they change.\n- **Find a song inside a playlist or folder**: An opened playlist, Loved, Wishlist or Library folder can now be searched by title, artist or album. On a phone, choose *Find in this list* in the page's *More* menu, or tap the search button in a folder; on a computer, type in the short field in the toolbar. A song you play from the results carries on through the whole list, not only the matches.\n- **Copy your music to a portable player**: *Transfer to device*, on a playlist, a Library folder or a selection of songs, copies your downloaded songs to a folder on a music player or an SD card, on Android and on a computer. Songs are sorted into folders by artist and album, files already there are skipped, and your originals stay where they are. You can choose the audio format, save the playlist as an M3U8 file, and pick *Rockbox* for shorter paths and a cover image in each album folder.\n- **App icon in your color**: On Android and iOS, *Settings > Appearance* has an *App icon* choice with the Mornye mark in several colors. *Match the app color* picks the icon closest to the app's color. The icon changes once you leave the app.\n- **Choose the buttons shown while selecting songs**: In the Material style, *Settings > Appearance > Buttons when selecting* lets you drag the actions you use most into the bar that appears when you select songs. The others stay under *More*.\n- **More for the mouse and keyboard in the Material style**: On a computer, the Library and the Store have a short search field in the toolbar, Ctrl or Cmd with the wheel sizes the Library's cover grid, songs in Up Next have a right-click menu, the arrow keys move the selection in the song table, and Tab moves between the page, the player bar and the sidebar."
+        },
         {
           "version": "5.5.5",
           "buildVersion": "183",
@@ -7213,6 +7330,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "335",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
+          "size": 2025748,
+          "minOSVersion": "15.0",
+          "localizedDescription": "OpenParsec nightly build 335."
+        },
         {
           "version": "2.0.0",
           "buildVersion": "330",
@@ -7511,6 +7637,15 @@
         }
       },
       "versions": [
+        {
+          "version": "1.4.2",
+          "buildVersion": "31",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+          "size": 3027285,
+          "minOSVersion": "16.0",
+          "localizedDescription": "### 更新内容\n\n- 新增 `CVE-2026-114015` 本机隧道 TLS 劫持高危检测，覆盖畸形叶子证书剥离特征、`wloc-mitm` 与 `boringfail` 载荷、`com.apple.private.necp*` / `neagent*` 私有网络拦截权限，以及侧载 `NetworkExtension` 隧道配合 `/clls/wloc` 的本机回环劫持元组（支持 Go `__rodata`、Rust `__const` 非 NUL 字符串表及跨组件拆分包）。\n- 新增侧载全机流量隧道前置提醒（`NetworkExtension:SideloadedTunnel`，留意级），无需声明 App Groups 即可识别含 `packet-tunnel-provider`、`allow-vpn`、`com.apple.networkextension.*` 或 `NEPacketTunnelProvider` 的非商店侧载包与未签名扩展；正版 App Store 与 TestFlight 代理客户端、自编译常规 VPN（仅报留意、不误报高危）及 IoT `NEHotspot*` 配网应用均保持零误报。\n- 新增 `installation_proxy`（`PluginKitPlugins`）与 `xcrun devicectl`（`appExtensions` / `ExtensionKit`）已安装隧道扩展权限盘点，同时补齐 Apple 原生网络与共享系统服务、自封签 `.systemextension` 嵌套包兼容。\n- 调整多端防 Brotli 溢出护盾规则与测试套件版本至 `v1.4.2`（`Build 31`，53 个 XCTest 套件共 1,040 项自动化测试全部通过）。\n\n### Release Notes (English)\n\n- Added high-risk static and registry detection for `CVE-2026-114015` on-device TLS MITM payloads, covering malformed X.509 leaf `TBSCertificate` stripping routines, `wloc-mitm` and `boringfail` indicators, restricted `com.apple.private.necp*` / `neagent*` entitlements, and split-component `NetworkExtension` + `/clls/wloc` local loopback hijack tuples across Mach-O, Go `__rodata`, and Rust `__const` sections.\n- Added caution-tier detection (`NetworkExtension:SideloadedTunnel`) for non-App-Store and non-TestFlight sideloaded apps and extensions declaring full-traffic tunnel capabilities with zero App Groups, while keeping verified App Store / TestFlight VPN clients, Apple system services, and IoT `NEHotspot*` helpers free of false positives.\n- Extended `LockdownInstProxyClient` and `InstalledAppRegistryScanner` to parse `PluginKitPlugins`, `ExtensionKit` extension attributes, and `devicectl` `appExtensions` snapshots, alongside self-sealed `.systemextension` nested bundle support.\n- Updated multi-client Brotli downgrade shields and test suites to `v1.4.2` (`Build 31`, 1,040 passing tests across 53 XCTest suites).\n\n### 产物校验 (SHA-256)\n\n| 文件 | 大小 / 平台 | SHA-256 |\n|---|---|---|\n| `WQGuard_v1.4.2.ipa` | 2.9 MB | `7e1e7f160a45b4e9a5153053ff30a229f1d77ab043c102165b7e98c9dc356ba3` |\n| `WQGuard-Brotli-Shield.sgmodule` | Surge | `9c3853cba95335fc32e74cc08e34eb8f9a29856a02dc3b2e3993e2a2ec72f0e3` |\n| `WQGuard-Brotli-Shield.module` | Shadowrocket | `e696f07d38d1e7a30a845d71f81c15bdeec26f70d0a9c3d29f9692fd4cae1c4f` |\n| `WQGuard-Brotli-Shield.conf` | Quantumult X | `5d14a68211afd8d19c529d32294c8f178e9f3966c41fc2da48bb18b8bb13ba3f` |"
+        },
         {
           "version": "1.4.0",
           "buildVersion": "29",
@@ -13812,6 +13947,15 @@
       },
       "versions": [
         {
+          "version": "6.4.1",
+          "buildVersion": "56",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1%2B56/MD3Music-3D-unsigned.ipa",
+          "size": 59313371,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 升级注意\n\n- **iOS 桌面小组件需要重新添加**：本版重做了小组件命令处理（见下），更新安装后请把桌面上的小组件删除并重新添加一次，否则可能停留在旧状态\n\n## 上游 6.4.1 同步\n\n- 版本号与上游对齐（6.4.1+56），全量同步上游 md3Music 6.2.0 → 6.4.1 三个版本：路由过渡与壁纸感知背景重构、封面翻转/背景渲染优化、发现页刷歌信息补全与收藏专辑修复、间奏点自定义参数、播放与输出面板（投屏/系统输出/音量/音质统一入口）、歌词渲染全面优化（CPU/内存/位图开销、柔边抗锯齿与模糊渐变、错峰/预启动/级联/间奏动画重构）、居中与对唱模式半行显示修复、KRC 续行逐字歌词补全、本地音乐扫描跨来源去重等\n- iOS fork 补丁（音频焦点中断转发、均衡器挂载、辅助播放器、本地扫描书签授权、音乐震动、更新检测、3D 封面、QuickActions 等）全部保留并适配新接口\n\n## iOS 新能力\n\n- **MV 画中画（全新）**：MV 支持系统级画中画浮窗——右上角按钮手动进入，或开启「自动画中画」后播放中按 Home 自动进入；浮窗内支持播放/暂停与快进快退，进度与主界面实时同步。采用自研 sample-buffer 帧泵方案，系统不再干预播放生命周期\n- **备用应用图标**：跟随上游默认新图标，设置中可切换回旧版音符图标；iOS 26 下走 Liquid Glass 玻璃栈渲染，深色/透明/染色变体齐全\n\n## iOS 修复\n\n- **MV 播放页交互重做**：点击视频任意位置即切换控件显隐（暂停状态下点击也不会误恢复播放）；播放/暂停回归视频正中央圆形按钮；静音移到左上角圆形按钮；修复本版早期「进 MV 页即卡死」的问题\n- **云盘歌曲 iOS 无法播放修复**：AVPlayer 与 mcloud CDN 不兼容（安卓 ExoPlayer 宽容），云盘歌曲 iOS 强制走本地代理并修正 User-Agent / Content-Type，彻底解决 -11828 Cannot Open\n- **iOS 伴唱一卡一卡根因修复**：CDN 对 AppleCoreMedia UA 限流导致分片被卡，代理换 UA 后恢复正常；伴唱装载定位校验、禁用倍速追赶\n- **音乐频谱断流自愈**：切歌重挂 tap 错窗后断流、晚挂 audioMix 未生效时自动重挂\n- **切歌无声 / 会话自愈强化**：音频会话静默自愈、死亡播放器观察（进度 10 秒不动自动重建恢复）、回前台二次重试\n- **iOS 26 桌面小组件按钮全部恢复响应**：iOS 26 弃用 `openAppWhenRun`（点击 intent 不执行），按钮 intent 改为后台执行协议 + `supportedModes` 全量覆盖——点组件直接切歌/播放暂停，不再跳转打开 app\n- **小组件细节**：冷启动点播放等待播放器就绪并补转发（修中号卡点播放不出声）；播放心跳与陈旧判定（杀后台后按钮自动翻回播放态）；透明/着色样式保留原色渲染；iOS 16 及以下小号组件整卡点击兜底\n- **控制中心新增收藏按钮**（MPFeedbackCommand）\n- **歌词 PiP**：暂停后歌词短暂前进回弹修复（独立边沿基线+立即校准）；PiP 按钮高亮与实际状态同步\n- **关于页「上游 GitHub 仓库」入口在 iOS 恢复显示**\n- **MCP 服务版本号跟随 App 版本**（此前一直返回 5.7.0）\n\n## 未签名 IPA\n\n下载后自行签名安装（推荐 [iloader](https://github.com/nab138/iloader)，免费 Apple ID 签名即可）。\n\n- `MD3Music-unsigned.ipa`：标准版（无 3D 封面，推荐）\n- `MD3Music-3D-unsigned.ipa`：含 3D 封面支持版（内置 Depth Anything V2 深度模型与 MI-GAN 修补模型，设置中开启 3D 封面即可；生成失败时自动回退平面封面，包体约 +40MB）\n\n签名与小组件兼容说明：App Group 兼容**目前仅支持 [iloader](https://github.com/nab138/iloader)**（电脑签）；SideStore/AltStore 手机签后小组件显示「无法加载」是其签名流程丢弃 App Group 权限所致，主应用功能不受影响\n\n## 已知问题\n\n- **音乐频谱响应延迟**：淡入淡出切到下一首时，频谱要过一会才响应；切伴唱再切回来时同样需要过一会才响应，其余场景正常\n- **本地 API 服务运行过久后会挂掉**：表现为端口变为 0，音乐/搜索等在线功能失效；可在 **设置 → 缓存与数据 → 本地服务重启** 恢复，无需重启 App\n- **切歌无声 / 上一首残留**概率性仍可复现，持续排查中\n- SideStore/AltStore 手机签的小组件无法加载（见上方签名说明）\n\n仅供学习交流，请勿用于商业用途！详见[免责声明](https://github.com/EPXiaohua/MD3Music-iOS/blob/main/DISCLAIMER.md)。如条件允许请支持原作者项目：[zzyoxml/md3Music](https://github.com/zzyoxml/md3Music/)。"
+        },
+        {
           "version": "6.2.0",
           "buildVersion": "53",
           "date": "2026-11-09",
@@ -13922,6 +14066,15 @@
       },
       "versions": [
         {
+          "version": "0.7.3",
+          "buildVersion": "13",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/WQManager-0.7.3.ipa",
+          "size": 1830324,
+          "minOSVersion": "26.0",
+          "localizedDescription": "WQManager 0.7.3 (build 13)"
+        },
+        {
           "version": "0.7.1",
           "buildVersion": "10",
           "date": "2026-12-10",
@@ -13977,6 +14130,15 @@
         }
       },
       "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "27",
+          "date": "2026-12-25",
+          "localizedDescription": "### What's new\n- **Face ID and Touch ID**: unlock Android and sign in to apps. Turn it on under Security on Home. After the next start, set a PIN and add a fingerprint in Android's settings.\n- **Clipboard**: Android and this device can share copied text in both directions. Turn it on under Capabilities on Home, where you can also see how to allow pasting without iOS asking each time.\n- **Device discovery**: Android apps can find printers, speakers and other devices on your local network. Turn it on under Capabilities on Home.\n- **Performance**: apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\n- **Screen readers**: with VoiceOver on, the side keys move to the bottom of the screen (except on a folding iPhone), and you can turn on Android's screen reader from VoiceOver's Actions.\n- **New languages**: Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese.\n- Fixes and improvements:\n  - Android's security patch level is now December 1, 2026\n  - New Android profiles use this device's language and text-to-speech voices by default\n  - On iPhone, notices, Stats and the icons on the side keys rotate with Android\n  - Settings is available from the side keys in Recovery\n  - ADB over network can start with Android\n  - Fixed crashes in some 32-bit apps that show web pages\n  - Fixed Android sometimes having no sound\n  - Fewer freezes while another app prepares its graphics\n\nThanks to @H644b for the first work on the Recovery controls, to @johanntan for the first work on reaching the side keys with VoiceOver, to @reece4277 for making ADB over network start with Android and for fixing a freeze with StikDebug, and to @Tux1996 for work on Android's network.\n\n### Sideloading\nSee [Andarium's official site](https://kernarium.com/andarium/#install) for the AltStore or SideStore source, install steps and requirements. If you install by hand, the IPA is attached below.\n\n### Prebuilt artifacts\n- **android-6.18-arm64-4k-20261223-kcrc3-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\n- **lineage24-mainline6.18-4k-20261224-los24-r44.tar.gz**: the accepted Android system release.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "size": 1288224509,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.3",
           "buildVersion": "20",
@@ -14178,6 +14340,15 @@
       "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/main/docs/icon.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "3.0.4",
+          "buildVersion": "18",
+          "date": "2026-12-24",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/GestaltEdit/compare/v3.0.3...v3.0.4",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+          "size": 6031105,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.0.2",
           "buildVersion": "16",
