@@ -14466,6 +14466,29 @@
         }
       },
       "subtitle": "Tweak runner for the DarkSword and Terminus kernel r/w primitives"
+    },
+    {
+      "name": "全局字体",
+      "bundleIdentifier": "com.baiy.Fonts",
+      "developerName": "白衣",
+      "localizedDescription": "白衣基于 Lara 开源代码开发的全局字体工具。导入 ttf/ttc 后自动转换格式：英文走 SFUI 覆写，中文字体自动转 PingFangUI.ttc 覆写，锁屏数字一并处理，无需手动分步转换。\n\n支持 iOS 17.0 - 18.7.1、26.0 - 26.0.1、27.0 - 27.2.1（iOS 27 尚不稳定，不保证所有设备成功，多次失败可能为设备不支持）。需自行签名安装。本文件来自作者微信公众号「白衣的美化」。",
+      "iconURL": "https://repo.zrh.jp/icons/com.baiy.Fonts.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-28",
+          "localizedDescription": "作者公众号发布版，存入本仓库 Release 分发。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/com.baiy.Fonts-v1.1.0/Font-1.1.0.ipa",
+          "size": 9657417,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "subtitle": "白衣全局字体：导入自动转格式，中文走苹方覆写"
     }
   ],
   "news": [],
