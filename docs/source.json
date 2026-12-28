@@ -14366,6 +14366,106 @@
         "privacy": {}
       },
       "subtitle": "iOS 27 MobileGestalt editor"
+    },
+    {
+      "name": "lara",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "rooootdev",
+      "localizedDescription": "A customization toolbox that utilizes the DarkSword kexploit. Font Overwrite can replace the system font (SFUI), alongside Custom Overwrite, a full file manager and a MobileGestalt editor.\n\nSupports iOS 17.0 - 18.7.1 and iOS 26.0 - 26.0.1, excluding M5 and A19 (Pro). The IPA must be signed before installation.",
+      "iconURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/lara.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2",
+          "date": "2026-05-22",
+          "localizedDescription": "Tweaks moved into their own section, kernelcache is now fetched locally, Hybrid is used by default, MobileGestalt and Liquid Glass views rewritten, SpringBoard Customizer and SystemColor patcher added.",
+          "downloadURL": "https://github.com/rooootdev/lara/releases/download/0.2/lara_v0.2.ipa",
+          "size": 5474210,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "subtitle": "DarkSword customization toolbox with Font Overwrite"
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.example.calk1.lara",
+      "developerName": "Ping-2o",
+      "localizedDescription": "A fork of lara ported to the ANE F2 plane-ID kernel read/write exploit, with profile-driven offsets fetched remotely. Includes Font Overwrite, Custom Overwrite, a file manager, MobileGestalt editor and Simplified/Traditional Chinese localization.\n\nSupports iOS 27.0 - 27.2.1 only. The Bundle ID com.example.calk1.lara is the actual value in the upstream IPA. The IPA must be re-signed before installation.",
+      "iconURL": "https://raw.githubusercontent.com/Ping-2o/lara-f2/main/lara.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.33",
+          "buildVersion": "34",
+          "date": "2026-12-28",
+          "localizedDescription": "A19 Pro MTE mitigations, system/animation/camera tweaks, safe Solarium and SpringBoard Customizer fixes, Tweak Loader / recipe SDK with SnowBoard 2.0 compatibility, main-menu button label fix.",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.33/lara-f2.ipa",
+          "size": 12317007,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "subtitle": "lara fork for iOS 27.0 - 27.2.1 (ANE F2 exploit)"
+    },
+    {
+      "name": "Swiss Knife",
+      "bundleIdentifier": "com.swissknife",
+      "developerName": "werpon2k16",
+      "localizedDescription": "A multi-exploit iOS customization toolbox with system font overwrite, icon themes, passcode styling, wallpaper packages and diagnostics.\n\nUpstream describes support for iOS 15.0 - 27.3 across several exploit engines (MacDirtyCow, KFD, SparseRestore, BookRestore, DarkSword and others). Very new project (first released 2026-12-17); this listing uses the stable v1.2 release. A newer beta (beta-80) carries the same version and build numbers, so it is not listed separately. The IPA must be signed before installation.",
+      "iconURL": "https://raw.githubusercontent.com/werpon2k16/swiss-knife/main/knifekwhite.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "3",
+          "date": "2026-12-18",
+          "localizedDescription": "Stable v1.2 release.",
+          "downloadURL": "https://github.com/werpon2k16/swiss-knife/releases/download/v1.2/SwissKnife.ipa",
+          "size": 47674697,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Required for system customization and sandbox extension check.",
+          "NSLocalNetworkUsageDescription": "Приложению требуется доступ к локальной сети для работы туннелей дев-режима и протоколов сопряжения."
+        }
+      },
+      "subtitle": "Multi-exploit customization toolbox with font overwrite"
+    },
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "localizedDescription": "A tweak runner built on the DarkSword kernel read/write primitive, with tweaks installed from the in-app Installer. Bundled tweaks include Font Overwrite, which replaces the system font, its italic and monospaced variants, or the Lock Screen clock, in memory only (a reboot restores the original font).\n\nSupports iOS 17.0 - 18.7.1 and iOS 26.0 - 26.0.1 via DarkSword, plus selected iOS 27 builds via the Terminus ANE primitive (beta). This listing is the Cyanide-terminus fork release 2.0.2 beta 3. The IPA must be signed before installation.",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/cyanide/main/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "buildVersion": "2000002",
+          "date": "2026-12-27",
+          "localizedDescription": "Cyanide-terminus 2.0.2 beta 3.",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-3/Cyanide-2.0.2-beta3.ipa",
+          "size": 7785199,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Cyanide uses your location to show local weather in NiceBar Lite."
+        }
+      },
+      "subtitle": "Tweak runner for the DarkSword and Terminus kernel r/w primitives"
     }
   ],
   "news": [],
