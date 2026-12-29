@@ -14652,6 +14652,30 @@
         }
       },
       "subtitle": "Tweak runner for the DarkSword and Terminus kernel r/w primitives"
+    },
+    {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "localizedDescription": "「直板也要玻璃」是一款面向直板 iPhone 的液态玻璃设置工具。你可以单独调整微信、QQ、小红书等应用的界面，也可以一次选中多个应用，批量开启或关闭效果。\n\n工具通过修改目标应用的本地配置，启用应用自身已有的界面样式。不同应用的变化范围不同，有些只改变底部导航栏。实际效果取决于系统、机型、应用版本和当前账号。\n\n项目最低部署目标为 iOS 26.0。工具需要访问其他应用的本地数据，普通签名安装后可能无法使用。部分模块会锁定配置文件，可能影响目标应用后续更新设置。请先备份重要数据，并在每次操作前完全退出目标应用。",
+      "iconURL": "https://raw.githubusercontent.com/VincentGan260/GlassForSlabs/main/Resources/AppLogo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "25",
+          "date": "2026-12-23",
+          "localizedDescription": "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
+          "size": 8179061,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "subtitle": "直板也要玻璃｜为直板 iPhone 单独或批量设置微信、QQ、小红书等应用的液态玻璃效果，支持状态检查与设置还原。"
     }
   ],
   "news": [],
