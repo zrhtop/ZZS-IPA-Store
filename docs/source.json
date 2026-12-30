@@ -14676,6 +14676,32 @@
         "privacy": {}
       },
       "subtitle": "直板也要玻璃｜为直板 iPhone 单独或批量设置微信、QQ、小红书等应用的液态玻璃效果，支持状态检查与设置还原。"
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "localizedDescription": "微信实验室：在 iPhone 上直接开关微信的灰度实验。不注入、不重签微信，也不需要越狱，改的是微信本地的实验缓存。由 huami1314 开发。\n\n精选实验包括液态玻璃、首页右上角搜索、双击未读、半屏相册、图片堆叠、朋友圈个人页改版等，按分类开关；还支持灰度配置导入与导出、实验键值查看和编辑、写入前自动备份，以及微信热更新的查看、备份与恢复。逃逸通道 hotd0g（默认）与 worse_query 可切换，另一条自动兜底。\n\n写入前请先彻底退出微信，写完再启动。App 自身最低 iOS 16.0，hotd0g 上游支持 iOS 15.0 至 27.3 RC。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "buildVersion": "12161641",
+          "date": "2026-12-16",
+          "localizedDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱"
     }
   ],
   "news": [],
