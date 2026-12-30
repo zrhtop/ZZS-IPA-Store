@@ -16,10 +16,12 @@
       "versions": [
         {
           "version": "2.0.1",
+          "buildVersion": "Release",
           "date": "2026-12-30",
-          "size": 9019603,
+          "localizedDescription": "GitHub Release",
           "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/com.baiy.Fonts-v2.0.1/Font-2.0.1.ipa",
-          "localizedDescription": "白衣「全局字体」1.1.0 本体 IPA，存入本仓库供 ZZS IPA Store 分发。"
+          "size": 9019603,
+          "minOSVersion": "16.0"
         },
         {
           "version": "1.1.0",
