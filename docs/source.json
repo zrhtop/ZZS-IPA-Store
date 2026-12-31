@@ -1733,6 +1733,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "6.5.1",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460,
+          "minOSVersion": "16.0",
+          "buildVersion": "6.5.199",
+          "localizedDescription": "- 修复 macOS 13.3 至 15.3 系统上无法播放视频的问题\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.0...v6.5.1\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.5.1/ani-6.5.1-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.5.1/ani-6.5.1-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.5.1/ani-6.5.1-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.5.1/ani-6.5.1-macos-aarch64.dmg\n\n[cf-ios]: https://d.myani.org/v6.5.1/ani-6.5.1.ipa\n\n[cf-android]: https://d.myani.org/v6.5.1/ani-6.5.1-universal.apk\n\n[cf-android-arm64-v8a]: https://d.myani.org/v6.5.1/ani-6.5.1-arm64-v8a.apk\n\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.5.1/ani-6.5.1-armeabi-v7a.apk\n\n[cf-android-x86_64]: https://d.myani.org/v6.5.1/ani-6.5.1-x86_64.apk\n\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.1%2Fani-6.5.1-windows-x86_64.zip\n\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.1%2Fani-6.5.1-windows-aarch64.zip\n\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.1%2Fani-6.5.1-linux-x86_64.appimage\n\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.1%2Fani-6.5.1-macos-aarch64.dmg\n\n[ghproxy-ios]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.1%2Fani-6.5.1.ios"
+        },
+        {
           "version": "6.4.1",
           "date": "2026-11-18",
           "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
@@ -2341,6 +2350,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "3.8.19",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22145596,
+          "minOSVersion": "15.0",
+          "buildVersion": "3.8.19",
+          "localizedDescription": "**Commit:** [9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a](https://github.com/LiveContainer/LiveContainer/commit/9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a)\n**Message:** Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/53009779278/attempts/1)."
+        },
+        {
           "version": "3.8.18",
           "date": "2026-12-27",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
@@ -2424,6 +2442,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "0.3.31",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "size": 447796869,
+          "minOSVersion": "18.0",
+          "buildVersion": "331",
+          "localizedDescription": "<!-- news: Madeira 0.3.31 is out, with fixes for sound crashes in Resident Evil 4 (2005) and Saints Row 2, LEGO City Undercover's start, and more. -->\n## Fixes\n- **Resident Evil 4 (2005) and Saints Row 2:** the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- **LEGO City Undercover:** the start crash should be gone. The repair added earlier never got to run; now it does.\n- **Forza Horizon 4 from Steam:** it gets the Windows file it stopped without at the start.\n- **Wizard101 and Half-Life 2: Update:** a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- **Sabbat of the Witch:** skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the same way.\n- **Buckshot Roulette, Melvor Idle 2 and other Godot 4 games:** Madeira now also recognizes them when they sit one folder down or are in a signed program, and starts them with OpenGL when Vulkan is off.\n- **Spelunky:** with \"d3d9 = native\" set, the \"Error getting monitor info\" box should be gone.\n- The \"Does it run?\" ratings include players' runs up to December 28.\n\n## Better logs\n- When a game's DLL refuses to start, the log now names it and says how it refused.\n- Peeping Dorm Manager: the log shows which taps and clicks reach the game, to find out why its menu ignores them.\n\n## Still open\n- Overwatch 2 closing after about 30 seconds is not fixed in this build.\n\n## Before you install\n- This build replaces Madeira 0.3.30. If one of these games still stops, send a report with the Report button, so we can see why.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.31-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nIf Madeira got your game running, a coffee helps keep the fixes coming. It pays for the Get Help server and Claude. https://ko-fi.com/camhoc"
+        },
         {
           "version": "0.3.30",
           "date": "2026-12-28",
@@ -2529,6 +2556,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+          "size": 5053770,
+          "minOSVersion": "17.0",
+          "buildVersion": "32",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **精确电池读数（可选，默认关闭）。** 在 设置 → 精确电池读数 导入 [idevice_pair](https://github.com/jkcoxson/idevice_pair) 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n  - **Lockdown 文件**：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n  - **Remote Pairing 文件**：需要回环 VPN 或局域网网关，端口会自动查找。\n- **充电时在后台保持运行（可选，默认关闭）。** 在 设置 → 记录 打开后，MiniWatts 会播放静音，让读数和充电记录在后台或锁屏时继续。连接充电器后需要打开一次 MiniWatts 才会开始，拔下充电器后自动停止。\n\n## 改进\n\n- 在 Raw data 里复制的内容会隐藏电池和充电器的序列号，方便贴到公开的反馈里。\n\n## 注意\n\n- 配对文件相当于这台手机的钥匙，请不要分享给别人。它只保存在本机，不参与备份；读到的数据也不会上传。\n- Lockdown 直连只在 iPhone Air（iOS 27.3.1）上验证过，其他系统版本可能会拒绝连接。连接失败时，常规读数不受影响。\n- 在后台时，实时活动仍可能显示为已暂停：iOS 会拒绝只在播放音频的 App 更新它。需要在后台看到会动的数字，请用“悬浮读数”。\n- 如果锁屏一段时间后读数中断，请带上机型和系统版本反馈。\n\n---\n\n## New\n\n- **Precise battery readings (optional, off by default).** Import this device's pairing file from [idevice_pair](https://github.com/jkcoxson/idevice_pair) in Settings → Precise battery readings, and MiniWatts can read the battery gauge that iOS normally keeps from apps: charge left in mAh, health and cycle count. Power on battery is worked out from the gauge's current instead of estimated from the level, the charge forecast follows the mAh, and wireless charging shows its input power. Thanks to @zhiqiang02 for the implementation. (#42)\n  - **A Lockdown file** connects directly over this device's own Wi-Fi address, with no VPN. It needs wireless debugging on and a Wi-Fi network with IPv4; it does not work on cellular alone.\n  - **A Remote Pairing file** needs a loopback VPN or a local gateway. The port is found automatically.\n- **Keep running in the background while charging (optional, off by default).** Turn it on in Settings → Recording and MiniWatts plays silence, so the readings and the charge recording carry on in the background or with the screen locked. It starts when you open MiniWatts with a charger connected, and stops after you unplug.\n\n## Improvements\n\n- Text copied from Raw data hides the battery's and the charger's serial numbers, so it can be pasted into a public issue.\n\n## Notes\n\n- A pairing file is a key to your phone: do not share it. It stays on the device and out of backups, and nothing that is read is uploaded."
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-25",
@@ -3091,6 +3127,15 @@
       "category": "other",
       "versions": [
         {
+          "version": "1.5.1",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357,
+          "minOSVersion": "16.4",
+          "localizedDescription": "## 这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.1-unsigned.ipa** 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 `ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4`。\n\n[版本说明和测试范围](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.1/docs/release-1.5.1.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.0...v1.5.1)",
+          "buildVersion": "65"
+        },
+        {
           "version": "1.4.15",
           "date": "2026-10-10",
           "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
@@ -3120,6 +3165,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa",
+          "size": 17655346,
+          "minOSVersion": "15.0",
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added chapter filters saved per series and shared with WebUI, with **Set as default** and **Reset** (@aaronbamblett)\n- Added automatic sign-in on Android, iOS and desktop when a **Simple Login** session ends, after you sign in once more to save your password (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Opened the **Sort** options when tapping the chapter count on a series page (@aaronbamblett)\n- Sped up loading **History** (@yohanim)\n\n### 🧩 Fixes\n\n- Fixed long strip jumping a screen when you tap to stop a moving page (@aaronbamblett)\n- Fixed long strip pages turning black when you scroll back to them on desktop and on Android devices with at least 6 GB of memory (@aaronbamblett)\n- Fixed migrations failing after the keyboard opened or the phone rotated (@aaronbamblett)\n- Fixed the **Filter** button disappearing on wide screens when a filter hides every chapter (@aaronbamblett)\n- Fixed the last page not saving in paged modes when you close the app right after turning a page (@aaronbamblett)\n- Fixed **History** showing one page behind where you stopped (@aaronbamblett)\n- Fixed **Can't reach your server** staying on screen after the server comes back (@aaronbamblett)\n- Fixed a grey bar behind the navigation buttons on Android (@aaronbamblett)\n- Fixed a crash at launch on Linux without a password keyring (@aaronbamblett)\n- Fixed the window opening too large for small screens on Windows (@aaronbamblett)\n- Fixed the app showing too small on Linux when reopened maximised or after the display scale changes (@aaronbamblett)\n- Fixed keyboard shortcuts not working on web after opening a series or chapter (@aaronbamblett)\n\n*Thanks to our Weblate translators: Ariq Pradipa Santoso for Indonesian and Kisnov for Catalan.*\n\n## Install\n\nYou'll need a running Suwayomi server. See [Getting started](https://tsumiru.app/docs/guides/getting-started).\n\n### Mobile\n\n**Android:** download the universal APK below and open it to install. Smaller APKs for specific chip types are also attached.\n\n**iOS:** the `…-ios.ipa` below is unsigned and has to be sideloaded. Add `https://tsumiru.app/apps.json` as a source in [SideStore](https://sidestore.io/) or [AltStore](https://altstore.io/) to install it and get later releases as updates.\n\n<details>\n<summary>Which sideloading tool should I use?</summary>",
+          "buildVersion": "5010"
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-24",
@@ -3259,6 +3313,15 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "category": "other",
       "versions": [
+        {
+          "version": "1.22.0",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0+261.ipa",
+          "size": 22421966,
+          "buildVersion": "261",
+          "minOSVersion": "14.0",
+          "localizedDescription": "## v1.21.0\n\n### 修复\n\n- 阅读时网络短暂中断，停在原页也能自动重试加载图片（#301）。\n- 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（#296）。\n- 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n### 新增\n\n- 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（#301）。\n- 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（#295）。\n- 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（#163、#283）。\n- WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（#279、#280）。\n- 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（#222）。\n- 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（#300）。\n- 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n### 改进\n\n- 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（#301、#309）。\n- 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（#297）。\n- 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（#285）。\n- 网络收藏可点击整行添加或移除漫画（#281）。\n- 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n- Windows 安装程序和主程序显示一致的完整版本号。\n\n### Windows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\n## Windows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)"
+        },
         {
           "version": "1.21.0",
           "date": "2026-12-22",
@@ -6037,6 +6100,15 @@
       },
       "versions": [
         {
+          "version": "2.7.4",
+          "buildVersion": "1",
+          "date": "2026-12-29",
+          "localizedDescription": "## v2.7.4: Very large sources no longer hang Sources\n\n### Fixed\n- **A very large source no longer hangs Sources** (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+          "size": 14075619,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.7.3",
           "buildVersion": "1",
           "date": "2026-12-28",
@@ -6824,6 +6896,15 @@
       "versions": [
         {
           "version": "0.1.3",
+          "buildVersion": "793",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
+          "size": 173289418,
+          "minOSVersion": "26.0",
+          "localizedDescription": "**Experimental prerelease · Build 793** · [Device results](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.8/docs/release/ALPHA8_VALIDATION.md) · [Upgrade steps](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.8/docs/JIT.md#updating-ideck-with-iloader)\n\n**Security notice.** [Antivirus alerts reported for earlier builds](https://github.com/kuscholar/iDeck/issues/8#issuecomment-8097098350) remain unresolved. This package retains the same i386 runtime files as Alpha 7. No independent security clearance or new scan is claimed. The Steam setup uses an older client and CEF with limited isolation and updates. Do not bypass security warnings. If in doubt, defer installation and sign-in.\n\n- Improved JIT memory placement when part of the game image range is occupied. The affected layout was replayed on the host.\n- Reclaim more thread buffers and guarded stacks after a verified clean exit to reduce failures on repeated launches.\n- A separate test installation on one iPhone 15 Pro Max running iOS 27 reached the Crab Game 3D menu and returned to Steam automatically five times in one session. The public IPA was checked separately at package level. Extended idle, multiplayer, other games and save restoration remain unverified.\n\n**Updating from Alpha 7.** Back up saves and check Steam Cloud first. Verify the Build 793 IPA against SHA256SUMS before signing. Update in place with the same signing account and bundle ID. Keep Memory+ and the JIT extension. Keep an existing working Steam64 setup and enable JIT again after reopening. Cancel cross-device conflicts and check both copies before continuing.\n\n## 中文\n\n**安全提示**　[历史版本的杀毒软件告警](https://github.com/kuscholar/iDeck/issues/8#issuecomment-8097098350)仍在调查。此包沿用 Alpha 7 的 i386 运行库，尚无新的扫描结果或独立安全结论。旧版 Steam 客户端和 CEF 的隔离与更新能力有限。请勿绕过安全警告，有疑虑时暂缓安装和登录。\n\n- 改进部分地址窗口被占用时的 JIT 内存分配，相关布局已通过主机回放。\n- 确认游戏正常退出并完成线程清理后，回收更多缓冲区和带保护页的栈，降低连续启动失败的概率。\n- 在一台 iOS 27 的 iPhone 15 Pro Max 上，独立测试安装连续五次进入 Crab Game 3D 主菜单，退出后均自动返回 Steam。公开 IPA 做了单独的包级校验。长时间待机、联机、其他游戏和存档恢复尚未验证。\n\n**从 Alpha 7 升级**　先备份存档并确认 Steam 云同步完成，签名前用 SHA256SUMS 核对 793 安装包。沿用原签名账号和 Bundle ID 覆盖安装，保留 Memory+ 和 JIT 扩展。无需卸载或重装正常工作的 Steam64。重开应用后重新启用 JIT。遇到跨设备冲突先取消并核对两端进度。"
+        },
+        {
+          "version": "0.1.3",
           "buildVersion": "145",
           "date": "2026-11-06",
           "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
@@ -6915,6 +6996,15 @@
         }
       },
       "versions": [
+        {
+          "version": "3.2.3",
+          "buildVersion": "30203",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+          "size": 21143556,
+          "minOSVersion": "26.0",
+          "localizedDescription": "### 新增\n\n- 支持下载音视频分离、分片和多初始化段的 fMP4 在线视频（HLS）\n- 自定义规则仓库支持多个同时启用；规则条目更新日期右侧会显示来源仓库名，默认自动按 GitHub 用户名/仓库名或编号命名，也支持自定义名称\n- 规则管理页可更新的规则新增独立的「更新」按钮\n\n### 优化\n\n- 规则管理及相关子页面适配纯黑背景（OLED 模式）\n- 自定义仓库改为左滑菜单（支持删除、重命名、复制），删除按钮为红色并优化确认弹窗位置与圆角显示；调整标题与状态标签排版，避免相互挤压\n- 规则测试页精简视觉样式，三条测试结果各自支持一键复制，移除右上角清空按钮\n- 统一各页面收藏状态提示的材质与位置（追番页移至顶部，播放页保留玻璃提示），导入页清空按钮与添加仓库按钮配色更清晰\n- 多处弹窗与二级页面顶栏补齐柔和滚动边缘过渡\n\n### 修复\n\n- 修复播放页切换收藏状态时同时弹出两条提示的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>"
+        },
         {
           "version": "3.2.2",
           "buildVersion": "30202",
@@ -7513,6 +7603,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "380",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
+          "size": 2039408,
+          "minOSVersion": "15.0",
+          "localizedDescription": "This is a nightly release [created automatically with GitHub Actions workflow](https://github.com/NearFrame/OpenParsec/actions/runs/53037793305/attempts/1)."
+        },
         {
           "version": "2.1.0",
           "buildVersion": "349",
@@ -8621,6 +8720,15 @@
         "privacy": {}
       },
       "versions": [
+        {
+          "version": "1.8.1",
+          "buildVersion": "2026-12-30-38f786e",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-iOS.ipa",
+          "size": 33639114,
+          "minOSVersion": "12.0",
+          "localizedDescription": "Note: saved games from 1.7 release can be loaded in 1.8\n\n### Changelog\n- Player Changelog: [1.8.0 -> 1.8.1](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#180_181)\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.8.0..1.8.1\n\n### Additional builds\n<!-- - Android release will be available on Google Play shortly -->\n<!-- - Linux release will be available on Flathub shortly -->\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\n<!-- - Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\n<!-- - Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\n\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) and [F-Droid](https://f-droid.org/en/packages/is.xyz.vcmi/)\n- iOS release is available on [TestFlight](https://testflight.apple.com/join/pJWHSbmu) (AppStore version coming soon)\n- Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI)\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)\n- macOS release can be installed via Homebrew: `brew install --cask vcmi` (official) or `brew install --cask vcmi/vcmi/vcmi` (from our tap)"
+        },
         {
           "version": "1.7.5",
           "buildVersion": "2026-08-13-6901839",
@@ -13713,6 +13821,15 @@
       },
       "versions": [
         {
+          "version": "0.9",
+          "buildVersion": "223",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.9-r223/Paperback.ipa",
+          "size": 21596658,
+          "minOSVersion": "15.0",
+          "localizedDescription": "# Public Release 0.8.11 (2)"
+        },
+        {
           "version": "0.8.11",
           "buildVersion": "2",
           "date": "2025-05-20",
@@ -14434,6 +14551,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.4.12",
+          "buildVersion": "13",
+          "date": "2026-12-31",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.6",
           "buildVersion": "1",
           "date": "2026-12-20",
@@ -14669,13 +14795,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.0.6",
-          "buildVersion": "2000006",
-          "date": "2026-12-28",
-          "localizedDescription": "Cyanide-terminus 2.0.6 beta 5 preview 3.",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview-3/Cyanide-2.0.6-beta5-preview3.ipa",
-          "size": 7873967,
-          "minOSVersion": "16.0"
+          "version": "2.0.13",
+          "buildVersion": "2000013",
+          "date": "2026-12-31",
+          "localizedDescription": "# Cyanide Terminus — Beta 11\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 11 can bring your icons back when a respring or restart has moved them. The new Disable Today View tweak removes the widgets page on the left, the iPad Dock and Hide Page Dots have new options, and Cylinder works on both screens of the iPhone Duo.\n\nThe app shows this beta as version 2.0.13. Beta 10 was 2.0.12.\n\n**Before you update:** close Cyanide, restart your device, then install Beta 11 over Beta 10. Install it normally, not in LiveContainer. Your settings stay. If you skip the restart, respring once after the update, otherwise Double-Tap to Lock can't be changed or removed.\n\n**On iOS 17.0 – 18.7.1 or 26.0 – 26.0.1?** Use [Cyanide 1.x](https://github.com/kolbicz/Cyanide/releases/latest) instead. Don't install Beta 11 there: it replaces Cyanide 1.x and only shows you where to get it.\n\n**Don't update to iOS 27.3 or newer.** Apple patched Terminus in this version. Cyanide only runs on iOS 27.0 to 27.2.1.\n\n## New\n\n- **Icon Layout Backup:** saves where your icons are, including pages, folders, widgets and the Dock. After one run it saves again each time you open an app or lock the device, even with Cyanide closed. If your icons have moved after a respring or restart, run Cyanide before you apply anything else. It asks whether to restore the saved layout or keep the current one. The layout from before a restore is kept too, so you can go back. Saving stops with a respring or restart and starts again with the next run. Restoring is confirmed on the iPhone 17 Pro Max with 27.0.1.\n- **iPad Dock** has options: show 1 to 8 recent apps, or turn the recent apps or the App Library button off. This is for the iPad Dock tweak on iPhones and doesn't change the Dock of an iPad. Not confirmed on a device yet.\n- **Hide Page Dots** can keep the empty slider on screen, so you can see where it is and don't tap it by accident. The option is off at first. Confirmed on the iPhone 17 Pro Max with 27.0.1.",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+          "size": 8439070,
+          "minOSVersion": "17.0"
         },
         {
           "version": "2.0.2",
@@ -14704,6 +14830,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.3",
+          "buildVersion": "26",
+          "date": "2026-12-29",
+          "localizedDescription": "v2.3 更新日志\n\n新增应用\n· 新增腾讯视频：可开启系统原生玻璃底栏，界面适配问题较多，请谨慎开启。\n\nX\n· 适配 X 12.53，按账号开启七项液态玻璃效果；官方高光入口已开放，高光本身默认关闭，可在 X 的「设置和隐私 → 外观」中开启。\n\nTikTok\n· 支持亚太版：全球版和亚太版都可以检查、开启、关闭和还原底栏液态玻璃。\n\n温馨提示：操作前请先完全退出目标应用；重签时保持默认设置即可。本工具免费开源发布，严禁倒卖。",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.3/GlassForSlabs_2.3.ipa",
+          "size": 8333160,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.2",
           "buildVersion": "25",
           "date": "2026-12-23",
@@ -14727,6 +14862,15 @@
       "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "2.0.6",
+          "buildVersion": "12311621",
+          "date": "2026-12-31",
+          "localizedDescription": "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.0.5",
           "buildVersion": "12161641",
