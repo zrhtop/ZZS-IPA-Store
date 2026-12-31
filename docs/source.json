@@ -7,6 +7,30 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "猫狗大战",
+      "bundleIdentifier": "jp.zrh.fleabagvsmutt",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "《猫狗大战》英文原版离线适配。原作 © Gametuner，iOS 适配 ZZS。使用 Ruffle 0.8.0 在本机运行，保留开场、单人三档难度和同屏双人。按住角色蓄力，松手投掷。\n右侧滑杆按钮打开中文作弊菜单，默认全关。狗方可无视风向、无限生命、自动击中、无限道具、一击必杀、预测弹道、直输力度、锁风、让对手落空、禁用对手道具、连续投掷，另有一键胜利与回合重开。\niOS 15+，iPhone / iPad 横屏。首版真机测试包，需自行签名安装。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.fleabagvsmutt-v1.0.0-b1/duel-icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-31",
+          "localizedDescription": "《猫狗大战》英文原版离线适配。原作 © Gametuner，iOS 适配 ZZS。使用 Ruffle 0.8.0 在本机运行，保留开场、单人三档难度和同屏双人。按住角色蓄力，松手投掷。\n右侧滑杆按钮打开中文作弊菜单，默认全关。狗方可无视风向、无限生命、自动击中、无限道具、一击必杀、预测弹道、直输力度、锁风、让对手落空、禁用对手道具、连续投掷，另有一键胜利与回合重开。\niOS 15+，iPhone / iPad 横屏。首版真机测试包，需自行签名安装。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.fleabagvsmutt-v1.0.0-b1/Duel-1.0.0-b1.ipa",
+          "size": 10685128,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "全局字体",
       "bundleIdentifier": "com.baiy.Fonts",
       "developerName": "白衣",
