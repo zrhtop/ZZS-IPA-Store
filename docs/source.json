@@ -9,14 +9,14 @@
     {
       "name": "Cats Vs Dogs",
       "bundleIdentifier": "org.example.CatsVsDogs",
-      "developerName": "ZZS",
-      "subtitle": "在 ZZS IPA Store 发布",
+      "developerName": "gametuner.com",
+      "subtitle": "猫狗大战 · 2007 Flash 原版忠实移植，含作弊菜单",
       "localizedDescription": "Fleabag vs. Mutt（2007）忠实移植 iOS 版：原版 UI、数值与音效，含 13 项可开关作弊菜单（默认全关）。未签名 IPA，由 GitHub Actions 云端编译。",
       "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/org.example.CatsVsDogs-v1.0-b1/icon.png",
-      "category": "utilities",
+      "category": "games",
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": []
       },
       "versions": [
         {
