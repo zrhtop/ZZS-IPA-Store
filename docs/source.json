@@ -7,6 +7,30 @@
   "tintColor": "#6559E8",
   "apps": [
     {
+      "name": "Cats Vs Dogs",
+      "bundleIdentifier": "org.example.CatsVsDogs",
+      "developerName": "ZZS",
+      "subtitle": "在 ZZS IPA Store 发布",
+      "localizedDescription": "Fleabag vs. Mutt（2007）忠实移植 iOS 版：原版 UI、数值与音效，含 13 项可开关作弊菜单（默认全关）。未签名 IPA，由 GitHub Actions 云端编译。",
+      "iconURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/org.example.CatsVsDogs-v1.0-b1/icon.png",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-31",
+          "localizedDescription": "Fleabag vs. Mutt（2007）忠实移植 iOS 版：原版 UI、数值与音效，含 13 项可开关作弊菜单（默认全关）。未签名 IPA，由 GitHub Actions 云端编译。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/org.example.CatsVsDogs-v1.0-b1/CatsVsDogs.ipa",
+          "size": 4212770,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "全局字体",
       "bundleIdentifier": "com.baiy.Fonts",
       "developerName": "白衣",
