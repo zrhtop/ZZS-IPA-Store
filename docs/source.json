@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-31",
+          "localizedDescription": "双人作弊修正版 · 原作 Gametuner，iOS 适配 ZZS。\n猫方在左，狗方在右，双方分别设置命中、生命、道具、伤害、弹道、直输力度和连发，不再固定以狗方为己方。可分别清空或指定胜方。按“交棒”结束连发，换手时清除待投队列。\n同一方的自动击中与必定落空、无限道具与禁用道具自动互斥。无限生命优先于一击必杀。锁风和回合重开为双方共用；单人电脑不会进入无限连发。保持原版英文游戏，中文菜单，全部默认关闭。iOS 15+，需自行签名。",
+          "downloadURL": "https://github.com/zrhtop/ZZS-IPA-Store/releases/download/jp.zrh.fleabagvsmutt-v1.0.1-b2/Duel-1.0.1-b2.ipa",
+          "size": 10686804,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-31",
