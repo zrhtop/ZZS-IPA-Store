@@ -2359,6 +2359,15 @@
           "localizedDescription": "**Commit:** [9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a](https://github.com/LiveContainer/LiveContainer/commit/9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a)\n**Message:** Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/53009779278/attempts/1)."
         },
         {
+          "version": "3.8.19",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/download/v3.8.19.9-ultimate/LiveContainer-SideStore-3.8.19-Ultimate.ipa",
+          "size": 91025605,
+          "minOSVersion": "15.0",
+          "buildVersion": "3819.9",
+          "localizedDescription": "【替代版本】LiveContainer Ultimate 三合一增强版（第三方作者 123huaiyy，非官方）：基于官方 LiveContainer 3.8.19，把 LiveContainer、补丁版 SideStore 0.7.0 完整中文版、内置 StikDebug 3.4.0 / StikJIT 2.0.1 整合进单个 IPA，只占 1 个免费侧载名额。官方原版是上方第一条 3.8.19。本条对应 Ultimate 3.8.19.9，plist 实测版本 3.8.19、build 3819.9。"
+        },
+        {
           "version": "3.8.18",
           "date": "2026-12-27",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
