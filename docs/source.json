@@ -2356,7 +2356,7 @@
           "size": 91025605,
           "minOSVersion": "15.0",
           "buildVersion": "3819.9",
-          "localizedDescription": "【替代版本】LiveContainer Ultimate 三合一增强版（第三方作者 123huaiyy，非官方）：基于官方 LiveContainer 3.8.19，把 LiveContainer、补丁版 SideStore 0.7.0 完整中文版、内置 StikDebug 3.4.0 / StikJIT 2.0.1 整合进单个 IPA，只占 1 个免费侧载名额。官方原版是上方第一条 3.8.19。本条对应 Ultimate 3.8.19.9，plist 实测版本 3.8.19、build 3819.9。"
+          "localizedDescription": "【默认版本】LiveContainer Ultimate 三合一增强版（第三方作者 123huaiyy，非官方）：基于官方 LiveContainer 3.8.19，把 LiveContainer、补丁版 SideStore 0.7.0 完整中文版、内置 StikDebug 3.4.0 / StikJIT 2.0.1 整合进单个 IPA，只占 1 个免费侧载名额。官方原版 3.8.19 在下方第二条，可随时改装官方版。本条对应 Ultimate 3.8.19.9，plist 实测版本 3.8.19、build 3819.9。"
         },
         {
           "version": "3.8.19",
